@@ -54,12 +54,6 @@
         "label": "boss自身の作業",
         "tasks": [
           {
-            "detail": "Figmaテンプレ試作1号を出品する前提作業",
-            "due": null,
-            "id": "booth-shop",
-            "title": "BOOTHショップ開設"
-          },
-          {
             "detail": "効かないfigma MCPエントリの削除もあわせて",
             "due": null,
             "id": "claude-code-figma",
@@ -141,7 +135,7 @@
       "avatar": "chars/av-hinata-web.png",
       "calls": 29,
       "classification": "Web制作担当",
-      "currentWork": "池辺LPはHTML/CSS+SVG方式に切り替えて全体版を制作済み（実装はマルと分担）、判定待ち。BOOTH向けLPテンプレ試作1号はFigma実装済み、出品準備はboss側のショップ開設待ち。",
+      "currentWork": "池辺LPはHTML/CSS+SVG方式に切り替えて全体版を制作済み（実装はマルと分担）、判定待ち。BOOTHショップはbossが開設済み（idesign名義）。試作1号はFigma実装済みで出品準備中。",
       "duty": "Web制作",
       "id": "hinata-web",
       "img": "chars/hinata-web.jpg",
@@ -450,8 +444,8 @@
       "calls": 67,
       "members": 11
     },
-    "updatedAt": "2026-12-02T06:01:29+09:00",
-    "updatedLabel": "12/02 06:01"
+    "updatedAt": "2026-12-02T14:42:00+09:00",
+    "updatedLabel": "12/02 14:42"
   },
   "teams": [
     {
