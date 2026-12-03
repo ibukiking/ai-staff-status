@@ -1,1 +1,602 @@
-ewogICJib3NzVGFza3MiOiB7CiAgICAiY2F0ZWdvcmllcyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJkZWNpc2lvbiIsCiAgICAgICAgImxhYmVsIjogIuWIpOaWreODu+eiuuiqjeW+heOBoSIsCiAgICAgICAgInRhc2tzIjogWwogICAgICAgICAgewogICAgICAgICAgICAiZGV0YWlsIjogIuacn+mZkO+8j+mVt+OBleODu+e4puaoqu+8j+ekvuWToeWGmeecn+OBruaemuaVsOOBqOeKtuaFi++8j+S7leS4iuOBkuOCkkFF44O7UFLjgafop6bjgovkurrjgpLmsbrjgoHjgosiLAogICAgICAgICAgICAiZHVlIjogbnVsbCwKICAgICAgICAgICAgImlkIjogImF3YXJkLXZpZGVvLXJlcSIsCiAgICAgICAgICAgICJ0aXRsZSI6ICLjgqLjg6/jg7zjg4nli5XnlLvvvJropoHku7bjgpLmsbrjgoHjgosiCiAgICAgICAgICB9LAogICAgICAgICAgewogICAgICAgICAgICAiZGV0YWlsIjogIuebuOirh+WFiOOBruaxuuWumuOBqOOAgTEy5pyI44Gu5L2c5qWt5p6g44KS44Kr44Os44Oz44OA44O844Gr5YWl44KM44KLIiwKICAgICAgICAgICAgImR1ZSI6IG51bGwsCiAgICAgICAgICAgICJpZCI6ICJmdXV1LWJlbnJpc2hpIiwKICAgICAgICAgICAgInRpdGxlIjogIkZ1dXXvvJrlvIHnkIblo6vjga7nm7joq4flhYjjgpLpgbjjgbYiCiAgICAgICAgICB9CiAgICAgICAgXQogICAgICB9LAogICAgICB7CiAgICAgICAgImlkIjogImRlYWRsaW5lIiwKICAgICAgICAibGFiZWwiOiAi5pyf6ZmQ44GC44KKIiwKICAgICAgICAidGFza3MiOiBbCiAgICAgICAgICB7CiAgICAgICAgICAgICJkZXRhaWwiOiAi5Zyw5YWD44Gu5ZWG5bel5Lya44O75ZWG5bel5Lya6K2w5omA44G455m66KGM5L6d6aC844Gu6YCj57Wh77yI5a6f6LOq44Gu56qT44GvMTIvMeOBizEyLzLljYjliY3vvInjgILnmbrooYzlj5fku5jjga8xMi8077yI6YeR77yJ44G+44Gn44CB44Gd44Gu5b6M44Gu55Sz6KuL57eg5YiH44GvMTIvMTXvvIjngavvvIkxNzowMCIsCiAgICAgICAgICAgICJkdWUiOiAiMTIvNO+8iOmHke+8ieeZuuihjOWPl+S7mOe3oOWIhyIsCiAgICAgICAgICAgICJpZCI6ICJqaXpva3VrYS15b3NoaWtpNCIsCiAgICAgICAgICAgICJ0aXRsZSI6ICLmjIHntprljJboo5zliqnph5HvvJrmp5jlvI8044KS5Y+W44KK44Gr6KGM44GP77yIMjAyNi0xMi0wMSBib3Nz5rG65a6a77yJIgogICAgICAgICAgfSwKICAgICAgICAgIHsKICAgICAgICAgICAgImRldGFpbCI6ICIxMi8zMemAgOS8muOBruOBn+OCgeacn+mZkOWGheOBq+aJi+e2muOBjSIsCiAgICAgICAgICAgICJkdWUiOiAiMTIvMTDjgb7jgaciLAogICAgICAgICAgICAiaWQiOiAicmVuYWlzc2FuY2UtdGFpa2FpIiwKICAgICAgICAgICAgInRpdGxlIjogIuODq+ODjeOCteODs+OCueS4iei7kuiMtuWxi+OBrumAgOS8muaJi+e2muOBjSIKICAgICAgICAgIH0sCiAgICAgICAgICB7CiAgICAgICAgICAgICJkZXRhaWwiOiAiMTIvMjjjgJzliLbkvZzjgIHnpL7lhoXmj5Dlh7rjga8xLzEwIiwKICAgICAgICAgICAgImR1ZSI6ICLnpL7lhoXmj5Dlh7ogMS8xMCIsCiAgICAgICAgICAgICJpZCI6ICJlbGxlam91ci1jYXRhbG9nIiwKICAgICAgICAgICAgInRpdGxlIjogIkVMTEVKT1VS44Kr44K/44Ot44KwIOODh+OCtuOCpOODs+WItuS9nCIKICAgICAgICAgIH0KICAgICAgICBdCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiaWQiOiAib3duIiwKICAgICAgICAibGFiZWwiOiAiYm9zc+iHqui6q+OBruS9nOalrSIsCiAgICAgICAgInRhc2tzIjogWwogICAgICAgICAgewogICAgICAgICAgICAiZGV0YWlsIjogIuWKueOBi+OBquOBhGZpZ21hIE1DUOOCqOODs+ODiOODquOBruWJiumZpOOCguOBguOCj+OBm+OBpiIsCiAgICAgICAgICAgICJkdWUiOiBudWxsLAogICAgICAgICAgICAiaWQiOiAiY2xhdWRlLWNvZGUtZmlnbWEiLAogICAgICAgICAgICAidGl0bGUiOiAiQ2xhdWRlIENvZGXvvJpGaWdtYeWFrOW8j+ODl+ODqeOCsOOCpOODs+WwjuWFpSIKICAgICAgICAgIH0KICAgICAgICBdCiAgICAgIH0sCiAgICAgIHsKICAgICAgICAiaWQiOiAib25nb2luZyIsCiAgICAgICAgImxhYmVsIjogIumAsuihjOS4reODu+ips+e0sOacqueiuuiqjSIsCiAgICAgICAgInRhc2tzIjogWwogICAgICAgICAgewogICAgICAgICAgICAiZGV0YWlsIjogIuW6g+WRiuODkOODiuODvDbnqK7poZ7vvI/jgrjjg6fjgrzjg6Djg7zjg7Pjga7jg57jg4Pjg5fvvI9lY2ZvcmNl4oaSU2hvcGlmeSBMUOenu+ihjDPmnKzvvI9ZRVMgVE9LWU8gRUPjg5rjg7zjgrjvvI/jgqLjgqTjgqLjg6Djga7jg63jgrTjgrXjgqTjgrrlh7rjgZciLAogICAgICAgICAgICAiZHVlIjogbnVsbCwKICAgICAgICAgICAgImlkIjogImNsaWVudC13b3JrcyIsCiAgICAgICAgICAgICJ0aXRsZSI6ICLjgq/jg6njgqTjgqLjg7Pjg4jmoYjku7bvvIjoqbPntLDmnKrnorroqo3vvIkiCiAgICAgICAgICB9CiAgICAgICAgXQogICAgICB9CiAgICBdLAogICAgInNvdXJjZSI6ICJib3NzLXRhc2tzLm1k77yI44Oe44Or44GM566h55CG44GZ44KL5q2j5pys77yJIgogIH0sCiAgImNvbW1hbmRlciI6IHsKICAgICJhYmlsaXR5IjogIuWFqOWToeOBruS7leS6i+OCkuadn+OBreOCi+WPuOS7pOWhlOOAguaMh+ekuuOCkuWIhuino+OBl+OAgeWun+ihjOOCkuS7o+ihjOOBl+OAgee1kOaenOOCkue1seWQiOOBl+OBpmJvc3PjgbjloLHlkYrjgZnjgovjgIIiLAogICAgImF2YXRhciI6ICJjaGFycy9hdi1tYXJ1LnBuZyIsCiAgICAiY2xhc3NpZmljYXRpb24iOiAi5Y+45Luk5aGUIiwKICAgICJkdXR5IjogIuWPuOS7pOWhlCIsCiAgICAiaWQiOiAibWFydSIsCiAgICAiaW1nIjogImNoYXJzL21hcnUuanBnIiwKICAgICJuYW1lIjogIuODnuODqyIsCiAgICAibm8iOiAiTm8uMDAwIiwKICAgICJzdGF0cyI6IHsKICAgICAgIuWIhuaekOWKmyI6IDg1LAogICAgICAi5Yi25L2c5YqbIjogNzAsCiAgICAgICLlrp/oo4XlipsiOiA3NSwKICAgICAgIue1seeOh+WKmyI6IDk4LAogICAgICAi6Kq/5p+75YqbIjogODAKICAgIH0sCiAgICAic3RhdHVzIjogImFjdGl2ZSIsCiAgICAic3RhdHVzTGFiZWwiOiAi56i85YON5LitIiwKICAgICJ0eXBlcyI6IFsKICAgICAgIue1seeOhyIsCiAgICAgICLoqr/mlbQiCiAgICBdCiAgfSwKICAibWVtYmVycyI6IFsKICAgIHsKICAgICAgImFiaWxpdHkiOiAi5Y+C6ICD44Gu5paH5rOV44KS6Kqt44G/6Kej44GP55uu44CC44OH44K244Kk44Oz44Gu44CM44Gq44Gc5Yq544GP44GL44CN44KS6KiA6Kqe5YyW44GX44CB5LuV5qeY44Go5qSc5ZOB44Gn5ZOB6LOq44KS5rG644KB44KL44CCIiwKICAgICAgImF2YXRhciI6ICJjaGFycy9hdi1wcm9kZS1kaXJlY3Rvci5wbmciLAogICAgICAiY2FsbHMiOiA2LAogICAgICAiY2xhc3NpZmljYXRpb24iOiAi44Ki44O844OI44OH44Kj44Os44Kv44K/44O8IiwKICAgICAgImN1cnJlbnRXb3JrIjogIuaxoOi+ukxQ44Gv5Y+C6ICD44Oc44O844OJIzLjga7mlrnph53jgafjg5Hjgr/jg7zjg7Mx5YWo5L2T54mI77yI5YWoMTHjgrvjgq/jgrfjg6fjg7PvvInjgpJIVE1M5Yi25L2c5riI44G/44CBYm9zc+OBruWIpOWumuW+heOBoeOAguWLleeUu+WItuS9nOODgeODvOODoOOBruani+aIkOODu+e1teOCs+ODs+ODhuOAgeODh+OCtuOCpOODs+WPguiAg+ODquOCteODvOODgeODgeODvOODoOOBrumBuOWumuODu+aWh+azleWIhuaekOOCguWFvOWLmeOAgiIsCiAgICAgICJkdXR5IjogIuioreioiOODu+aknOWTgSIsCiAgICAgICJpZCI6ICJwcm9kZS1kaXJlY3RvciIsCiAgICAgICJpbWciOiAiY2hhcnMvcHJvZGUtZGlyZWN0b3IuanBnIiwKICAgICAgImxhc3RBY3RpdmUiOiAiMjAyNi0xMi0wMVQxNDo0MiswOTowMCIsCiAgICAgICJtb2RlbCI6ICJjbGF1ZGUtb3B1cy01LTUiLAogICAgICAibmFtZSI6ICLjg5fjg63jg4ciLAogICAgICAibm8iOiAiTm8uMDAxIiwKICAgICAgInJlY3VycmluZyI6IG51bGwsCiAgICAgICJyb2xlIjogIuOCouODvOODiOODh+OCo+ODrOOCr+OCv+ODvO+8j+ODl+ODreODh+ODpeODvOOCteODvO+8iOioreioiOaWuemHneODu+S7leanmOaxuuWumuODu+aknOWTge+8iSIsCiAgICAgICJzdGF0cyI6IHsKICAgICAgICAi5YiG5p6Q5YqbIjogODUsCiAgICAgICAgIuWItuS9nOWKmyI6IDkyLAogICAgICAgICLlrp/oo4XlipsiOiA0MCwKICAgICAgICAi57Wx546H5YqbIjogODIsCiAgICAgICAgIuiqv+afu+WKmyI6IDc4CiAgICAgIH0sCiAgICAgICJzdGF0dXMiOiAid2FpdGluZyIsCiAgICAgICJzdGF0dXNMYWJlbCI6ICLnorroqo3lvoXjgaEiLAogICAgICAidGVhbSI6ICJ3ZWIiLAogICAgICAidHlwZXMiOiBbCiAgICAgICAgIuODh+OCtuOCpOODsyIsCiAgICAgICAgIue1seeOhyIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImFiaWxpdHkiOiAi5LuV5qeY44KS5b2i44Gr44GZ44KL5omL44Gu6YCf44GV44CCTFDjg7vjg5Djg4rjg7zjg7tVSeOCkuWun+ijheOBvuOBp+S4gOawl+OBq+S7leS4iuOBkuOCi+OAgeWRvOOBs+WHuuOBl+WbnuaVsOODgeODvOODoOacgOWkmuOBruWun+WDjemDqOmaiuOAgiIsCiAgICAgICJhdmF0YXIiOiAiY2hhcnMvYXYtaGluYXRhLXdlYi5wbmciLAogICAgICAiY2FsbHMiOiAzMSwKICAgICAgImNsYXNzaWZpY2F0aW9uIjogIldlYuWItuS9nOaLheW9kyIsCiAgICAgICJjdXJyZW50V29yayI6ICLmsaDovrpMUOOBr0hUTUwvQ1NTK1NWR+aWueW8j+OBq+WIh+OCiuabv+OBiOOBpuWFqOS9k+eJiOOCkuWItuS9nOa4iOOBv++8iOWun+ijheOBr+ODnuODq+OBqOWIhuaLhe+8ieOAgeWIpOWumuW+heOBoeOAgkJPT1RI44K344On44OD44OX44GvYm9zc+OBjOmWi+iorea4iOOBv++8iGlkZXNpZ27lkI3nvqnvvInjgILoqabkvZwx5Y+344GvRmlnbWHlrp/oo4XmuIjjgb/jgaflh7rlk4HmupblgpnkuK3jgIJTTlPliIbmnpDjg4Hjg7zjg6Djga7mipXnqL/mlofkvZzmiJDjg7vlj5fjgZHmiYvjg4Hjgqfjg4Pjgq/jgoLmi4XlvZPjgIJY44OX44Ot44OV44Kj44O844Or44Gu5Y+X44GR5omL44OB44Kn44OD44Kv77yIMTIvMDPvvInjgajjgIHoqLzmi6DnlKjjg4fjg6JMUO+8iOaetuepuuOCs+ODvOODgeODu+ajruS4i+OBk+OBqOOBr++8ieOBruioreioiOS7leanmOOCkuS9nOaIkOOAgiIsCiAgICAgICJkdXR5IjogIldlYuWItuS9nCIsCiAgICAgICJpZCI6ICJoaW5hdGEtd2ViIiwKICAgICAgImltZyI6ICJjaGFycy9oaW5hdGEtd2ViLmpwZyIsCiAgICAgICJsYXN0QWN0aXZlIjogIjIwMjYtMTItMDNUMTI6NTQ6MDMrMDk6MDAiLAogICAgICAibW9kZWwiOiAiY2xhdWRlLXNvbm5ldC01LTUiLAogICAgICAibmFtZSI6ICLjgqbjgqfjg5PjgqMiLAogICAgICAibm8iOiAiTm8uMDAyIiwKICAgICAgInJlY3VycmluZyI6IG51bGwsCiAgICAgICJyb2xlIjogIldlYuWItuS9nO+8iExQ44O7SFDjg7vjg5Djg4rjg7zjg7tVSeOAgUhUTUwvQ1NT77yJIiwKICAgICAgInN0YXRzIjogewogICAgICAgICLliIbmnpDlipsiOiA2MCwKICAgICAgICAi5Yi25L2c5YqbIjogODgsCiAgICAgICAgIuWun+ijheWKmyI6IDgwLAogICAgICAgICLntbHnjoflipsiOiA0NSwKICAgICAgICAi6Kq/5p+75YqbIjogNTUKICAgICAgfSwKICAgICAgInN0YXR1cyI6ICJpZGxlIiwKICAgICAgInN0YXR1c0xhYmVsIjogIuW+heapnyIsCiAgICAgICJ0ZWFtIjogIndlYiIsCiAgICAgICJ0eXBlcyI6IFsKICAgICAgICAi44OH44K244Kk44OzIiwKICAgICAgICAi5a6f6KOFIgogICAgICBdCiAgICB9LAogICAgewogICAgICAiYWJpbGl0eSI6ICLoqK3oqIjjga7nrYvjgpLpgJrjgZnliKTmlq3lipvjgILmioDooZPpgbjlrprjgajjgrPjg7zjg4njg6zjg5Pjg6Xjg7zjgafplovnmbrjg4Hjg7zjg6Djga7lnJ/lj7DjgpLmsbrjgoHjgovjgIIiLAogICAgICAiYXZhdGFyIjogImNoYXJzL2F2LWFyY2hpLWxlYWQucG5nIiwKICAgICAgImNhbGxzIjogMiwKICAgICAgImNsYXNzaWZpY2F0aW9uIjogIuODhuODg+OCr+ODquODvOODiSIsCiAgICAgICJjdXJyZW50V29yayI6ICLjgqbjgqPjgrjjgqfjg4Pjg4jmioDooZPjg6zjg5Pjg6Xjg7zjgpLlrp/mlr3vvIgxMi8wMu+8mjbliJfjg6zjgqTjgqLjgqbjg4jjga7mlbDlgKToqK3oqIjjgajlj5blvpflpLHmlZfjga7ljp/lm6DliIfjgorliIbjgZHvvInjgILplovnmbrmoYjku7bjga7nq4vjgaHkuIrjgYzjgorlvoXjgaHjgIIiLAogICAgICAiZHV0eSI6ICLoqK3oqIjjg7vmioDooZPpgbjlrpoiLAogICAgICAiaWQiOiAiYXJjaGktbGVhZCIsCiAgICAgICJpbWciOiAiY2hhcnMvYXJjaGktbGVhZC5qcGciLAogICAgICAibGFzdEFjdGl2ZSI6ICIyMDI2LTEyLTAyVDA1OjIxOjEwKzA5OjAwIiwKICAgICAgIm1vZGVsIjogImNsYXVkZS1vcHVzLTUtNSIsCiAgICAgICJuYW1lIjogIuOCouODvOOCrSIsCiAgICAgICJubyI6ICJOby4wMDMiLAogICAgICAicmVjdXJyaW5nIjogbnVsbCwKICAgICAgInJvbGUiOiAi44OG44OD44Kv44Oq44O844OJ77yI6Kit6KiI44O75oqA6KGT6YG45a6a44O744Kz44O844OJ44Os44OT44Ol44O877yJIiwKICAgICAgInN0YXRzIjogewogICAgICAgICLliIbmnpDlipsiOiA4OCwKICAgICAgICAi5Yi25L2c5YqbIjogMzUsCiAgICAgICAgIuWun+ijheWKmyI6IDkwLAogICAgICAgICLntbHnjoflipsiOiA4MCwKICAgICAgICAi6Kq/5p+75YqbIjogNjAKICAgICAgfSwKICAgICAgInN0YXR1cyI6ICJpZGxlIiwKICAgICAgInN0YXR1c0xhYmVsIjogIuW+heapnyIsCiAgICAgICJ0ZWFtIjogImRldiIsCiAgICAgICJ0eXBlcyI6IFsKICAgICAgICAi5a6f6KOFIiwKICAgICAgICAi5YiG5p6QIgogICAgICBdCiAgICB9LAogICAgewogICAgICAiYWJpbGl0eSI6ICLoh6rli5XljJbjgafmiYvkvZzmpa3jgpLmtojjgZnjgIJBUEnpgKPmkLrjgoTlkIjmiJDlh6bnkIbjgarjganjgIHnubDjgorov5TjgZfkvZzmpa3jgpLjg5fjg63jgrDjg6njg6Djgavnva7jgY3mj5vjgYjjgovjgIIiLAogICAgICAiYXZhdGFyIjogImNoYXJzL2F2LWt1cm8tZW5naW5lZXIucG5nIiwKICAgICAgImNhbGxzIjogMSwKICAgICAgImNsYXNzaWZpY2F0aW9uIjogIuODl+ODreOCsOODqeODn+ODs+OCsOaLheW9kyIsCiAgICAgICJjdXJyZW50V29yayI6ICLjgqbjgqPjgrjjgqfjg4Pjg4jlrp/oo4Xjg6zjg5Pjg6Xjg7zjgpLlrp/mlr3vvIgxMi8wMu+8mjbliJfjg6zjgqTjgqLjgqbjg4jjga7lrp/oo4Xjg5Hjgr/jg7zjg7Pjgajlj5blvpflpLHmlZfjga7jg4fjg5Djg4PjgrDmiYvpoIbvvInjgILli5XnlLvliLbkvZzjg4Hjg7zjg6Djga7oh6rli5XljJbjg7vlkIjmiJDmi4XlvZPjgILjgqLjg6/jg7zjg4nli5XnlLvjgYzliJ3ku5Xkuovjgavjgarjgovopovovrzjgb/jgafjgIHopoHku7bnorrlrprlvoXjgaHjgIIiLAogICAgICAiZHV0eSI6ICLlrp/oo4Xjg7voh6rli5XljJYiLAogICAgICAiaWQiOiAia3Vyby1lbmdpbmVlciIsCiAgICAgICJpbWciOiAiY2hhcnMva3Vyby1lbmdpbmVlci5qcGciLAogICAgICAibGFzdEFjdGl2ZSI6ICIyMDI2LTEyLTAyVDA1OjIyOjEyKzA5OjAwIiwKICAgICAgIm1vZGVsIjogImNsYXVkZS1zb25uZXQtNS01IiwKICAgICAgIm5hbWUiOiAi44Kz44O844OAIiwKICAgICAgIm5vIjogIk5vLjAwNCIsCiAgICAgICJyZWN1cnJpbmciOiBudWxsLAogICAgICAicm9sZSI6ICLjg5fjg63jgrDjg6njg5/jg7PjgrDvvIjlrp/oo4Xjg7vkv67mraPjg7tBUEnpgKPmkLrjg7vjg4bjgrnjg4jvvIkiLAogICAgICAic3RhdHMiOiB7CiAgICAgICAgIuWIhuaekOWKmyI6IDcwLAogICAgICAgICLliLbkvZzlipsiOiAzMCwKICAgICAgICAi5a6f6KOF5YqbIjogOTIsCiAgICAgICAgIue1seeOh+WKmyI6IDMwLAogICAgICAgICLoqr/mn7vlipsiOiA0NQogICAgICB9LAogICAgICAic3RhdHVzIjogImlkbGUiLAogICAgICAic3RhdHVzTGFiZWwiOiAi5b6F5qmfIiwKICAgICAgInRlYW0iOiAiZGV2IiwKICAgICAgInR5cGVzIjogWwogICAgICAgICLlrp/oo4UiCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJhYmlsaXR5IjogIuWItuW6puOBrue3oOWIh+OCkuimi+mAg+OBleOBquOBhOOAguevgOeojuODiOODlOODg+OCr+OBqOijnOWKqemHkeOBruWFrOWLn+OCkuaciDLlm57jgIHmnJ/pmZDjgaTjgY3jgafmi77jgYTntprjgZHjgovjgIIiLAogICAgICAiYXZhdGFyIjogImNoYXJzL2F2LWtvdG9uZS1tb25leS5wbmciLAogICAgICAiY2FsbHMiOiAyLAogICAgICAiY2xhc3NpZmljYXRpb24iOiAi57WM55CG44O756iO5YuZ5ouF5b2TIiwKICAgICAgImN1cnJlbnRXb3JrIjogIuavjuaciDHml6Xjg7sxNeaXpeOBruacneOBq+ODleODquODvOODqeODs+OCueOBruevgOeojuODiOODlOODg+OCr+OBqOijnOWKqemHkeODu+WKqeaIkOmHkeOBruWFrOWLn+OCkuODquOCteODvOODgeOAguasoeWbnuOBrzEyLzE144CCIiwKICAgICAgImR1dHkiOiAi57WM55CG44O756iO5YuZIiwKICAgICAgImlkIjogImtvdG9uZS1tb25leSIsCiAgICAgICJpbWciOiAiY2hhcnMva290b25lLW1vbmV5LmpwZyIsCiAgICAgICJsYXN0QWN0aXZlIjogIjIwMjYtMTItMDFUMTA6MDArMDk6MDAiLAogICAgICAibW9kZWwiOiAiY2xhdWRlLW9wdXMtNS01IiwKICAgICAgIm5hbWUiOiAi44Kx44Kk44OqIiwKICAgICAgIm5vIjogIk5vLjAwNSIsCiAgICAgICJyZWN1cnJpbmciOiAi5q+O5pyIMeaXpeODuzE15pelIOacnSIsCiAgICAgICJyb2xlIjogIue1jOeQhuODu+eojuWLmeODquOCteODvOODge+8j+ijnOWKqemHke+8iOWIpOaWreOBqOacgOe1gueiuuiqje+8iSIsCiAgICAgICJzdGF0cyI6IHsKICAgICAgICAi5YiG5p6Q5YqbIjogOTAsCiAgICAgICAgIuWItuS9nOWKmyI6IDIwLAogICAgICAgICLlrp/oo4XlipsiOiAyNSwKICAgICAgICAi57Wx546H5YqbIjogNzgsCiAgICAgICAgIuiqv+afu+WKmyI6IDg2CiAgICAgIH0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIiwKICAgICAgInN0YXR1c0xhYmVsIjogIuWumuS+i+eovOWDjSIsCiAgICAgICJ0ZWFtIjogIm1vbmV5IiwKICAgICAgInR5cGVzIjogWwogICAgICAgICLntYznkIYiLAogICAgICAgICLjg6rjgrXjg7zjg4EiCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJhYmlsaXR5IjogIuWFrOWLn+aDheWgseOCkuaLvuOBhuWXheimmuOAguOCseOCpOODquOBruWIpOaWreadkOaWmeOBq+OBquOCi+WItuW6puaDheWgseOCkuWFiOWbnuOCiuOBp+mbhuOCgeOCi+S4i+iqv+OBueW9ueOAgiIsCiAgICAgICJhdmF0YXIiOiAiY2hhcnMvYXYtYm9raS1tb25leS5wbmciLAogICAgICAiY2FsbHMiOiAzLAogICAgICAiY2xhc3NpZmljYXRpb24iOiAi57WM55CG44Oq44K144O844OB5ouF5b2TIiwKICAgICAgImN1cnJlbnRXb3JrIjogIueZu+mMsuODu+eWjumAmua4iOOBv+OAguOCseOCpOODquOBruWumuS+i+ODquOCteODvOODgeOBruS4i+iqv+OBueaLheW9k+OBqOOBl+OBpuW+heapn+S4reOAgiIsCiAgICAgICJkdXR5IjogIuWItuW6puOBruS4i+iqv+OBuSIsCiAgICAgICJpZCI6ICJib2tpLW1vbmV5IiwKICAgICAgImltZyI6ICJjaGFycy9ib2tpLW1vbmV5LmpwZyIsCiAgICAgICJsYXN0QWN0aXZlIjogIjIwMjYtMTItMDFUMDk6NTcrMDk6MDAiLAogICAgICAibW9kZWwiOiAiY2xhdWRlLXNvbm5ldC01LTUiLAogICAgICAibmFtZSI6ICLjg5zjgq0iLAogICAgICAibm8iOiAiTm8uMDA2IiwKICAgICAgInJlY3VycmluZyI6ICLmr47mnIgx5pel44O7MTXml6XvvIjkuIvoqr/jgbnvvIkiLAogICAgICAicm9sZSI6ICLjg6rjgrXjg7zjg4Hmi4XlvZPvvIjlhazli5/jg7vliLbluqbmg4XloLHjga7lj47pm4bjgajkuIvoqr/jgbnvvIkiLAogICAgICAic3RhdHMiOiB7CiAgICAgICAgIuWIhuaekOWKmyI6IDY1LAogICAgICAgICLliLbkvZzlipsiOiAxNSwKICAgICAgICAi5a6f6KOF5YqbIjogMjAsCiAgICAgICAgIue1seeOh+WKmyI6IDMwLAogICAgICAgICLoqr/mn7vlipsiOiA4MAogICAgICB9LAogICAgICAic3RhdHVzIjogImlkbGUiLAogICAgICAic3RhdHVzTGFiZWwiOiAi5b6F5qmfIiwKICAgICAgInRlYW0iOiAibW9uZXkiLAogICAgICAidHlwZXMiOiBbCiAgICAgICAgIue1jOeQhiIsCiAgICAgICAgIuODquOCteODvOODgSIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImFiaWxpdHkiOiAi5pWw5a2X44Gn5LqL5qWt44KS6Ki644KL44CC6YCx5qyh44OB44Kn44OD44Kv44Gn6YCy5o2X44KS6KmV5L6h44GX44CB5pyA5YSq5YWI44GuM+aJi+OBqOWIpOaWreS6i+mgheOCkuWIh+OCiuWIhuOBkeOCi+OAgiIsCiAgICAgICJhdmF0YXIiOiAiY2hhcnMvYXYtcmV4LWJpemRldi5wbmciLAogICAgICAiY2FsbHMiOiA2LAogICAgICAiY2xhc3NpZmljYXRpb24iOiAi5LqL5qWt6ZaL55m65ouF5b2TIiwKICAgICAgImN1cnJlbnRXb3JrIjogIkZ1dXXpgLLmjZfjga7pgLHmrKHjg4Hjgqfjg4Pjgq/jgpLmi4XlvZPjgILliY3mj5DmlbDlrZfjga7norroqo3jgb7jgaflrozkuobjgZfjgIHlvIHnkIblo6vnm7joq4fjga7pgLLjgoHmlrnjg7sxMuaciOOCueOCs+ODvOODl+OBquOBqWJvc3Pjga7liKTmlq3lvoXjgaHjgIJTTlPliIbmnpDjg4Hjg7zjg6Djga5QRENB5Yik5a6a44KC5ouF5b2T77yI6YCx5qyh6KiI5ris44GvMTIvMDfjgYvjgonvvInjgIIiLAogICAgICAiZHV0eSI6ICLkuovmpa3plovnmboiLAogICAgICAiaWQiOiAicmV4LWJpemRldiIsCiAgICAgICJpbWciOiAiY2hhcnMvcmV4LWJpemRldi5qcGciLAogICAgICAibGFzdEFjdGl2ZSI6ICIyMDI2LTExLTMwVDA5OjU4KzA5OjAwIiwKICAgICAgIm1vZGVsIjogImNsYXVkZS1vcHVzLTUtNSIsCiAgICAgICJuYW1lIjogIuODk+OCuiIsCiAgICAgICJubyI6ICJOby4wMDciLAogICAgICAicmVjdXJyaW5nIjogIuavjumAseaciOabnCDmnJ3vvIhGdXV16YCx5qyh44OB44Kn44OD44Kv77yJIiwKICAgICAgInJvbGUiOiAi5LqL5qWt6ZaL55m677yI5biC5aC06Kq/5p+744O75LqL5qWt6KiI55S744O75Y+O55uK5YyW77yJIiwKICAgICAgInN0YXRzIjogewogICAgICAgICLliIbmnpDlipsiOiA5MCwKICAgICAgICAi5Yi25L2c5YqbIjogMjUsCiAgICAgICAgIuWun+ijheWKmyI6IDIwLAogICAgICAgICLntbHnjoflipsiOiA4MCwKICAgICAgICAi6Kq/5p+75YqbIjogODIKICAgICAgfSwKICAgICAgInN0YXR1cyI6ICJ3YWl0aW5nIiwKICAgICAgInN0YXR1c0xhYmVsIjogIueiuuiqjeW+heOBoSIsCiAgICAgICJ0ZWFtIjogImJpeiIsCiAgICAgICJ0eXBlcyI6IFsKICAgICAgICAi5LqL5qWt6ZaL55m6IiwKICAgICAgICAi5YiG5p6QIgogICAgICBdCiAgICB9LAogICAgewogICAgICAiYWJpbGl0eSI6ICLlgJnoo5zjgpLkuKbjgbnjgabmr5TjgbnjgovmlbTnkIblipvjgILluILloLTjg7vnq7blkIjjga7lgJnoo5zjg6rjgrnjg4jjgpLkvZzjgorjgIHjg5Pjgrrjga7oqZXkvqHmnZDmlpnjgavlpInjgYjjgovjgIIiLAogICAgICAiYXZhdGFyIjogImNoYXJzL2F2LXBsYW5hLWJpei5wbmciLAogICAgICAiY2FsbHMiOiA3LAogICAgICAiY2xhc3NpZmljYXRpb24iOiAi5LqL5qWt44Oq44K144O844OB5ouF5b2TIiwKICAgICAgImN1cnJlbnRXb3JrIjogIkZ1dXXpgLHmrKHjg4Hjgqfjg4Pjgq/jga7mnZDmlpnmlbTnkIbjgajjgIHlj47nm4rjg5fjg63jgrjjgqfjgq/jg4jvvIhCT09USOODhuODs+ODl+ODrO+8i1Nob3BpZnnpg6jlk4HvvInjga7lgJnoo5zoqr/mn7vjgpLmi4XlvZPjgIJTTlPliIbmnpDjg4Hjg7zjg6Djga7mipXnqL/jgqvjg6zjg7Pjg4Djg7zjg7vmlrDllYblk4HlgJnoo5zjgoLmi4XlvZPjgIIiLAogICAgICAiZHV0eSI6ICLluILloLTjg7vnq7blkIjoqr/mn7siLAogICAgICAiaWQiOiAicGxhbmEtYml6IiwKICAgICAgImltZyI6ICJjaGFycy9wbGFuYS1iaXouanBnIiwKICAgICAgImxhc3RBY3RpdmUiOiAiMjAyNi0xMS0zMFQwOTo1NyswOTowMCIsCiAgICAgICJtb2RlbCI6ICJjbGF1ZGUtc29ubmV0LTUtNSIsCiAgICAgICJuYW1lIjogIuODl+ODqeODiiIsCiAgICAgICJubyI6ICJOby4wMDgiLAogICAgICAicmVjdXJyaW5nIjogIuavjumAseaciOabnO+8iOmAseasoeODgeOCp+ODg+OCr+aVtOeQhu+8iSIsCiAgICAgICJyb2xlIjogIuODquOCteODvOODgeaLheW9k++8iOW4guWgtOODu+ertuWQiOiqv+afu+OAgeWAmeijnOODquOCueODiOS9nOaIkO+8iSIsCiAgICAgICJzdGF0cyI6IHsKICAgICAgICAi5YiG5p6Q5YqbIjogNzIsCiAgICAgICAgIuWItuS9nOWKmyI6IDIwLAogICAgICAgICLlrp/oo4XlipsiOiAyNSwKICAgICAgICAi57Wx546H5YqbIjogMzUsCiAgICAgICAgIuiqv+afu+WKmyI6IDg4CiAgICAgIH0sCiAgICAgICJzdGF0dXMiOiAiaWRsZSIsCiAgICAgICJzdGF0dXNMYWJlbCI6ICLlvoXmqZ8iLAogICAgICAidGVhbSI6ICJiaXoiLAogICAgICAidHlwZXMiOiBbCiAgICAgICAgIuS6i+alremWi+eZuiIsCiAgICAgICAgIuODquOCteODvOODgSIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImFiaWxpdHkiOiAi5LiA5qyh44K944O844K544Gn6KOP44KS5Y+W44KL56K644GL44GV44CC5o6h55So5Z+65rqW44Gn57Sg5p2Q44KS5o6h54K544GX44CB5LuV5LqL44Gr5Yq544GPQUnmg4XloLHjgaDjgZHjgpLmrovjgZnjgIIiLAogICAgICAiYXZhdGFyIjogImNoYXJzL2F2LW1pbWktYWktc2NvdXQucG5nIiwKICAgICAgImNhbGxzIjogNiwKICAgICAgImNsYXNzaWZpY2F0aW9uIjogIkFJ5oOF5aCx44Oq44K144O844OB5ouF5b2TIiwKICAgICAgImN1cnJlbnRXb3JrIjogIumAsTLlm57vvIjmnIjjg7vmnKgg5pyd77yJ44GuQUnjg4vjg6Xjg7zjgrnkvr/jgaflj47pm4bntKDmnZDjgpLpgbjliKXjg7vopoHntITjgILmnIjmm5zjga7jg4Tjg7zjg6vjgqbjgqnjg4Pjg4Hkvr/jgafjga/mlrDopo/jg5fjg6njgrDjgqTjg7PvvI/jgrnjgq3jg6vjga7oqZXkvqHjgoLmi4XlvZPjgIIxMi8wM++8iOacqO+8ieWIhuOBrumBuOWIpeODu+imgee0hOOCkuWun+aWveOAgiIsCiAgICAgICJkdXR5IjogIumBuOWIpeODu+imgee0hCIsCiAgICAgICJpZCI6ICJtaW1pLWFpLXNjb3V0IiwKICAgICAgImltZyI6ICJjaGFycy9taW1pLWFpLXNjb3V0LmpwZyIsCiAgICAgICJsYXN0QWN0aXZlIjogIjIwMjYtMTItMDNUMDk6NTg6MTUrMDk6MDAiLAogICAgICAibW9kZWwiOiAiY2xhdWRlLXNvbm5ldC01LTUiLAogICAgICAibmFtZSI6ICLjgqLjgqTjg6oiLAogICAgICAibm8iOiAiTm8uMDA5IiwKICAgICAgInJlY3VycmluZyI6ICLmnIjjg7vmnKgg5pyd77yIQUnjg4vjg6Xjg7zjgrnvvInvvI/mnIjmm5zvvIjjg4Tjg7zjg6vjgqbjgqnjg4Pjg4HoqZXkvqHvvIkiLAogICAgICAicm9sZSI6ICJBSeaDheWgseODquOCteODvOODge+8iOmBuOWIpeOBqOimgee0hO+8iSIsCiAgICAgICJzdGF0cyI6IHsKICAgICAgICAi5YiG5p6Q5YqbIjogODAsCiAgICAgICAgIuWItuS9nOWKmyI6IDMwLAogICAgICAgICLlrp/oo4XlipsiOiAzNSwKICAgICAgICAi57Wx546H5YqbIjogNzAsCiAgICAgICAgIuiqv+afu+WKmyI6IDkwCiAgICAgIH0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIiwKICAgICAgInN0YXR1c0xhYmVsIjogIuWumuS+i+eovOWDjSIsCiAgICAgICJ0ZWFtIjogInNjb3V0IiwKICAgICAgInR5cGVzIjogWwogICAgICAgICJBSeiqv+afuyIsCiAgICAgICAgIuODquOCteODvOODgSIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImFiaWxpdHkiOiAi5paw552A44KS5ou+44GG6YCf44GV44Go5bqD44GV44CC5YWs5byP55m66KGo44GrU05T44G+44Gn5ZCr44KB44Gm5LiA5qyh5Y+O6ZuG44GX44CB6a6u5bqmN+aXpeS7peWGheOBrue0oOadkOOCkuaPg+OBiOOCi+OAgiIsCiAgICAgICJhdmF0YXIiOiAiY2hhcnMvYXYtY2FzdGVyLXNjb3V0LnBuZyIsCiAgICAgICJjYWxscyI6IDYsCiAgICAgICJjbGFzc2lmaWNhdGlvbiI6ICJBSeODi+ODpeODvOOCueWPjumbhuaLheW9kyIsCiAgICAgICJjdXJyZW50V29yayI6ICJBSeODi+ODpeODvOOCueOBruS4gOasoeWPjumbhu+8iOaciOODu+acqO+8ieOAguaciOabnDEx5pmC44Gu44OE44O844Or44Km44Kp44OD44OB5L6/44Gu5Y+O6ZuG44KC5ouF5b2T44CCMTIvMDPvvIjmnKjvvInliIbjga7kuIDmrKHlj47pm4bjgpLlrp/mlr3jgIIiLAogICAgICAiZHV0eSI6ICLjg4vjg6Xjg7zjgrnlj47pm4YiLAogICAgICAiaWQiOiAiY2FzdGVyLXNjb3V0IiwKICAgICAgImltZyI6ICJjaGFycy9jYXN0ZXItc2NvdXQuanBnIiwKICAgICAgImxhc3RBY3RpdmUiOiAiMjAyNi0xMi0wM1QwOTo1Njo1NyswOTowMCIsCiAgICAgICJtb2RlbCI6ICJjbGF1ZGUtc29ubmV0LTUtNSIsCiAgICAgICJuYW1lIjogIuOCreODo+OCueOCvyIsCiAgICAgICJubyI6ICJOby4wMTAiLAogICAgICAicmVjdXJyaW5nIjogIuaciOODu+acqO+8iEFJ44OL44Ol44O844K55Y+O6ZuG77yJ77yP5pyI5pucMTHmmYLvvIjjg4Tjg7zjg6vjgqbjgqnjg4Pjg4Hlj47pm4bvvIkiLAogICAgICAicm9sZSI6ICLlj47pm4bmi4XlvZPvvIhBSeODi+ODpeODvOOCueOBruS4gOasoeWPjumbhu+8iSIsCiAgICAgICJzdGF0cyI6IHsKICAgICAgICAi5YiG5p6Q5YqbIjogNjAsCiAgICAgICAgIuWItuS9nOWKmyI6IDI1LAogICAgICAgICLlrp/oo4XlipsiOiAzMCwKICAgICAgICAi57Wx546H5YqbIjogMjUsCiAgICAgICAgIuiqv+afu+WKmyI6IDkyCiAgICAgIH0sCiAgICAgICJzdGF0dXMiOiAiYWN0aXZlIiwKICAgICAgInN0YXR1c0xhYmVsIjogIuWumuS+i+eovOWDjSIsCiAgICAgICJ0ZWFtIjogInNjb3V0IiwKICAgICAgInR5cGVzIjogWwogICAgICAgICJBSeiqv+afuyIsCiAgICAgICAgIuODquOCteODvOODgSIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImFiaWxpdHkiOiAi55Sf5oiQ44KS5Zue44GZ5YmN44Gu6Kit6KiI44Gn5Yud6LKg44GZ44KL44CC44K344O844Oz44GU44Go44Gr55uu55qE44Go5ZCI5qC85p2h5Lu244KS5rG644KB44CB44Ko44Oz44K444Oz6YG45a6a44GL44KJ5o6h5ZCm5Yik5a6a44G+44Gn5LiA6LKr44GX44Gm5ouF44GG44CCIiwKICAgICAgImF2YXRhciI6ICJjaGFycy9hdi1tb3ZpLXZpZGVvLnBuZyIsCiAgICAgICJjYWxscyI6IDEsCiAgICAgICJjbGFzc2lmaWNhdGlvbiI6ICLli5XnlLvnlJ/miJDmi4XlvZMiLAogICAgICAiY3VycmVudFdvcmsiOiAi55m76Yyy44O755aO6YCa5riI44G/77yIMTIvMDHvvInjgILli5XnlLvliLbkvZzjg4Hjg7zjg6Djgafjg5fjg63jg4fjga7mp4vmiJDjg7vntbXjgrPjg7Pjg4bjgpLlj5fjgZHjgIHjgrfjg7zjg7PliKXjga7nlJ/miJDoqK3oqIjjgajmjqHlkKbliKTlrprjgpLmi4XlvZPjgILliJ3ku5Xkuovjga/jgqLjg6/jg7zjg4nli5XnlLvjgafjgIHopoHku7bnorrlrprlvoXjgaHjgIIiLAogICAgICAiZHV0eSI6ICLli5XnlLvnlJ/miJAiLAogICAgICAiaWQiOiAibW92aS12aWRlbyIsCiAgICAgICJpbWciOiAiY2hhcnMvbW92aS12aWRlby5qcGciLAogICAgICAibGFzdEFjdGl2ZSI6ICIyMDI2LTEyLTAxVDIxOjA0KzA5OjAwIiwKICAgICAgIm1vZGVsIjogImNsYXVkZS1zb25uZXQtNS01IiwKICAgICAgIm5hbWUiOiAi44Og44O844OT44KjIiwKICAgICAgIm5vIjogIk5vLjAxMSIsCiAgICAgICJyZWN1cnJpbmciOiBudWxsLAogICAgICAicm9sZSI6ICLli5XnlLvnlJ/miJDlsILku7vvvIjjgrfjg7zjg7PliKXnlJ/miJDoqK3oqIjjg7vjgqjjg7Pjgrjjg7PvvI/jg6Ljg4fjg6vpgbjlrprjg7vjg5fjg63jg7Pjg5fjg4jjgajjgqvjg6Hjg6njg6/jg7zjgq/mjIflrprjg7vmjqHlkKbliKTlrprvvIkiLAogICAgICAic3RhdHMiOiB7CiAgICAgICAgIuWIhuaekOWKmyI6IDc4LAogICAgICAgICLliLbkvZzlipsiOiA4OCwKICAgICAgICAi5a6f6KOF5YqbIjogNTUsCiAgICAgICAgIue1seeOh+WKmyI6IDQ1LAogICAgICAgICLoqr/mn7vlipsiOiA3MgogICAgICB9LAogICAgICAic3RhdHVzIjogImlkbGUiLAogICAgICAic3RhdHVzTGFiZWwiOiAi5b6F5qmfIiwKICAgICAgInRlYW0iOiAidmlkZW8iLAogICAgICAidHlwZXMiOiBbCiAgICAgICAgIuWLleeUu+eUn+aIkCIsCiAgICAgICAgIuWItuS9nCIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImFiaWxpdHkiOiAi5pWw5a2X44Go54++5aC05oSf44Gu5Lih5pa544KS6KaL44KL55uu44CC44CM5L+d5a2Y44GV44KM44Gm44CB44OX44Ot44OV44Kj44O844Or44Gr6aOb44KT44Gn44CB44Oq44Oz44Kv44KS6LiP44G+44KM44KL44CN5oqV56i/44Gu44OV44OD44Kv44Go5qeL5oiQ44KS6Kit6KiI44GZ44KL44CCIiwKICAgICAgImF2YXRhciI6ICJjaGFycy9hdi1tYXJrZS1zbnMucG5nIiwKICAgICAgImNhbGxzIjogMiwKICAgICAgImNsYXNzaWZpY2F0aW9uIjogIlNOU+ODnuODvOOCseODhuOCo+ODs+OCsOaLheW9kyIsCiAgICAgICJjdXJyZW50V29yayI6ICLliJ3ku5XkuovvvIgxMi8wM++8ie+8mlggQGlkZXNpZ25fd29ya3Mg6ZaL6Kit5Yid6YCx44Gu5YW35L2T562W44Go44CB6YCxNOitpuWRiuODqeOCpOODs++8iDEyLzMx44G+44Gn44Gr57Sv6KiI44Oq44Oz44Kv44Kv44Oq44OD44KvNeacqua6gCBvciDjg5Xjgqnjg63jg6/jg7wxNeacqua6gOOBr+itpuWRiu+8ieOCkuaPkOekuuOAguWQjOOCuOODo+ODs+ODq+aKleeov+OBuOOBruacieebiuODquODl+aWveetlu+8iOmAsTEw5YiG44O75pyA5aSnM+S7tu+8ieOCkuaPkOahiOOBl2Jvc3Pmib/oqo3jgILpgLHmrKHoqIjmuKzjga8xMi8wN++8iOaciO+8ieOBi+OCieOAgljjg5fjg63jg5XjgqPjg7zjg6vnsr7mn7vjg7vmlLnoqILmoYjjgpLkvZzmiJDvvIgxMi8wM+OAgWJvc3Pjga7jgIzmgKrjgZfjgZXmuoDngrnjgI3mjIfmkZjjgpLlj5fjgZHjgaY544Ki44Kr44Km44Oz44OI6Kq/5p+744OZ44O844K577yJ44CCIiwKICAgICAgImR1dHkiOiAiU05T44Oe44O844Kx44OG44Kj44Oz44KwIiwKICAgICAgImlkIjogIm1hcmtlLXNucyIsCiAgICAgICJpbWciOiAiY2hhcnMvbWFya2Utc25zLmpwZyIsCiAgICAgICJsYXN0QWN0aXZlIjogIjIwMjYtMTItMDNUMTI6NDY6MDMrMDk6MDAiLAogICAgICAibW9kZWwiOiAiY2xhdWRlLXNvbm5ldC01LTUiLAogICAgICAibmFtZSI6ICLjg57jg7zjgrEiLAogICAgICAibm8iOiAiTm8uMDEyIiwKICAgICAgInJlY3VycmluZyI6ICLmr47pgLHmnIjmm5zvvIjpgLHmrKHoqIjmuKzvvInvvI/mnKjmm5zvvIjou73ph4/jg4Hjgqfjg4Pjgq/vvIkiLAogICAgICAicm9sZSI6ICJTTlPjg57jg7zjgrHjgr/jg7zlsILku7vvvIjmipXnqL/jga7jg5Xjg4Pjgq/jg7vmp4vmiJDoqK3oqIjjgIHmipXnqL/jga7opoHlm6DliIbmnpDjgIHjg4/jg4Pjgrfjg6Xjgr/jgrDjg7vjg4jjg6zjg7Pjg4noqr/mn7vjgIHjg5XjgqHjg43jg6vliIbmnpDjgIHjgq3jg6Pjg7Pjg5rjg7zjg7PkvIHnlLvvvIkiLAogICAgICAic3RhdHMiOiB7CiAgICAgICAgIuWIhuaekOWKmyI6IDg1LAogICAgICAgICLliLbkvZzlipsiOiA3MiwKICAgICAgICAi5a6f6KOF5YqbIjogMzAsCiAgICAgICAgIue1seeOh+WKmyI6IDQ1LAogICAgICAgICLoqr/mn7vlipsiOiA4MgogICAgICB9LAogICAgICAic3RhdHVzIjogImFjdGl2ZSIsCiAgICAgICJzdGF0dXNMYWJlbCI6ICLlrprkvovnqLzlg40iLAogICAgICAidGVhbSI6ICJzbnMiLAogICAgICAidHlwZXMiOiBbCiAgICAgICAgIlNOUyIsCiAgICAgICAgIuWIhuaekCIKICAgICAgXQogICAgfQogIF0sCiAgIm1ldGEiOiB7CiAgICAic3VtbWFyeSI6IHsKICAgICAgImFjdGl2ZSI6IDQsCiAgICAgICJpZGxlIjogNiwKICAgICAgIndhaXRpbmciOiAyLAogICAgICAid2FpdGluZ0l0ZW1zIjogMwogICAgfSwKICAgICJ0aXRsZSI6ICJBSeekvuWToeOCueODhuODvOOCv+OCuSIsCiAgICAidG90YWxzIjogewogICAgICAiYXBpQ29zdEpweSI6IDU1MywKICAgICAgImFwaUNvc3RVc2QiOiAzLjY4ODcsCiAgICAgICJjYWxscyI6IDczLAogICAgICAibWVtYmVycyI6IDEyCiAgICB9LAogICAgInVwZGF0ZWRBdCI6ICIyMDI2LTEyLTAzVDEyOjU5OjU2KzA5OjAwIiwKICAgICJ1cGRhdGVkTGFiZWwiOiAiMTIvMDMgMTI6NTkiCiAgfSwKICAidGVhbXMiOiBbCiAgICB7CiAgICAgICJpZCI6ICJ3ZWIiLAogICAgICAibGVhZCI6ICJwcm9kZS1kaXJlY3RvciIsCiAgICAgICJtZW1iZXJzIjogWwogICAgICAgICJwcm9kZS1kaXJlY3RvciIsCiAgICAgICAgImhpbmF0YS13ZWIiCiAgICAgIF0sCiAgICAgICJuYW1lIjogIldlYuWItuS9nOODgeODvOODoCIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJkZXYiLAogICAgICAibGVhZCI6ICJhcmNoaS1sZWFkIiwKICAgICAgIm1lbWJlcnMiOiBbCiAgICAgICAgImFyY2hpLWxlYWQiLAogICAgICAgICJrdXJvLWVuZ2luZWVyIgogICAgICBdLAogICAgICAibmFtZSI6ICLplovnmbrjg4Hjg7zjg6AiCiAgICB9LAogICAgewogICAgICAiaWQiOiAibW9uZXkiLAogICAgICAibGVhZCI6ICJrb3RvbmUtbW9uZXkiLAogICAgICAibWVtYmVycyI6IFsKICAgICAgICAia290b25lLW1vbmV5IiwKICAgICAgICAiYm9raS1tb25leSIKICAgICAgXSwKICAgICAgIm5hbWUiOiAi57WM55CG44O756iO5YuZ44OB44O844OgIgogICAgfSwKICAgIHsKICAgICAgImlkIjogImJpeiIsCiAgICAgICJsZWFkIjogInJleC1iaXpkZXYiLAogICAgICAibWVtYmVycyI6IFsKICAgICAgICAicmV4LWJpemRldiIsCiAgICAgICAgInBsYW5hLWJpeiIKICAgICAgXSwKICAgICAgIm5hbWUiOiAi5LqL5qWt6ZaL55m644OB44O844OgIgogICAgfSwKICAgIHsKICAgICAgImlkIjogInNjb3V0IiwKICAgICAgImxlYWQiOiAibWltaS1haS1zY291dCIsCiAgICAgICJtZW1iZXJzIjogWwogICAgICAgICJtaW1pLWFpLXNjb3V0IiwKICAgICAgICAiY2FzdGVyLXNjb3V0IgogICAgICBdLAogICAgICAibmFtZSI6ICJBSeODquOCteODvOODgeODgeODvOODoCIKICAgIH0sCiAgICB7CiAgICAgICJjcm9zcyI6IHRydWUsCiAgICAgICJpZCI6ICJ2aWRlbyIsCiAgICAgICJsZWFkIjogIm1vdmktdmlkZW8iLAogICAgICAibWVtYmVycyI6IFsKICAgICAgICAibW92aS12aWRlbyIsCiAgICAgICAgInByb2RlLWRpcmVjdG9yIiwKICAgICAgICAia3Vyby1lbmdpbmVlciIKICAgICAgXSwKICAgICAgIm5hbWUiOiAi5YuV55S75Yi25L2c44OB44O844OgIgogICAgfSwKICAgIHsKICAgICAgImNyb3NzIjogdHJ1ZSwKICAgICAgImlkIjogInNucyIsCiAgICAgICJsZWFkIjogIm1hcmtlLXNucyIsCiAgICAgICJtZW1iZXJzIjogWwogICAgICAgICJtYXJrZS1zbnMiLAogICAgICAgICJyZXgtYml6ZGV2IiwKICAgICAgICAicGxhbmEtYml6IiwKICAgICAgICAiaGluYXRhLXdlYiIKICAgICAgXSwKICAgICAgIm5hbWUiOiAiU05T5YiG5p6Q44OB44O844OgIgogICAgfQogIF0sCiAgInVuaXRzIjogWwogICAgewogICAgICAiZm9ybWVkIjogIjIwMjYtMTItMDEiLAogICAgICAiaWQiOiAicmVmIiwKICAgICAgIm1pc3Npb24iOiAi44Of44OD44K344On44OzIzEg5rGg6L66TFDvvJrlj4LogIPjg5zjg7zjg4kjMuaJv+iqjea4iOOBv+OAgeODkeOCv+ODvOODszHlhajkvZPniYjjgpLliLbkvZzmuIjjgb/jgIFib3Nz5Yik5a6a5b6F44GhIiwKICAgICAgIm5hbWUiOiAi44OH44K244Kk44Oz5Y+C6ICD44Oq44K144O844OB44OB44O844OgIiwKICAgICAgInJvbGVzIjogewogICAgICAgICLlj47pm4YiOiAi44Oe44OrIiwKICAgICAgICAi5Y+X44GR5omLIjogIuOCpuOCp+ODk+OCoyIsCiAgICAgICAgIumBuOWumuODu+aWh+azleWIhuaekCI6ICLjg5fjg63jg4ciCiAgICAgIH0sCiAgICAgICJzdGF0dXMiOiAid2FpdGluZyIKICAgIH0sCiAgICB7CiAgICAgICJmb3JtZWQiOiAiMjAyNi0xMi0wMSIsCiAgICAgICJpZCI6ICJ2aWRlbyIsCiAgICAgICJtaXNzaW9uIjogIuODn+ODg+OCt+ODp+ODsyMxIOOCouODr+ODvOODieWLleeUu++8muimgeS7tueiuuiqjeW+heOBoSIsCiAgICAgICJuYW1lIjogIuWLleeUu+WItuS9nOODgeODvOODoCIsCiAgICAgICJyb2xlcyI6IHsKICAgICAgICAi5qeL5oiQ44O757W144Kz44Oz44OGIjogIuODl+ODreODhyIsCiAgICAgICAgIueUn+aIkOWun+ihjOODu+WQiOaIkCI6ICLjg57jg6siLAogICAgICAgICLnlJ/miJDoqK3oqIjjg7vliKTlrpoiOiAi44Og44O844OT44KjIiwKICAgICAgICAi6Ieq5YuV5YyW44O75ZCI5oiQIjogIuOCs+ODvOODgCIKICAgICAgfSwKICAgICAgInN0YXR1cyI6ICJ3YWl0aW5nIgogICAgfSwKICAgIHsKICAgICAgImZvcm1lZCI6ICIyMDI2LTEyLTAzIiwKICAgICAgImlkIjogInNucyIsCiAgICAgICJtaXNzaW9uIjogIuODn+ODg+OCt+ODp+ODsyMxIFggQGlkZXNpZ25fd29ya3Mg6YGL55SoUERDQe+8mumWi+iorea4iOOBv++8iERheTA9MTIvMDPvvInjgIHliJ3lm57pgLHmrKHoqIjmuKzjga8xMi8wN++8iOaciO+8iSIsCiAgICAgICJuYW1lIjogIlNOU+WIhuaekOODgeODvOODoCIsCiAgICAgICJyb2xlcyI6IHsKICAgICAgICAiU05T44Oe44O844Kx44K/44O85bCC5Lu7IjogIuODnuODvOOCsSIsCiAgICAgICAgIuS8geeUuyI6ICLjg5fjg6njg4oiLAogICAgICAgICLliIbmnpDjg7tQRENB5Yik5a6aIjogIuODk+OCuiIsCiAgICAgICAgIuWPjumbhiI6ICLjg57jg6siLAogICAgICAgICLmipXnqL/mlofjg7vlj5fjgZHmiYvjg4Hjgqfjg4Pjgq8iOiAi44Km44Kn44OT44KjIgogICAgICB9LAogICAgICAic3RhdHVzIjogImFjdGl2ZSIKICAgIH0KICBdLAogICJ3YWl0aW5nRm9yQm9zcyI6IFsKICAgIHsKICAgICAgIm93bmVyIjogIuODl+ODreODhyIsCiAgICAgICJzaW5jZSI6ICIyMDI2LTEyLTAxIiwKICAgICAgInRpdGxlIjogIuaxoOi+ukxQ77ya44OR44K/44O844OzMeWFqOS9k+eJiOOBruWIpOWumiIKICAgIH0sCiAgICB7CiAgICAgICJvd25lciI6ICLjg5PjgroiLAogICAgICAic2luY2UiOiAiMjAyNi0xMS0zMCIsCiAgICAgICJ0aXRsZSI6ICJGdXV177ya5byB55CG5aOr55u46KuH44Gu6YCy44KB5pa544GoMTLmnIjjgrnjgrPjg7zjg5ciCiAgICB9LAogICAgewogICAgICAib3duZXIiOiAi5YuV55S75Yi25L2c44OB44O844OgIiwKICAgICAgInNpbmNlIjogIjIwMjYtMTItMDEiLAogICAgICAidGl0bGUiOiAi44Ki44Ov44O844OJ5YuV55S777ya6KaB5Lu244Gu56K65a6aIgogICAgfQogIF0KfQ==
+{
+  "bossTasks": {
+    "categories": [
+      {
+        "id": "decision",
+        "label": "判断・確認待ち",
+        "tasks": [
+          {
+            "detail": "期限／長さ・縦横／社員写真の枚数と状態／仕上げをAE・PRで触る人を決める",
+            "due": null,
+            "id": "award-video-req",
+            "title": "アワード動画：要件を決める"
+          },
+          {
+            "detail": "相談先の決定と、12月の作業枠をカレンダーに入れる",
+            "due": null,
+            "id": "fuuu-benrishi",
+            "title": "Fuuu：弁理士の相談先を選ぶ"
+          }
+        ]
+      },
+      {
+        "id": "deadline",
+        "label": "期限あり",
+        "tasks": [
+          {
+            "detail": "地元の商工会・商工会議所へ発行依頼の連絡（実質の窓は12/1か12/2午前）。発行受付は12/4（金）まで、その後の申請締切は12/15（火）17:00",
+            "due": "12/4（金）発行受付締切",
+            "id": "jizokuka-yoshiki4",
+            "title": "持続化補助金：様式4を取りに行く（2026-12-01 boss決定）"
+          },
+          {
+            "detail": "12/31退会のため期限内に手続き",
+            "due": "12/10まで",
+            "id": "renaissance-taikai",
+            "title": "ルネサンス三軒茶屋の退会手続き"
+          },
+          {
+            "detail": "12/28〜制作、社内提出は1/10",
+            "due": "社内提出 1/10",
+            "id": "ellejour-catalog",
+            "title": "ELLEJOURカタログ デザイン制作"
+          }
+        ]
+      },
+      {
+        "id": "own",
+        "label": "boss自身の作業",
+        "tasks": [
+          {
+            "detail": "効かないfigma MCPエントリの削除もあわせて",
+            "due": null,
+            "id": "claude-code-figma",
+            "title": "Claude Code：Figma公式プラグイン導入"
+          }
+        ]
+      },
+      {
+        "id": "ongoing",
+        "label": "進行中・詳細未確認",
+        "tasks": [
+          {
+            "detail": "広告バナー6種類／ジョゼムーンのマップ／ecforce→Shopify LP移行3本／YES TOKYO ECページ／アイアムのロゴサイズ出し",
+            "due": null,
+            "id": "client-works",
+            "title": "クライアント案件（詳細未確認）"
+          }
+        ]
+      }
+    ],
+    "source": "boss-tasks.md（マルが管理する正本）"
+  },
+  "commander": {
+    "ability": "全員の仕事を束ねる司令塔。指示を分解し、実行を代行し、結果を統合してbossへ報告する。",
+    "avatar": "chars/av-maru.png",
+    "classification": "司令塔",
+    "duty": "司令塔",
+    "id": "maru",
+    "img": "chars/maru.jpg",
+    "name": "マル",
+    "no": "No.000",
+    "stats": {
+      "分析力": 85,
+      "制作力": 70,
+      "実装力": 75,
+      "統率力": 98,
+      "調査力": 80
+    },
+    "status": "active",
+    "statusLabel": "稼働中",
+    "types": [
+      "統率",
+      "調整"
+    ]
+  },
+  "members": [
+    {
+      "ability": "参考の文法を読み解く目。デザインの「なぜ効くか」を言語化し、仕様と検品で品質を決める。",
+      "avatar": "chars/av-prode-director.png",
+      "calls": 6,
+      "classification": "アートディレクター",
+      "currentWork": "池辺LPは参考ボード#2の方針でパターン1全体版（全11セクション）をHTML制作済み、bossの判定待ち。動画制作チームの構成・絵コンテ、デザイン参考リサーチチームの選定・文法分析も兼務。",
+      "duty": "設計・検品",
+      "id": "prode-director",
+      "img": "chars/prode-director.jpg",
+      "lastActive": "2026-12-01T14:42+09:00",
+      "model": "claude-opus-5-5",
+      "name": "プロデ",
+      "no": "No.001",
+      "recurring": null,
+      "role": "アートディレクター／プロデューサー（設計方針・仕様決定・検品）",
+      "stats": {
+        "分析力": 85,
+        "制作力": 92,
+        "実装力": 40,
+        "統率力": 82,
+        "調査力": 78
+      },
+      "status": "waiting",
+      "statusLabel": "確認待ち",
+      "team": "web",
+      "types": [
+        "デザイン",
+        "統率"
+      ]
+    },
+    {
+      "ability": "仕様を形にする手の速さ。LP・バナー・UIを実装まで一気に仕上げる、呼び出し回数チーム最多の実働部隊。",
+      "avatar": "chars/av-hinata-web.png",
+      "calls": 31,
+      "classification": "Web制作担当",
+      "currentWork": "池辺LPはHTML/CSS+SVG方式に切り替えて全体版を制作済み（実装はマルと分担）、判定待ち。BOOTHショップはbossが開設済み（idesign名義）。試作1号はFigma実装済みで出品準備中。SNS分析チームの投稿文作成・受け手チェックも担当。Xプロフィールの受け手チェック（12/03）と、証拠用デモLP（架空コーチ・森下ことは）の設計仕様を作成。",
+      "duty": "Web制作",
+      "id": "hinata-web",
+      "img": "chars/hinata-web.jpg",
+      "lastActive": "2026-12-03T12:54:03+09:00",
+      "model": "claude-sonnet-5-5",
+      "name": "ウェビィ",
+      "no": "No.002",
+      "recurring": null,
+      "role": "Web制作（LP・HP・バナー・UI、HTML/CSS）",
+      "stats": {
+        "分析力": 60,
+        "制作力": 88,
+        "実装力": 80,
+        "統率力": 45,
+        "調査力": 55
+      },
+      "status": "idle",
+      "statusLabel": "待機",
+      "team": "web",
+      "types": [
+        "デザイン",
+        "実装"
+      ]
+    },
+    {
+      "ability": "設計の筋を通す判断力。技術選定とコードレビューで開発チームの土台を決める。",
+      "avatar": "chars/av-archi-lead.png",
+      "calls": 2,
+      "classification": "テックリード",
+      "currentWork": "ウィジェット技術レビューを実施（12/02：6列レイアウトの数値設計と取得失敗の原因切り分け）。開発案件の立ち上がり待ち。",
+      "duty": "設計・技術選定",
+      "id": "archi-lead",
+      "img": "chars/archi-lead.jpg",
+      "lastActive": "2026-12-02T05:21:10+09:00",
+      "model": "claude-opus-5-5",
+      "name": "アーキ",
+      "no": "No.003",
+      "recurring": null,
+      "role": "テックリード（設計・技術選定・コードレビュー）",
+      "stats": {
+        "分析力": 88,
+        "制作力": 35,
+        "実装力": 90,
+        "統率力": 80,
+        "調査力": 60
+      },
+      "status": "idle",
+      "statusLabel": "待機",
+      "team": "dev",
+      "types": [
+        "実装",
+        "分析"
+      ]
+    },
+    {
+      "ability": "自動化で手作業を消す。API連携や合成処理など、繰り返し作業をプログラムに置き換える。",
+      "avatar": "chars/av-kuro-engineer.png",
+      "calls": 1,
+      "classification": "プログラミング担当",
+      "currentWork": "ウィジェット実装レビューを実施（12/02：6列レイアウトの実装パターンと取得失敗のデバッグ手順）。動画制作チームの自動化・合成担当。アワード動画が初仕事になる見込みで、要件確定待ち。",
+      "duty": "実装・自動化",
+      "id": "kuro-engineer",
+      "img": "chars/kuro-engineer.jpg",
+      "lastActive": "2026-12-02T05:22:12+09:00",
+      "model": "claude-sonnet-5-5",
+      "name": "コーダ",
+      "no": "No.004",
+      "recurring": null,
+      "role": "プログラミング（実装・修正・API連携・テスト）",
+      "stats": {
+        "分析力": 70,
+        "制作力": 30,
+        "実装力": 92,
+        "統率力": 30,
+        "調査力": 45
+      },
+      "status": "idle",
+      "statusLabel": "待機",
+      "team": "dev",
+      "types": [
+        "実装"
+      ]
+    },
+    {
+      "ability": "制度の締切を見逃さない。節税トピックと補助金の公募を月2回、期限つきで拾い続ける。",
+      "avatar": "chars/av-kotone-money.png",
+      "calls": 2,
+      "classification": "経理・税務担当",
+      "currentWork": "毎月1日・15日の朝にフリーランスの節税トピックと補助金・助成金の公募をリサーチ。次回は12/15。",
+      "duty": "経理・税務",
+      "id": "kotone-money",
+      "img": "chars/kotone-money.jpg",
+      "lastActive": "2026-12-01T10:00+09:00",
+      "model": "claude-opus-5-5",
+      "name": "ケイリ",
+      "no": "No.005",
+      "recurring": "毎月1日・15日 朝",
+      "role": "経理・税務リサーチ／補助金（判断と最終確認）",
+      "stats": {
+        "分析力": 90,
+        "制作力": 20,
+        "実装力": 25,
+        "統率力": 78,
+        "調査力": 86
+      },
+      "status": "active",
+      "statusLabel": "定例稼働",
+      "team": "money",
+      "types": [
+        "経理",
+        "リサーチ"
+      ]
+    },
+    {
+      "ability": "公募情報を拾う嗅覚。ケイリの判断材料になる制度情報を先回りで集める下調べ役。",
+      "avatar": "chars/av-boki-money.png",
+      "calls": 3,
+      "classification": "経理リサーチ担当",
+      "currentWork": "登録・疎通済み。ケイリの定例リサーチの下調べ担当として待機中。",
+      "duty": "制度の下調べ",
+      "id": "boki-money",
+      "img": "chars/boki-money.jpg",
+      "lastActive": "2026-12-01T09:57+09:00",
+      "model": "claude-sonnet-5-5",
+      "name": "ボキ",
+      "no": "No.006",
+      "recurring": "毎月1日・15日（下調べ）",
+      "role": "リサーチ担当（公募・制度情報の収集と下調べ）",
+      "stats": {
+        "分析力": 65,
+        "制作力": 15,
+        "実装力": 20,
+        "統率力": 30,
+        "調査力": 80
+      },
+      "status": "idle",
+      "statusLabel": "待機",
+      "team": "money",
+      "types": [
+        "経理",
+        "リサーチ"
+      ]
+    },
+    {
+      "ability": "数字で事業を診る。週次チェックで進捗を評価し、最優先の3手と判断事項を切り分ける。",
+      "avatar": "chars/av-rex-bizdev.png",
+      "calls": 6,
+      "classification": "事業開発担当",
+      "currentWork": "Fuuu進捗の週次チェックを担当。前提数字の確認まで完了し、弁理士相談の進め方・12月スコープなどbossの判断待ち。SNS分析チームのPDCA判定も担当（週次計測は12/07から）。",
+      "duty": "事業開発",
+      "id": "rex-bizdev",
+      "img": "chars/rex-bizdev.jpg",
+      "lastActive": "2026-11-30T09:58+09:00",
+      "model": "claude-opus-5-5",
+      "name": "ビズ",
+      "no": "No.007",
+      "recurring": "毎週月曜 朝（Fuuu週次チェック）",
+      "role": "事業開発（市場調査・事業計画・収益化）",
+      "stats": {
+        "分析力": 90,
+        "制作力": 25,
+        "実装力": 20,
+        "統率力": 80,
+        "調査力": 82
+      },
+      "status": "waiting",
+      "statusLabel": "確認待ち",
+      "team": "biz",
+      "types": [
+        "事業開発",
+        "分析"
+      ]
+    },
+    {
+      "ability": "候補を並べて比べる整理力。市場・競合の候補リストを作り、ビズの評価材料に変える。",
+      "avatar": "chars/av-plana-biz.png",
+      "calls": 7,
+      "classification": "事業リサーチ担当",
+      "currentWork": "Fuuu週次チェックの材料整理と、収益プロジェクト（BOOTHテンプレ＋Shopify部品）の候補調査を担当。SNS分析チームの投稿カレンダー・新商品候補も担当。",
+      "duty": "市場・競合調査",
+      "id": "plana-biz",
+      "img": "chars/plana-biz.jpg",
+      "lastActive": "2026-11-30T09:57+09:00",
+      "model": "claude-sonnet-5-5",
+      "name": "プラナ",
+      "no": "No.008",
+      "recurring": "毎週月曜（週次チェック整理）",
+      "role": "リサーチ担当（市場・競合調査、候補リスト作成）",
+      "stats": {
+        "分析力": 72,
+        "制作力": 20,
+        "実装力": 25,
+        "統率力": 35,
+        "調査力": 88
+      },
+      "status": "idle",
+      "statusLabel": "待機",
+      "team": "biz",
+      "types": [
+        "事業開発",
+        "リサーチ"
+      ]
+    },
+    {
+      "ability": "一次ソースで裏を取る確かさ。採用基準で素材を採点し、仕事に効くAI情報だけを残す。",
+      "avatar": "chars/av-mimi-ai-scout.png",
+      "calls": 6,
+      "classification": "AI情報リサーチ担当",
+      "currentWork": "週2回（月・木 朝）のAIニュース便で収集素材を選別・要約。月曜のツールウォッチ便では新規プラグイン／スキルの評価も担当。12/03（木）分の選別・要約を実施。",
+      "duty": "選別・要約",
+      "id": "mimi-ai-scout",
+      "img": "chars/mimi-ai-scout.jpg",
+      "lastActive": "2026-12-03T09:58:15+09:00",
+      "model": "claude-sonnet-5-5",
+      "name": "アイリ",
+      "no": "No.009",
+      "recurring": "月・木 朝（AIニュース）／月曜（ツールウォッチ評価）",
+      "role": "AI情報リサーチ（選別と要約）",
+      "stats": {
+        "分析力": 80,
+        "制作力": 30,
+        "実装力": 35,
+        "統率力": 70,
+        "調査力": 90
+      },
+      "status": "active",
+      "statusLabel": "定例稼働",
+      "team": "scout",
+      "types": [
+        "AI調査",
+        "リサーチ"
+      ]
+    },
+    {
+      "ability": "新着を拾う速さと広さ。公式発表にSNSまで含めて一次収集し、鮮度7日以内の素材を揃える。",
+      "avatar": "chars/av-caster-scout.png",
+      "calls": 6,
+      "classification": "AIニュース収集担当",
+      "currentWork": "AIニュースの一次収集（月・木）。月曜11時のツールウォッチ便の収集も担当。12/03（木）分の一次収集を実施。",
+      "duty": "ニュース収集",
+      "id": "caster-scout",
+      "img": "chars/caster-scout.jpg",
+      "lastActive": "2026-12-03T09:56:57+09:00",
+      "model": "claude-sonnet-5-5",
+      "name": "キャスタ",
+      "no": "No.010",
+      "recurring": "月・木（AIニュース収集）／月曜11時（ツールウォッチ収集）",
+      "role": "収集担当（AIニュースの一次収集）",
+      "stats": {
+        "分析力": 60,
+        "制作力": 25,
+        "実装力": 30,
+        "統率力": 25,
+        "調査力": 92
+      },
+      "status": "active",
+      "statusLabel": "定例稼働",
+      "team": "scout",
+      "types": [
+        "AI調査",
+        "リサーチ"
+      ]
+    },
+    {
+      "ability": "生成を回す前の設計で勝負する。シーンごとに目的と合格条件を決め、エンジン選定から採否判定まで一貫して担う。",
+      "avatar": "chars/av-movi-video.png",
+      "calls": 1,
+      "classification": "動画生成担当",
+      "currentWork": "登録・疎通済み（12/01）。動画制作チームでプロデの構成・絵コンテを受け、シーン別の生成設計と採否判定を担当。初仕事はアワード動画で、要件確定待ち。",
+      "duty": "動画生成",
+      "id": "movi-video",
+      "img": "chars/movi-video.jpg",
+      "lastActive": "2026-12-01T21:04+09:00",
+      "model": "claude-sonnet-5-5",
+      "name": "ムービィ",
+      "no": "No.011",
+      "recurring": null,
+      "role": "動画生成専任（シーン別生成設計・エンジン／モデル選定・プロンプトとカメラワーク指定・採否判定）",
+      "stats": {
+        "分析力": 78,
+        "制作力": 88,
+        "実装力": 55,
+        "統率力": 45,
+        "調査力": 72
+      },
+      "status": "idle",
+      "statusLabel": "待機",
+      "team": "video",
+      "types": [
+        "動画生成",
+        "制作"
+      ]
+    },
+    {
+      "ability": "数字と現場感の両方を見る目。「保存されて、プロフィールに飛んで、リンクを踏まれる」投稿のフックと構成を設計する。",
+      "avatar": "chars/av-marke-sns.png",
+      "calls": 2,
+      "classification": "SNSマーケティング担当",
+      "currentWork": "初仕事（12/03）：X @idesign_works 開設初週の具体策と、週4警告ライン（12/31までに累計リンククリック5未満 or フォロワー15未満は警告）を提示。同ジャンル投稿への有益リプ施策（週10分・最大3件）を提案しboss承認。週次計測は12/07（月）から。Xプロフィール精査・改訂案を作成（12/03、bossの「怪しさ満点」指摘を受けて9アカウント調査ベース）。",
+      "duty": "SNSマーケティング",
+      "id": "marke-sns",
+      "img": "chars/marke-sns.jpg",
+      "lastActive": "2026-12-03T12:46:03+09:00",
+      "model": "claude-sonnet-5-5",
+      "name": "マーケ",
+      "no": "No.012",
+      "recurring": "毎週月曜（週次計測）／木曜（軽量チェック）",
+      "role": "SNSマーケター専任（投稿のフック・構成設計、投稿の要因分析、ハッシュタグ・トレンド調査、ファネル分析、キャンペーン企画）",
+      "stats": {
+        "分析力": 85,
+        "制作力": 72,
+        "実装力": 30,
+        "統率力": 45,
+        "調査力": 82
+      },
+      "status": "active",
+      "statusLabel": "定例稼働",
+      "team": "sns",
+      "types": [
+        "SNS",
+        "分析"
+      ]
+    }
+  ],
+  "meta": {
+    "summary": {
+      "active": 4,
+      "idle": 6,
+      "waiting": 2,
+      "waitingItems": 3
+    },
+    "title": "AI社員ステータス",
+    "totals": {
+      "apiCostJpy": 553,
+      "apiCostUsd": 3.6887,
+      "calls": 73,
+      "members": 12
+    },
+    "updatedAt": "2026-12-03T12:59:56+09:00",
+    "updatedLabel": "12/03 12:59"
+  },
+  "teams": [
+    {
+      "id": "web",
+      "lead": "prode-director",
+      "members": [
+        "prode-director",
+        "hinata-web"
+      ],
+      "name": "Web制作チーム"
+    },
+    {
+      "id": "dev",
+      "lead": "archi-lead",
+      "members": [
+        "archi-lead",
+        "kuro-engineer"
+      ],
+      "name": "開発チーム"
+    },
+    {
+      "id": "money",
+      "lead": "kotone-money",
+      "members": [
+        "kotone-money",
+        "boki-money"
+      ],
+      "name": "経理・税務チーム"
+    },
+    {
+      "id": "biz",
+      "lead": "rex-bizdev",
+      "members": [
+        "rex-bizdev",
+        "plana-biz"
+      ],
+      "name": "事業開発チーム"
+    },
+    {
+      "id": "scout",
+      "lead": "mimi-ai-scout",
+      "members": [
+        "mimi-ai-scout",
+        "caster-scout"
+      ],
+      "name": "AIリサーチチーム"
+    },
+    {
+      "cross": true,
+      "id": "video",
+      "lead": "movi-video",
+      "members": [
+        "movi-video",
+        "prode-director",
+        "kuro-engineer"
+      ],
+      "name": "動画制作チーム"
+    },
+    {
+      "cross": true,
+      "id": "sns",
+      "lead": "marke-sns",
+      "members": [
+        "marke-sns",
+        "rex-bizdev",
+        "plana-biz",
+        "hinata-web"
+      ],
+      "name": "SNS分析チーム"
+    }
+  ],
+  "units": [
+    {
+      "formed": "2026-12-01",
+      "id": "ref",
+      "mission": "ミッション#1 池辺LP：参考ボード#2承認済み、パターン1全体版を制作済み、boss判定待ち",
+      "name": "デザイン参考リサーチチーム",
+      "roles": {
+        "収集": "マル",
+        "受け手": "ウェビィ",
+        "選定・文法分析": "プロデ"
+      },
+      "status": "waiting"
+    },
+    {
+      "formed": "2026-12-01",
+      "id": "video",
+      "mission": "ミッション#1 アワード動画：要件確認待ち",
+      "name": "動画制作チーム",
+      "roles": {
+        "構成・絵コンテ": "プロデ",
+        "生成実行・合成": "マル",
+        "生成設計・判定": "ムービィ",
+        "自動化・合成": "コーダ"
+      },
+      "status": "waiting"
+    },
+    {
+      "formed": "2026-12-03",
+      "id": "sns",
+      "mission": "ミッション#1 X @idesign_works 運用PDCA：開設済み（Day0=12/03）、初回週次計測は12/07（月）",
+      "name": "SNS分析チーム",
+      "roles": {
+        "SNSマーケター専任": "マーケ",
+        "企画": "プラナ",
+        "分析・PDCA判定": "ビズ",
+        "収集": "マル",
+        "投稿文・受け手チェック": "ウェビィ"
+      },
+      "status": "active"
+    }
+  ],
+  "waitingForBoss": [
+    {
+      "owner": "プロデ",
+      "since": "2026-12-01",
+      "title": "池辺LP：パターン1全体版の判定"
+    },
+    {
+      "owner": "ビズ",
+      "since": "2026-11-30",
+      "title": "Fuuu：弁理士相談の進め方と12月スコープ"
+    },
+    {
+      "owner": "動画制作チーム",
+      "since": "2026-12-01",
+      "title": "アワード動画：要件の確定"
+    }
+  ]
+}
