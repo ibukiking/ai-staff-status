@@ -216,13 +216,13 @@
     {
       "ability": "制度の締切を見逃さない。節税トピックと補助金の公募を月2回、期限つきで拾い続ける。",
       "avatar": "chars/av-kotone-money.png",
-      "calls": 2,
+      "calls": 5,
       "classification": "経理・税務担当",
-      "currentWork": "毎月1日・15日の朝にフリーランスの節税トピックと補助金・助成金の公募をリサーチ。次回は12/15。",
+      "currentWork": "毎月1日・15日の朝にフリーランスの節税トピックと補助金・助成金の公募をリサーチ。次回は12/15。12/04はプロテイン新フレーバーのパッケージ見積もりの最終推奨（推奨60,000円・下限50,000円）を担当。",
       "duty": "経理・税務",
       "id": "kotone-money",
       "img": "chars/kotone-money.jpg",
-      "lastActive": "2026-12-01T10:00+09:00",
+      "lastActive": "2026-12-04T12:12:21+09:00",
       "model": "claude-opus-5-5",
       "name": "ケイリ",
       "no": "No.005",
@@ -276,13 +276,13 @@
     {
       "ability": "数字で事業を診る。週次チェックで進捗を評価し、最優先の3手と判断事項を切り分ける。",
       "avatar": "chars/av-rex-bizdev.png",
-      "calls": 6,
+      "calls": 9,
       "classification": "事業開発担当",
-      "currentWork": "Fuuu進捗の週次チェックを担当。前提数字の確認まで完了し、弁理士相談の進め方・12月スコープなどbossの判断待ち。SNS分析チームのPDCA判定も担当（週次計測は12/07から）。",
+      "currentWork": "Fuuu進捗の週次チェックを担当。前提数字の確認まで完了し、弁理士相談の進め方・12月スコープなどbossの判断待ち。SNS分析チームのPDCA判定も担当（週次計測は12/07から）。12/04はプロテイン新フレーバーのパッケージ見積もり判断（相場・現実的な請求額・内訳）を担当。",
       "duty": "事業開発",
       "id": "rex-bizdev",
       "img": "chars/rex-bizdev.jpg",
-      "lastActive": "2026-11-30T09:58+09:00",
+      "lastActive": "2026-12-04T12:12:18+09:00",
       "model": "claude-opus-5-5",
       "name": "ビズ",
       "no": "No.007",
@@ -463,13 +463,13 @@
     },
     "title": "AI社員ステータス",
     "totals": {
-      "apiCostJpy": 782,
-      "apiCostUsd": 5.2145,
-      "calls": 88,
+      "apiCostJpy": 825,
+      "apiCostUsd": 5.5022,
+      "calls": 94,
       "members": 12
     },
-    "updatedAt": "2026-12-04T11:57:41+09:00",
-    "updatedLabel": "12/04 11:57"
+    "updatedAt": "2026-12-04T12:57:41+09:00",
+    "updatedLabel": "12/04 12:57"
   },
   "teams": [
     {
