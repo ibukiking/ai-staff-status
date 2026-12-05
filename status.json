@@ -127,13 +127,13 @@
     {
       "ability": "仕様を形にする手の速さ。LP・バナー・UIを実装まで一気に仕上げる、呼び出し回数チーム最多の実働部隊。",
       "avatar": "chars/av-hinata-web.png",
-      "calls": 45,
+      "calls": 46,
       "classification": "Web制作担当",
       "currentWork": "池辺LPはHTML/CSS+SVG方式に切り替えて全体版を制作済み（実装はマルと分担）、判定待ち。BOOTHショップはbossが開設済み（idesign名義）。試作1号はFigma実装済みで出品準備中。SNS分析チームの投稿文作成・受け手チェックも担当。Xプロフィールの受け手チェック（12/03）と、証拠用デモLP（架空コーチ・森下ことは）の設計仕様を作成。 MIRÉ再現サイトのparts.js改修（パーツ出現のフェードを滑らかに）を実施（12/04）。",
       "duty": "Web制作",
       "id": "hinata-web",
       "img": "chars/hinata-web.jpg",
-      "lastActive": "2026-12-05T14:59:55+09:00",
+      "lastActive": "2026-12-05T17:49:53+09:00",
       "model": "claude-sonnet-5-5",
       "name": "ウェビィ",
       "no": "No.002",
@@ -157,13 +157,13 @@
     {
       "ability": "設計の筋を通す判断力。技術選定とコードレビューで開発チームの土台を決める。",
       "avatar": "chars/av-archi-lead.png",
-      "calls": 6,
+      "calls": 7,
       "classification": "テックリード",
       "currentWork": "ウィジェット技術レビューを実施（12/02：6列レイアウトの数値設計と取得失敗の原因切り分け）。開発案件の立ち上がり待ち。Claude Codeスキル・プラグイン棚卸し監査の設計を実施（12/03）。 Claude Codeスキル導入のセキュリティ精査と、Macが放置中にロック扱いになる問題の精査を実施（12/04：plist実測値の分析）。",
       "duty": "設計・技術選定",
       "id": "archi-lead",
       "img": "chars/archi-lead.jpg",
-      "lastActive": "2026-12-04T11:55:24+09:00",
+      "lastActive": "2026-12-05T17:50:43+09:00",
       "model": "claude-opus-5-5",
       "name": "アーキ",
       "no": "No.003",
@@ -463,13 +463,13 @@
     },
     "title": "AI社員ステータス",
     "totals": {
-      "apiCostJpy": 1211,
-      "apiCostUsd": 8.072,
-      "calls": 124,
+      "apiCostJpy": 1232,
+      "apiCostUsd": 8.215,
+      "calls": 126,
       "members": 12
     },
-    "updatedAt": "2026-12-05T15:57:41+09:00",
-    "updatedLabel": "12/05 15:57"
+    "updatedAt": "2026-12-05T17:57:41+09:00",
+    "updatedLabel": "12/05 17:57"
   },
   "teams": [
     {
