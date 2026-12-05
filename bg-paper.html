@@ -139,39 +139,227 @@ text-align: left;
 .cta:hover { transform: none;}
 }
 @media (max-width: 480px) {
-header {
-padding: 16px;
-justify-content: space-between;
-}
 .brand { font-size: 1.05rem;}
-nav ul { gap: 4px;}
-nav a { font-size: 0.875rem; padding: 12px 8px; min-height: 44px;}
 .sub { font-size: 15px; line-height: 1.9;}
 .note { left: 16px; right: 16px; bottom: 16px; font-size: 11px;}
 .note { word-break: auto-phrase; }
 .note .ph { display: inline-block; }
 }
-@media (max-width: 359px) {
-header {
-flex-direction: column;
-align-items: flex-start;
+/* ===== PC：768px以上（現行の見た目を維持） ===== */
+@media (min-width: 768px) {
+  .hamburger,
+  .drawer__close {
+    display: none;
+  }
+
+  /* nav だけがヘッダー右に重なって見える状態。高さ・padding はヘッダーと同一 */
+  .drawer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    padding: clamp(1rem, 3vw, 1.75rem) clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .drawer .nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
 }
+
+/* ===== SP：〜767px（ハンバーガー + 全画面ドロワー） ===== */
+@media (max-width: 767px) {
+  /* 既存 header 規則の置換（丸ごと） */
+  header {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 12px;
+    padding: 16px 24px; /* 高さ = 16 + 44 + 16 = 76px */
+    position: relative;
+    z-index: 1;
+  }
+
+  /* brand の左 padding 8px を相殺し、文字の左端を画面左 24px に揃える */
+  .brand {
+    margin-left: -8px;
+  }
+
+  /* ハンバーガー：ボタン 44×44、線 24×2 ×3本 */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    margin: 0 -10px 0 0; /* 線の右端（ボタン内10px）を画面右 24px に揃える */
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .hamburger__line {
+    display: block;
+    width: 24px;
+    height: 2px;
+    border-radius: 1px;
+    background: var(--ink);
+  }
+
+  /* ドロワー本体：全画面オーバーレイ */
+  .drawer {
+    position: fixed;
+    inset: 0;
+    z-index: 100; /* #bg canvas と header/main(z-index:1) より上 */
+    box-sizing: border-box;
+    padding: calc(76px + 16px) 24px 24px; /* リスト開始位置 = ヘッダー高さ + 余白 */
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--cream); /* 単色・不透明度100% */
+    opacity: 0;
+    visibility: hidden; /* 閉じている間はフォーカス不可 */
+    transform: translateY(8px);
+    transition:
+      opacity 240ms ease-out,
+      transform 240ms ease-out,
+      visibility 0s linear 240ms; /* フェードアウト後に hidden */
+  }
+
+  .drawer.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition:
+      opacity 240ms ease-out,
+      transform 240ms ease-out,
+      visibility 0s linear 0s;
+  }
+
+  /* ×ボタン：ハンバーガーと同位置（右上・44×44） */
+  .drawer__close {
+    position: absolute;
+    top: 16px;
+    right: 14px; /* 24px - 10px：×の右端の見た目がハンバーガーと同じ位置になる */
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .drawer__close-line {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 24px;
+    height: 2px;
+    margin: -1px 0 0 -12px;
+    border-radius: 1px;
+    background: var(--ink);
+  }
+
+  .drawer__close-line:nth-child(1) {
+    transform: rotate(45deg);
+  }
+
+  .drawer__close-line:nth-child(2) {
+    transform: rotate(-45deg);
+  }
+
+  /* ドロワー内ナビ：縦並び・区切り線 */
+  .drawer .nav ul {
+    display: block;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid rgb(35 48 31 / 0.15); /* --ink 15% */
+  }
+
+  .drawer .nav li {
+    margin: 0;
+    border-bottom: 1px solid rgb(35 48 31 / 0.15);
+  }
+
+  /* 行全体タップ可（block化）、1行最小56px */
+  .drawer .nav a {
+    display: block;
+    box-sizing: border-box;
+    min-height: 56px;
+    padding: 15px 0;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  /* 現在位置：現行の下線（2px / offset 6px）を流用 */
+  .drawer .nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+  }
+
+  /* 行全体リンクで outline が overflow に切られないよう内側に描く */
+  .drawer .nav a:focus-visible {
+    outline-offset: -3px;
+  }
+
+  /* ボタン類のフォーカスリング（既存 a:focus-visible と同仕様） */
+  .hamburger:focus-visible,
+  .drawer__close:focus-visible {
+    outline: 3px solid #23301F;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  /* スクロールロック（PC幅に戻ったとき固着しないよう SP 内に置く） */
+  body.no-scroll {
+    overflow: hidden;
+  }
 }
+
+/* ===== モーション低減 ===== */
+@media (prefers-reduced-motion: reduce) {
+  .drawer,
+  .drawer.is-open {
+    transition: none;
+  }
+}
+
 </style>
 </head>
 <body>
 <div class="fv">
 <div id="bg" aria-hidden="true"></div>
-<header>
+<header class="site-header">
 <a class="brand" href="#">窓辺珈琲</a>
-<nav aria-label="メインナビゲーション">
+<button class="hamburger" type="button" aria-label="ナビゲーションを開く" aria-expanded="false" aria-controls="site-drawer">
+<span class="hamburger__line" aria-hidden="true"></span>
+<span class="hamburger__line" aria-hidden="true"></span>
+<span class="hamburger__line" aria-hidden="true"></span>
+</button>
+</header>
+<div class="drawer" id="site-drawer">
+<button class="drawer__close" type="button" aria-label="ナビゲーションを閉じる">
+<span class="drawer__close-line" aria-hidden="true"></span>
+<span class="drawer__close-line" aria-hidden="true"></span>
+</button>
+<nav class="nav" aria-label="メインナビゲーション">
 <ul>
 <li><a href="#menu" aria-current="page">メニュー</a></li>
 <li><a href="#about">店舗情報</a></li>
 <li><a href="#access">アクセス</a></li>
 </ul>
 </nav>
-</header>
+</div>
 <main>
 <p class="label">Madobe Coffee</p>
 <h1>朝のひかりと、<br>ゆっくり一杯。</h1>
@@ -181,13 +369,151 @@ align-items: flex-start;
 <p class="note"><span class="ph">※窓辺珈琲は</span><span class="ph">制作サンプル用の</span><span class="ph">架空の店舗です。</span><span class="ph">実在の店舗・団体とは</span><span class="ph">関係ありません。</span></p>
 </div>
 
+<script>
+(function () {
+  'use strict';
+
+  function init() {
+    var hamburger = document.querySelector('.hamburger');
+    var drawer = document.getElementById('site-drawer');
+    if (!hamburger || !drawer) return;
+
+    var closeBtn = drawer.querySelector('.drawer__close');
+    if (!closeBtn) return;
+
+    var LABEL_OPEN = 'ナビゲーションを開く';
+    var LABEL_CLOSE = 'ナビゲーションを閉じる';
+    var FOCUSABLE = '.drawer__close, .nav a';
+    var mq = window.matchMedia('(min-width: 768px)');
+
+    function isOpen() {
+      return drawer.classList.contains('is-open');
+    }
+
+    function pauseBg(paused) {
+      if (typeof window.__bgSetPaused === 'function') {
+        window.__bgSetPaused(paused);
+      }
+    }
+
+    function getFocusables() {
+      return Array.prototype.slice.call(drawer.querySelectorAll(FOCUSABLE));
+    }
+
+    function open() {
+      if (isOpen()) return;
+      drawer.classList.add('is-open');
+      hamburger.setAttribute('aria-expanded', 'true');
+      hamburger.setAttribute('aria-label', LABEL_CLOSE);
+      document.body.classList.add('no-scroll');
+      pauseBg(true);
+
+      closeBtn.focus();
+      if (document.activeElement !== closeBtn) {
+        // visibility のトランジション直後でフォーカスできなかった場合の保険
+        requestAnimationFrame(function () {
+          if (isOpen()) closeBtn.focus();
+        });
+      }
+    }
+
+    function close(returnFocus) {
+      if (!isOpen()) return;
+      drawer.classList.remove('is-open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      hamburger.setAttribute('aria-label', LABEL_OPEN);
+      document.body.classList.remove('no-scroll');
+      pauseBg(false);
+
+      if (returnFocus !== false) {
+        hamburger.focus();
+      }
+    }
+
+    // 開く（開いている場合は閉じるトグルとして動作）
+    hamburger.addEventListener('click', function () {
+      if (isOpen()) {
+        close(true);
+      } else {
+        open();
+      }
+    });
+
+    // ×ボタンで閉じる
+    closeBtn.addEventListener('click', function () {
+      close(true);
+    });
+
+    // ドロワー内リンクで閉じる
+    drawer.addEventListener('click', function (e) {
+      var link = e.target.closest ? e.target.closest('.nav a') : null;
+      if (link && drawer.contains(link)) {
+        close(true);
+      }
+    });
+
+    // ESCで閉じる + フォーカストラップ
+    document.addEventListener('keydown', function (e) {
+      if (!isOpen()) return;
+
+      if (e.key === 'Escape' || e.key === 'Esc') {
+        e.preventDefault();
+        close(true);
+        return;
+      }
+
+      if (e.key === 'Tab') {
+        var items = getFocusables();
+        if (items.length === 0) {
+          e.preventDefault();
+          return;
+        }
+        var first = items[0];
+        var last = items[items.length - 1];
+        var active = document.activeElement;
+        var inside = items.indexOf(active) !== -1;
+
+        if (e.shiftKey) {
+          if (active === first || !inside) {
+            e.preventDefault();
+            last.focus();
+          }
+        } else {
+          if (active === last || !inside) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+      }
+    });
+
+    // 768px以上になったら状態リセット（フォーカス移動なし）
+    function onBreakpointChange(e) {
+      if (e.matches) close(false);
+    }
+    if (mq.addEventListener) {
+      mq.addEventListener('change', onBreakpointChange);
+    } else if (mq.addListener) {
+      mq.addListener(onBreakpointChange);
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+
+</script>
 <script type="module">
 import { ShaderMount, meshGradientFragmentShader, getShaderColorFromString} from 'https://cdn.jsdelivr.net/npm/@paper-design/shaders@0.0.81/+esm';
 const CONFIG = { enabled: true, colors: ['#F5E6CA', '#E8A87C', '#F3D3B0', '#A9B88A'], speed: 0.15, distortion: 1.0, swirl: 0.7};
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let __mount = null;
 if (CONFIG.enabled &&!reduceMotion) {
 try {
-new ShaderMount(document.getElementById('bg'), meshGradientFragmentShader, {
+__mount = new ShaderMount(document.getElementById('bg'), meshGradientFragmentShader, {
 u_colors: CONFIG.colors.map(getShaderColorFromString),
 u_colorsCount: CONFIG.colors.length,
 u_distortion: CONFIG.distortion, u_swirl: CONFIG.swirl,
@@ -195,6 +521,16 @@ u_grainMixer: 0, u_grainOverlay: 0.06
 }, undefined, CONFIG.speed, 0, 1, 1600000);
 } catch (e) { /* フォールバックはCSS側で用意 */}
 }
+
+// ドロワー表示中は背景シェーダーを止める（プロデ仕様：見えない背景を描き続けない）。
+// ShaderMount.setSpeed(0) でアニメーション進行を止め、あわせて canvas の提示も消す。
+window.__bgSetPaused = function (paused) {
+  if (__mount && typeof __mount.setSpeed === 'function') {
+    try { __mount.setSpeed(paused ? 0 : CONFIG.speed); } catch (e) { /* noop */ }
+  }
+  var bg = document.getElementById('bg');
+  if (bg) bg.style.visibility = paused ? 'hidden' : '';
+};
 </script>
 </body>
 </html>
