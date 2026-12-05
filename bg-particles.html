@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  tsParticles (MIT License, Copyright Matteo Bruni, https://github.com/tsparticles/tsparticles)
+tsParticles (MIT License, Copyright Matteo Bruni, https://github.com/tsparticles/tsparticles)
 -->
 <html lang="ja">
 <head>
@@ -12,186 +12,261 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --cream: #F5E6CA;
-    --terracotta: #E8A87C;
-    --sage: #A9B88A;
-    --ink: #23301F;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
-  body {
-    font-family: "Shippori Mincho", "Noto Serif JP", serif;
-    color: var(--ink);
-    background:
-      radial-gradient(circle at 15% 20%, var(--cream) 0%, transparent 55%),
-      radial-gradient(circle at 85% 30%, var(--terracotta) 0%, transparent 55%),
-      radial-gradient(circle at 50% 100%, var(--sage) 0%, transparent 60%),
-      var(--cream);
-  }
-  .fv {
-    position: relative;
-    min-height: 100vh;
-    min-height: 100svh;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-  }
-  #bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
-  #bg canvas { display: block; width: 100%; height: 100%; }
-  header, main { position: relative; z-index: 1; }
-  header {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem 1.5rem;
-    padding: clamp(1rem, 3vw, 1.75rem) clamp(1.25rem, 5vw, 3rem);
-  }
-  .brand {
-    font-weight: 700;
-    font-size: 1.15rem;
-    letter-spacing: 0.08em;
-    color: var(--ink);
-    text-decoration: none;
-  }
-  nav ul { display: flex; gap: clamp(1rem, 3vw, 2rem); list-style: none; }
-  nav a {
-    color: var(--ink);
-    text-decoration: none;
-    font-size: 0.95rem;
-    padding: 0.5rem 0;
-    border-bottom: 1px solid transparent;
-  }
-  nav a:hover { border-bottom-color: var(--ink); }
-  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 2px; }
-  main {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 2rem 1.5rem 4rem;
-  }
-  .label {
-    font-family: "Cormorant Garamond", serif;
-    font-weight: 600;
-    font-size: 0.95rem;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    margin-bottom: 1.5rem;
-  }
-  h1 {
-    font-weight: 700;
-    font-size: clamp(2.1rem, 7.5vw, 4.5rem);
-    line-height: 1.35;
-    letter-spacing: 0.04em;
-    max-width: 14em;
-  }
-  .sub {
-    margin-top: 1.5rem;
-    max-width: 28em;
-    font-size: clamp(1rem, 2.6vw, 1.15rem);
-    line-height: 2;
-  }
-  .cta {
-    margin-top: 2.5rem;
-    display: inline-block;
-    background: var(--ink);
-    color: var(--cream);
-    text-decoration: none;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    padding: 1rem 2.25rem;
-    border-radius: 999px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-  }
-  .cta:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(35, 48, 31, 0.25); }
-  .cta:focus-visible { outline-color: var(--ink); outline-offset: 4px; }
-  @media (prefers-reduced-motion: reduce) {
-    .cta { transition: none; }
-    .cta:hover { transform: none; }
-  }
-  @media (max-width: 480px) {
-    header { justify-content: center; text-align: center; }
-  }
+:root {
+--cream: #F5E6CA;
+--terracotta: #E8A87C;
+--sage: #A9B88A;
+--ink: #23301F;
+}
+* { box-sizing: border-box; margin: 0; padding: 0;}
+html, body { height: 100%;}
+body {
+font-family: "Shippori Mincho", "Noto Serif JP", serif;
+color: var(--ink);
+background:
+radial-gradient(circle at 15% 20%, var(--cream) 0%, transparent 55%),
+radial-gradient(circle at 85% 30%, var(--terracotta) 0%, transparent 55%),
+radial-gradient(circle at 50% 100%, var(--sage) 0%, transparent 60%),
+var(--cream);
+}
+.fv {
+position: relative;
+min-height: 100vh;
+min-height: 100svh;
+display: flex;
+flex-direction: column;
+overflow: hidden;
+}
+#bg { position: absolute; inset: 0; z-index: 0; pointer-events: none;}
+#bg canvas { display: block; width: 100%; height: 100%;}
+#bg {
+-webkit-mask-image:
+linear-gradient(to bottom, transparent 0, transparent 80px, #000 80px),
+radial-gradient(ellipse 34% 30% at 50% 50%, transparent 58%, #000 75%);
+-webkit-mask-composite: source-in;
+mask-image:
+linear-gradient(to bottom, transparent 0, transparent 80px, #000 80px),
+radial-gradient(ellipse 34% 30% at 50% 50%, transparent 58%, #000 75%);
+mask-composite: intersect;
+}
+@media (max-width: 480px) {
+#bg {
+-webkit-mask-image:
+linear-gradient(transparent 96px, #000 96px),
+radial-gradient(ellipse 120% 28% at 50% 52%, transparent 58%, #000 75%);
+-webkit-mask-composite: source-in;
+mask-image:
+linear-gradient(transparent 96px, #000 96px),
+radial-gradient(ellipse 120% 28% at 50% 52%, transparent 58%, #000 75%);
+mask-composite: intersect;
+}
+}
+@media (max-width: 359px) {
+#bg {
+-webkit-mask-image:
+linear-gradient(transparent 136px, #000 136px),
+radial-gradient(ellipse 120% 28% at 50% 52%, transparent 58%, #000 75%);
+-webkit-mask-composite: source-in;
+mask-image:
+linear-gradient(transparent 136px, #000 136px),
+radial-gradient(ellipse 120% 28% at 50% 52%, transparent 58%, #000 75%);
+mask-composite: intersect;
+}
+}
+header, main { position: relative; z-index: 1;}
+header {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 0.75rem 1.5rem;
+padding: clamp(1rem, 3vw, 1.75rem) clamp(1.25rem, 5vw, 3rem);
+}
+.brand {
+display: inline-flex;
+align-items: center;
+min-height: 44px;
+padding: 0 8px;
+font-weight: 700;
+font-size: 1.15rem;
+letter-spacing: 0.08em;
+color: var(--ink);
+text-decoration: none;
+}
+nav ul { display: flex; gap: 16px; list-style: none;}
+nav a {
+display: inline-flex;
+align-items: center;
+min-height: 44px;
+padding: 0 8px;
+color: var(--ink);
+text-decoration: none;
+font-size: 0.95rem;
+}
+nav a:hover {
+text-decoration: underline;
+text-decoration-thickness: 1px;
+text-underline-offset: 6px;
+}
+nav a[aria-current] {
+text-decoration: underline;
+text-decoration-thickness: 2px;
+text-underline-offset: 6px;
+}
+a:focus-visible { outline: 3px solid #23301F; outline-offset: 3px; border-radius: 6px;}
+main {
+flex: 1;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 2rem 1.5rem 4rem;
+}
+.label {
+font-family: "Cormorant Garamond", serif;
+font-weight: 600;
+font-size: 0.95rem;
+letter-spacing: 0.3em;
+text-transform: uppercase;
+margin-bottom: 1.5rem;
+}
+h1 {
+font-weight: 700;
+font-size: clamp(2.1rem, 7.5vw, 4.5rem);
+line-height: 1.35;
+letter-spacing: 0.04em;
+max-width: 14em;
+}
+.sub {
+margin-top: 1.5rem;
+max-width: 34em;
+text-wrap: balance;
+word-break: auto-phrase;
+font-size: clamp(1rem, 2.6vw, 1.15rem);
+line-height: 2;
+}
+.sub.ph { display: inline-block;}
+/* 子要素の .ph にも適用（上記の .sub.ph は同一要素指定のため、span.ph に効かせる用） */
+.sub .ph { display: inline-block;}
+.cta {
+margin-top: 2.5rem;
+display: inline-block;
+background: var(--ink);
+color: var(--cream);
+text-decoration: none;
+font-weight: 700;
+letter-spacing: 0.1em;
+padding: 1rem 2.25rem;
+border-radius: 999px;
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cta:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(35, 48, 31, 0.25);}
+.cta:focus-visible { outline: 3px solid #23301F; outline-offset: 4px; border-radius: 999px;}
+.note {
+position: absolute;
+left: 40px;
+bottom: 40px;
+z-index: 1;
+max-width: 32em;
+font-size: 12px;
+line-height: 1.6;
+color: rgba(35, 48, 31, 0.85);
+text-align: left;
+}
+@media (prefers-reduced-motion: reduce) {
+.cta { transition: none;}
+.cta:hover { transform: none;}
+}
+@media (max-width: 480px) {
+header { padding: 16px; justify-content: space-between;}
+.brand { font-size: 1.05rem;}
+nav ul { gap: 4px;}
+nav a { font-size: 0.875rem; padding: 12px 8px; min-height: 44px;}
+.sub { font-size: 15px; line-height: 1.9;}
+.note { left: 16px; right: 16px; bottom: 16px; font-size: 11px;}
+.note { word-break: auto-phrase; }
+.note .ph { display: inline-block; }
+}
+@media (max-width: 359px) {
+header { flex-direction: column; align-items: flex-start;}
+}
 </style>
 </head>
 <body>
 <div class="fv">
-  <div id="bg" aria-hidden="true"></div>
-  <header>
-    <a class="brand" href="#">窓辺珈琲</a>
-    <nav aria-label="メインナビゲーション">
-      <ul>
-        <li><a href="#menu">メニュー</a></li>
-        <li><a href="#about">店舗情報</a></li>
-        <li><a href="#access">アクセス</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <p class="label">Madobe Coffee</p>
-    <h1>朝のひかりと、<br>ゆっくり一杯。</h1>
-    <p class="sub">自家焙煎の珈琲と、焼きたての季節のお菓子。急がない時間を、窓辺の席でどうぞ。</p>
-    <a class="cta" href="#menu">今日のメニューを見る</a>
-  </main>
+<div id="bg" aria-hidden="true"></div>
+<header>
+<a class="brand" href="#">窓辺珈琲</a>
+<nav aria-label="メインナビゲーション">
+<ul>
+<li><a href="#menu" aria-current="page">メニュー</a></li>
+<li><a href="#about">店舗情報</a></li>
+<li><a href="#access">アクセス</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<p class="label">Madobe Coffee</p>
+<h1>朝のひかりと、<br>ゆっくり一杯。</h1>
+<p class="sub"><span class="ph">自家焙煎の珈琲と、焼きたての季節のお菓子。</span><span class="ph">急がない時間を、窓辺の席でどうぞ。</span></p>
+<a class="cta" href="#menu">今日のメニューを見る</a>
+</main>
+<p class="note"><span class="ph">※窓辺珈琲は</span><span class="ph">制作サンプル用の</span><span class="ph">架空の店舗です。</span><span class="ph">実在の店舗・団体とは</span><span class="ph">関係ありません。</span></p>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@tsparticles/all@3.9.1/tsparticles.all.bundle.min.js"></script>
 <script>
 const CONFIG = {
-  enabled: true,
-  count: 40,
-  countMobile: 20,
-  // 白：ゴールド = 1：2（配列内の重複で比率を調整）
-  color: ['#E9B872', '#E9B872', '#FFFFFF'],
-  size: { min: 3, max: 10 },
-  speed: { min: 0.3, max: 0.6 },
-  // 粒ごとの不透明度は 0.3↔0.8 のゆるい明滅（twinkle）。開始位置はランダムで、ほぼ 0.5〜0.9 の見え方になる
-  opacity: { min: 0.3, max: 0.8 },
-  twinkleSpeed: 0.4
+enabled: true,
+count: 24,
+countMobile: 12,
+color: ['#F3D3B0', '#E8A87C', '#FFFFFF'],
+size: { min: 1.5, max: 4},
+speed: { min: 0.3, max: 0.6},
+opacity: { min: 0.25, max: 0.5},
+twinkleSpeed: 0.4
 };
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (CONFIG.enabled && !reduceMotion) {
-  (async () => {
-    try {
-      await loadAll(tsParticles);
-      const isMobile = window.matchMedia('(max-width: 768px)').matches;
-      await tsParticles.load({ id: 'bg', options: {
-        fullScreen: { enable: false },
-        detectRetina: true,
-        pauseOnBlur: true,
-        pauseOnOutsideViewport: true,
-        particles: {
-          number: { value: isMobile ? CONFIG.countMobile : CONFIG.count },
-          color: { value: CONFIG.color },
-          opacity: {
-            value: { min: CONFIG.opacity.min, max: CONFIG.opacity.max },
-            animation: {
-              enable: true,
-              speed: CONFIG.twinkleSpeed,
-              sync: false,
-              startValue: 'random',
-              destroy: 'none'
-            }
-          },
-          size: { value: { min: CONFIG.size.min, max: CONFIG.size.max } },
-          move: {
-            enable: true,
-            speed: { min: CONFIG.speed.min, max: CONFIG.speed.max },
-            direction: 'top',
-            random: false,
-            straight: false,
-            outModes: { default: 'out' }
-          },
-          links: { enable: false }
-        },
-        interactivity: { events: { onHover: { enable: false }, onClick: { enable: false } } }
-      }});
-    } catch (e) { /* フォールバックはCSS側で用意 */ }
-  })();
+if (CONFIG.enabled &&!reduceMotion) {
+(async () => {
+try {
+await loadAll(tsParticles);
+const isMobile = window.matchMedia('(max-width: 768px)').matches;
+await tsParticles.load({ id: 'bg', options: {
+fpsLimit: 30,
+fullScreen: { enable: false},
+detectRetina: true,
+pauseOnBlur: true,
+pauseOnOutsideViewport: true,
+particles: {
+number: { value: isMobile? CONFIG.countMobile: CONFIG.count},
+color: { value: CONFIG.color},
+opacity: {
+value: { min: CONFIG.opacity.min, max: CONFIG.opacity.max},
+animation: {
+enable: true,
+speed: CONFIG.twinkleSpeed,
+sync: false,
+startValue: 'random',
+destroy: 'none'
+}
+},
+size: { value: { min: CONFIG.size.min, max: CONFIG.size.max}},
+move: {
+enable: true,
+speed: { min: CONFIG.speed.min, max: CONFIG.speed.max},
+direction: 'top',
+random: false,
+straight: false,
+outModes: { default: 'out'}
+},
+links: { enable: false}
+},
+interactivity: { events: { onHover: { enable: false}, onClick: { enable: false}}}
+}});
+} catch (e) { /* フォールバックはCSS側で用意 */}
+})();
 }
 </script>
 </body>
