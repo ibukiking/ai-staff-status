@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>はるかのコーチング基礎講座｜佐伯はるか</title>
+<meta name="description" content="罫線ノートに書きながら学ぶ、全6回のコーチング基礎講座。講師：佐伯はるか（架空）">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F2;--ink:#23201B;--t2:#5A534A;--t3:#6F675C;--ac:#C0562F;--line:#E4DCCF;--card:#FFFDF9;--w:880px}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.8 "Hiragino Sans","Noto Sans JP",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:700;line-height:1.4}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:9;background:rgba(250,247,242,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.logo{font-family:"Shippori Mincho",serif;font-weight:700;text-decoration:none}
+header nav a{font-size:14px;color:var(--t2);text-decoration:none;margin-left:20px}
+header nav a:hover{color:var(--ink)}
+
+/* pill / buttons */
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--t2);border:1px solid var(--line);background:var(--card);border-radius:99px;padding:4px 14px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac)}
+.btn{display:inline-block;font-size:15px;font-weight:700;text-decoration:none;border-radius:8px;padding:12px 24px;border:1px solid var(--ac);transition:.2s}
+.btn.main{background:var(--ac);color:#fff}
+.btn.main:hover{background:#A94725}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* hero */
+.hero{padding-top:72px}
+h1{font-size:clamp(30px,6vw,48px);margin:20px 0 16px}
+.lead{font-size:17px;color:var(--t2);max-width:34em}
+
+/* ruled note card */
+.note{margin-top:48px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(35,32,27,.06);padding:20px 24px 20px 56px;position:relative;
+background-image:repeating-linear-gradient(transparent 0 35px,var(--line) 35px 36px);background-position:0 12px}
+.note::before{content:"";position:absolute;left:36px;top:0;bottom:0;width:1px;background:var(--ac);opacity:.5}
+.note small{display:block;font-size:13px;color:var(--t3);line-height:36px}
+.note ul{list-style:none;padding:0}
+.note li{line-height:36px;font-family:"Shippori Mincho",serif;font-size:17px}
+.note li::before{content:"☐ ";color:var(--ac)}
+.note li.on::before{content:"☑ "}
+
+/* stats */
+.stats{padding:0}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--ink)}
+.stat{padding:28px 12px;text-align:center}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat b{display:block;font-family:"Shippori Mincho",serif;font-size:clamp(32px,6vw,48px);color:var(--ac);line-height:1.2}
+.stat span{font-size:14px;color:var(--t2)}
+
+/* bento */
+h2{font-size:clamp(24px,4vw,32px);margin-bottom:28px}
+.bento{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px}
+.card.big{grid-column:1/-1}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{font-size:15px;color:var(--t2)}
+.card .no{font-size:13px;color:var(--t3);letter-spacing:.1em}
+
+/* voice */
+.voice{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:12px;padding:32px}
+.voice blockquote{font-family:"Shippori Mincho",serif;font-size:clamp(18px,3vw,22px);line-height:1.9}
+.voice cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:var(--t3)}
+
+/* price */
+.price{text-align:center;background:var(--ink);color:var(--bg);border-radius:16px;padding:56px 24px}
+.price h2{margin-bottom:12px}
+.price p{color:#D8D0C3}
+.price .yen{font-family:"Shippori Mincho",serif;font-size:44px;margin:16px 0 4px}
+.price .cta{justify-content:center}
+.price .btn.ghost{color:var(--bg);border-color:var(--bg)}
+.price .btn.ghost:hover{background:var(--bg);color:var(--ink)}
+
+footer{padding:40px 0;font-size:13px;color:var(--t3);text-align:center}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+
+@media(max-width:640px){
+section{padding:48px 0}
+header nav a:not(.keep){display:none}
+.bento{grid-template-columns:1fr}
+.note{padding-left:48px}
+.note::before{left:28px}
+.stat{padding:20px 4px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="#top">はるかの講座</a>
+<nav aria-label="メイン"><a href="#learn">内容</a><a href="#voice">受講生の声</a><a class="keep" href="#plan">料金</a></nav>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<span class="pill rv">全6回・オンライン／少人数</span>
+<h1 class="rv">問いを書けば、<br>人生の罫線が見えてくる。</h1>
+<p class="lead rv">佐伯はるかが教える、ノート1冊で学ぶコーチング基礎講座。聴く・問う・整えるを、書きながら身につけます。</p>
+<div class="cta rv">
+<a class="btn main" href="#plan">講座に申し込む</a>
+<a class="btn ghost" href="#learn">内容を見る</a>
+</div>
+<div class="note rv" role="img" aria-label="講座ノートのイメージ。今日の問いとチェックリストが罫線ノートに書かれている">
+<small>第1回｜今日の問い</small>
+<ul aria-hidden="true">
+<li class="on">いま、いちばん気になっていることは？</li>
+<li class="on">それが解決したら何が変わる？</li>
+<li>最初の一歩は、何分でできる？</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="stats" aria-label="実績">
+<div class="wrap rv">
+<div class="stat"><b>320名</b><span>累計受講者</span></div>
+<div class="stat"><b>94%</b><span>最終回までの継続率</span></div>
+<div class="stat"><b>6回</b><span>週1・各90分</span></div>
+</div>
+</section>
+
+<section id="learn">
+<div class="wrap">
+<h2 class="rv">ノートが、そのまま教科書になる。</h2>
+<div class="bento">
+<article class="card big rv">
+<span class="no">01</span>
+<h3>聴く力を、書いて鍛える</h3>
+<p>相手の言葉を罫線ノートに書き留め、要約する練習を毎回行います。「聴いたつもり」を卒業し、相手が話したくなる聴き方が身につきます。</p>
+</article>
+<article class="card rv">
+<span class="no">02</span>
+<h3>問いのテンプレ集</h3>
+<p>場面別に使える質問を40個収録。そのまま1on1や家族との会話に使えます。</p>
+</article>
+<article class="card rv">
+<span class="no">03</span>
+<h3>実践セッション</h3>
+<p>毎回ペアで15分のコーチング練習。はるかが個別にフィードバックします。</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="voice">
+<div class="wrap">
+<h2 class="rv">受講生の声</h2>
+<figure class="voice rv">
+<blockquote>「話を聴くだけで、部下が自分から答えを出してくれるようになりました。ノートを見返すと、自分の変化が一目でわかります。」</blockquote>
+<cite>M.Tさん（30代・チームリーダー）</cite>
+</figure>
+</div>
+</section>
+
+<section id="plan">
+<div class="wrap">
+<div class="price rv">
+<h2>まずは、1冊のノートから。</h2>
+<p>全6回＋問いテンプレ集＋個別フィードバック込み</p>
+<p class="yen">¥38,000<small style="font-size:14px">（税込）</small></p>
+<p style="font-size:14px">次回開講：毎月第1週・定員8名</p>
+<div class="cta">
+<a class="btn main" href="#">申し込む</a>
+<a class="btn ghost" href="#">無料説明会に参加</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">© 講師：佐伯はるか（架空のコーチです）｜テンプレートのサンプル表示</div>
+</footer>
+
+<script>
+(function(){
+var els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){
+es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})
+},{threshold:.15});
+els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
