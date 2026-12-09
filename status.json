@@ -12,10 +12,28 @@
             "title": "アワード動画：要件を決める"
           },
           {
-            "detail": "相談先の決定と、12月の作業枠をカレンダーに入れる",
-            "due": null,
+            "detail": "A（どんぐり）かC（小島国際）か。あわせて12月のスコープ絞り込み等、ビズ提案への判断5件",
+            "due": "12/21 判定ライン",
             "id": "fuuu-benrishi",
             "title": "Fuuu：弁理士の相談先を選ぶ"
+          },
+          {
+            "detail": "ヒーロー本文・本文書体・カウントダウン終了時刻・GENSEIコメントの4点／FAQとRITUAL OF DAILY CAREが非表示になっているか確認",
+            "due": null,
+            "id": "luneau-top",
+            "title": "LUNEAUトップ：判断と確認"
+          },
+          {
+            "detail": "Luneau.jp 2回目（18:00–20:00）と「ルネオ修正アップ」（18:00–19:00）が重複。bossが自分で確認すると回答（12/9）",
+            "due": "12/15",
+            "id": "luneau-1215",
+            "title": "12/15の予定重なりを確認"
+          },
+          {
+            "detail": "ひとさら（店名の重複解消・札キット拡充・電話アイコンの扱い）／直線の見本ブランド名（Noskew推奨ほか4案）／新作『罫線』の見出し書体（明朝かゴシックか）",
+            "due": null,
+            "id": "booth-decisions",
+            "title": "BOOTH：判断3件"
           }
         ]
       },
@@ -24,13 +42,13 @@
         "label": "期限あり",
         "tasks": [
           {
-            "detail": "発行または修正依頼の連絡待ち（約2営業日以内にメール）。届いたら様式4をダウンロード→ポータルに添付→申請提出（最終送信はboss本人）",
+            "detail": "残り＝ポータルで支部名称を「東京持続化発行センター」に修正→発行番号0435を入力→様式4を添付→最終提出（送信はboss本人）",
             "due": "12/15（火）17:00 申請締切",
-            "id": "jizokuka-yoshiki4",
-            "title": "持続化補助金：様式4は12/03に東京持続化発行センターへオンライン依頼済み（受付メール受信済み）"
+            "id": "jizokuka-submit",
+            "title": "持続化補助金：様式4は発行済み（発行番号0435）"
           },
           {
-            "detail": "12/31退会のため期限内に手続き",
+            "detail": "12/31退会のため期限内に手続き。残る窓は12/9 11:00–14:00",
             "due": "12/10まで",
             "id": "renaissance-taikai",
             "title": "ルネサンス三軒茶屋の退会手続き"
@@ -52,6 +70,18 @@
             "due": null,
             "id": "claude-code-figma",
             "title": "Claude Code：Figma公式プラグイン導入"
+          },
+          {
+            "detail": "Desktopのzip2つ（marketingskills／mattpocock）を ~/.claude/skills へ unzip（コマンド提示済み）。boss「明日やる」（12/10予定）。Obsidian公式スキル7件は配置完了",
+            "due": null,
+            "id": "skill-unzip",
+            "title": "スキル更新2件の展開"
+          },
+          {
+            "detail": "保存パスワードが誤りのため11月分請求書の複写が停止中。再登録カードの入力後にマルが再開",
+            "due": null,
+            "id": "misoca-yayoi",
+            "title": "Misoca：弥生IDログインの再登録"
           }
         ]
       },
@@ -468,8 +498,8 @@
       "calls": 278,
       "members": 12
     },
-    "updatedAt": "2026-12-08T19:57:41+09:00",
-    "updatedLabel": "12/08 19:57"
+    "updatedAt": "2026-12-09T04:57:41+09:00",
+    "updatedLabel": "12/09 04:57"
   },
   "teams": [
     {
