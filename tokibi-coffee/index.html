@@ -88,7 +88,7 @@ a{color:inherit}
 .nd::after{content:"";position:absolute;inset:-10px}
 .nd.on{width:12px;height:12px;background:var(--acc);opacity:1}
 .temp-label{
-  position:fixed;right:32px;top:calc(80vh + 12px);z-index:50;color:var(--fg);
+  position:fixed;right:32px;top:calc(80vh + 12px);z-index:50;color:var(--fg);white-space:nowrap;
 }
 .pnav .temp-label{position:absolute;right:0;top:calc(100% + 12px)}
 
@@ -196,6 +196,7 @@ a{color:inherit}
 .hd, .hd :where(a, span, button),
 .pnav, .pnav :where(a, li, span, button),
 .temp-label { transition: color .4s ease; }
+body.is-dark { --fg: #F3EADB; }
 body.is-dark .hd,
 body.is-dark .hd :where(a, span, button),
 body.is-dark .pnav,
@@ -207,7 +208,7 @@ body.is-dark .temp-label { color: #F3EADB !important; }
 .ph img { flex: none; width: min(100%, 72vh); height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; }
 @media (min-width: 1024px) {
   .pnav { right: 24px; width: 120px; }
-  .sc { padding-right: max(6vw, 168px); }
+  .sc, .fin { padding-right: max(6vw, 168px); }
 }
 </style>
 </head>
@@ -676,16 +677,17 @@ document.querySelectorAll('img[data-b64]').forEach(function(img){
 })();
 
 
-/* --- fix1: toggle is-dark on body for scenes 05/06/finale --- */
+/* --- fix1b: single-span dark toggle (scene05 top -> finale bottom) --- */
 (() => {
-  const targets = [document.querySelector('#s5'), document.querySelector('#s6'), document.querySelector('.fin')].filter(Boolean);
-  targets.forEach((el) => {
-    ScrollTrigger.create({
-      trigger: el,
-      start: 'top 50%',
-      end: 'bottom 50%',
-      onToggle: (self) => document.body.classList.toggle('is-dark', self.isActive),
-    });
+  const s5 = document.querySelector('#s5');
+  const fin = document.querySelector('.fin');
+  if (!s5 || !fin) return;
+  ScrollTrigger.create({
+    trigger: s5,
+    start: 'top 50%',
+    endTrigger: fin,
+    end: 'bottom 50%',
+    onToggle: (self) => document.body.classList.toggle('is-dark', self.isActive),
   });
 })();
 </script>
