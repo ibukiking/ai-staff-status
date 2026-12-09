@@ -191,6 +191,24 @@ a{color:inherit}
     animation:none !important;transition:none !important;scroll-behavior:auto !important;
   }
 }
+
+/* --- fix1: dark-scene contrast / label / circle / nav separation --- */
+.hd, .hd :where(a, span, button),
+.pnav, .pnav :where(a, li, span, button),
+.temp-label { transition: color .4s ease; }
+body.is-dark .hd,
+body.is-dark .hd :where(a, span, button),
+body.is-dark .pnav,
+body.is-dark .pnav :where(a, li, span, button),
+body.is-dark .temp-label { color: #F3EADB !important; }
+.temp-label { white-space: nowrap; width: max-content; max-width: none; text-align: right; font-size: 11px; letter-spacing: .04em; }
+.pnav .temp-label { left: auto; right: 0; transform: none; }
+.ph { display: flex; align-items: center; justify-content: center; }
+.ph img { flex: none; width: min(100%, 72vh); height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; }
+@media (min-width: 1024px) {
+  .pnav { right: 24px; width: 120px; }
+  .sc { padding-right: max(6vw, 168px); }
+}
 </style>
 </head>
 <body>
@@ -657,6 +675,19 @@ document.querySelectorAll('img[data-b64]').forEach(function(img){
   if (first) activate(first, true);
 })();
 
+
+/* --- fix1: toggle is-dark on body for scenes 05/06/finale --- */
+(() => {
+  const targets = [document.querySelector('#s5'), document.querySelector('#s6'), document.querySelector('.fin')].filter(Boolean);
+  targets.forEach((el) => {
+    ScrollTrigger.create({
+      trigger: el,
+      start: 'top 50%',
+      end: 'bottom 50%',
+      onToggle: (self) => document.body.classList.toggle('is-dark', self.isActive),
+    });
+  });
+})();
 </script>
 </body>
 </html>
