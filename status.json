@@ -157,13 +157,13 @@
     {
       "ability": "仕様を形にする手の速さ。LP・バナー・UIを実装まで一気に仕上げる、呼び出し回数チーム最多の実働部隊。",
       "avatar": "chars/av-hinata-web.png",
-      "calls": 142,
+      "calls": 143,
       "classification": "Web制作担当",
       "currentWork": "池辺LPはHTML/CSS+SVG方式に切り替えて全体版を制作済み（実装はマルと分担）、判定待ち。BOOTHショップはbossが開設済み（idesign名義）。試作1号はFigma実装済みで出品準備中。SNS分析チームの投稿文作成・受け手チェックも担当。Xプロフィールの受け手チェック（12/03）と、証拠用デモLP（架空コーチ・森下ことは）の設計仕様を作成。 MIRÉ再現サイトのparts.js改修（パーツ出現のフェードを滑らかに）を実施（12/04）。12/05夜はFigma LPテンプレート「試作1号」のFV／料金／最終CTA改修スクリプトと、「直線」v2のSPドロワー修正コードを作成。 12/05夜はFigma LPテンプレート「試作1号」の最終修正スクリプト（ヘッダー等）を作成。 12/05夜は「直線」英語版の英語コピーと出品文案を作成。 12/06夕方はBOOTH商品『罫線ノート』v2の追加修正（見出し改行・フッター等）の置換案を作成。 12/08午前はサイトトレース練習#2でGumroad文法のトレースLP（架空ブランドTSUBURA）とBOOTHテンプレ候補KATANUKI焼き菓子店LP『こむぎ堂』のHTMLを実装。 12/08午後はLUNEAU（ルネオ）Shopifyトップページの構成案を作成し、『罫線』関連の制作を継続実施。 12/08午後はLUNEAUトップページのテキスト案（Metropolitanデモ当てはめ、前半・後半）を作成し、プロデ検品の修正指示を反映した最終版を作成。 12/10未明は「OKI COFFEE ROASTERS」の単一HTML実装（構造・CSS・GSAPアニメーションJS）を分担作成し、見本ブランド名候補8案（推奨HIROKU／TOKIBI）、TOKIBI版README、デモ実表示で見つかった表示問題4件への修正パッチを作成。 12/10未明はStudioサイト改修でLoopBoxカルーセルの不動原因候補と切り分け手順、無限マーキー3案比較（推奨はLoopBox是正、不可ならEmbed CSS）を提示。 12/10朝はStudioサイト改修でLoopBoxカルーセルの実カード不具合の最終見立てとEmbed＋CSSアニメーションへの切り替え判断・完成コードを作成。 12/10はトレース#3（架空ブランド oblong instruments）の実装と、テンプレ候補『境川精工』の実装・修正パッチを担当。Studioサイトの自動カルーセル第3判断も実施。",
       "duty": "Web制作",
       "id": "hinata-web",
       "img": "chars/hinata-web.jpg",
-      "lastActive": "2026-12-10T11:43:13.350224+09:00",
+      "lastActive": "2026-12-10T12:18:43.744097+09:00",
       "model": "claude-sonnet-5-5",
       "name": "ウェビィ",
       "no": "No.002",
@@ -493,13 +493,13 @@
     },
     "title": "AI社員ステータス",
     "totals": {
-      "apiCostJpy": 3476,
-      "apiCostUsd": 23.1765,
-      "calls": 329,
+      "apiCostJpy": 3489,
+      "apiCostUsd": 23.2592,
+      "calls": 330,
       "members": 12
     },
-    "updatedAt": "2026-12-10T11:57:41+09:00",
-    "updatedLabel": "12/10 11:57"
+    "updatedAt": "2026-12-10T12:57:41+09:00",
+    "updatedLabel": "12/10 12:57"
   },
   "teams": [
     {
