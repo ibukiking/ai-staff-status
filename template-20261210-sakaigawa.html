@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限会社 境川精工｜精密部品の単品・小ロット加工</title>
+<meta name="description" content="東京都大田区の精密加工。切削・研削による単品・小ロット加工。標準公差±0.01mm、最短3営業日。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F5F5F3;--cell:#FFF;--ink:#111;--sub:#6B6B6B;--grid:#E3E3E0;--shu:#C8321E;
+--sans:"IBM Plex Sans JP",sans-serif;--mono:"IBM Plex Mono","IBM Plex Sans JP",monospace}
+*{box-sizing:border-box}
+body{margin:0;padding:8px;background:var(--paper);color:var(--ink);font:400 15px/1.8 var(--sans)}
+.sheet{position:relative;border:2px solid var(--ink);background:var(--paper)}
+.rl{display:flex;justify-content:space-around;padding:8px 0;font:400 11px/1 var(--mono);letter-spacing:.08em;color:var(--sub)}
+.rl.t{border-bottom:1px solid var(--grid)}
+.rl.b{border-top:1px solid var(--grid)}
+.rv{position:absolute;top:28px;bottom:28px;display:flex;flex-direction:column;justify-content:space-around;font:400 11px/1 var(--mono);letter-spacing:.08em;color:var(--sub)}
+.rv.l{left:6px}.rv.r{right:6px}
+.in{max-width:1200px;margin:0 auto;padding:0 32px}
+.hero{background-color:var(--paper);background-image:repeating-linear-gradient(0deg,var(--grid) 0 1px,transparent 1px 8px),repeating-linear-gradient(90deg,var(--grid) 0 1px,transparent 1px 8px)}
+.bar{background:var(--cell);border-bottom:1px solid var(--ink)}
+.bar .in{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.bar b{font:400 15px/1.4 var(--sans)}
+.bar span{font:400 11px/1.4 var(--mono);letter-spacing:.08em;color:var(--sub)}
+.hero .body{padding-top:120px;padding-bottom:120px}
+.cap{margin:0 0 16px;font:400 11px/1 var(--mono);letter-spacing:.08em;color:var(--sub)}
+.hd{max-width:600px}
+h1{margin:0;font:500 32px/1.3 var(--sans)}
+.dimsvg{display:block;width:100%;height:auto;margin-top:8px}
+.dt{font:400 12px var(--mono);fill:var(--ink)}
+.dw{fill:var(--cell)}
+.lead{margin:32px 0 0;font:400 15px/1.8 var(--sans)}
+.kpi{list-style:none;margin:72px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--cell);border:1px solid var(--ink)}
+.kpi li{padding:24px 24px 20px;border-left:1px solid var(--ink)}
+.kpi li:first-child{border-left:0}
+.n{display:block;font:500 64px/1.1 var(--mono)}
+.l{display:block;margin-top:8px;font:400 11px/1.4 var(--mono);letter-spacing:.08em;color:var(--sub)}
+.cta{display:inline-block;margin-top:40px;padding:12px 0 2px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink);font:400 15px/1.8 var(--sans)}
+.cta:hover{border-bottom-width:2px}
+.cta:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+@media(max-width:640px){
+body{padding:4px}
+.in{padding:0 12px}
+.rv{left:auto}.rv.l{left:2px}.rv.r{right:2px}
+.hero .body{padding-top:72px;padding-bottom:72px}
+h1{font-size:24px}
+.dt{font-size:20px}
+.kpi{margin-top:48px;grid-template-columns:1fr}
+.kpi li{border-left:0;border-top:1px solid var(--ink);padding:20px 16px 16px}
+.kpi li:first-child{border-top:0}
+.n{font-size:40px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="dim" viewBox="0 0 600 24">
+<line x1="0.5" y1="2" x2="0.5" y2="22" stroke="#111" stroke-width="1"/>
+<line x1="599.5" y1="2" x2="599.5" y2="22" stroke="#111" stroke-width="1"/>
+<line x1="8" y1="12" x2="592" y2="12" stroke="#111" stroke-width="1"/>
+<path d="M1 12L13 8V16Z" fill="#111"/>
+<path d="M599 12L587 8V16Z" fill="#111"/>
+<rect class="dw" x="255" y="3" width="90" height="18"/>
+<text class="dt" x="300" y="17" text-anchor="middle">±0.01</text>
+</symbol>
+<symbol id="stamp-go" viewBox="0 0 40 40">
+<rect x="1" y="1" width="38" height="38" fill="none" stroke="#C8321E" stroke-width="2"/>
+<rect x="4.5" y="4.5" width="31" height="31" fill="none" stroke="#C8321E" stroke-width="1"/>
+<text x="20" y="28" text-anchor="middle" font-family="IBM Plex Sans JP,sans-serif" font-size="22" fill="#C8321E">合</text>
+</symbol>
+<symbol id="stamp-no" viewBox="0 0 40 40">
+  <rect x="1" y="1" width="38" height="38" fill="none" stroke="#C8321E" stroke-width="2"/>
+  <rect x="4.5" y="4.5" width="31" height="31" fill="none" stroke="#C8321E" stroke-width="1"/>
+  <text x="20" y="28" text-anchor="middle" font-size="22" font-weight="700" fill="#C8321E" font-family="'Noto Serif JP','Yu Mincho',serif">否</text>
+</symbol>
+<symbol id="stamp-cta" viewBox="0 0 40 56">
+  <rect x="1" y="1" width="38" height="54" fill="none" stroke="#C8321E" stroke-width="2"/>
+  <rect x="4.5" y="4.5" width="31" height="47" fill="none" stroke="#C8321E" stroke-width="1"/>
+  <text x="20" y="25" text-anchor="middle" font-size="14" font-weight="700" fill="#C8321E" font-family="'Noto Serif JP','Yu Mincho',serif">検図</text>
+  <text x="20" y="43" text-anchor="middle" font-size="14" font-weight="700" fill="#C8321E" font-family="'Noto Serif JP','Yu Mincho',serif">受付</text>
+</symbol>
+</defs></svg>
+
+<div class="zonetop" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span></div>
+<style>.zonetop{display:flex;justify-content:space-between;padding:5px 32px;border-bottom:1px solid #111;font-family:var(--mono,monospace);font-size:11px;color:#6B6B6B}</style>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="topbar">
+    <span>有限会社 境川精工 SAKAIGAWA SEIKO</span>
+    <span>東京都大田区／従業員18名</span>
+  </div>
+
+  <h1 id="hero-title">公差で語る。</h1>
+
+  <svg class="dimline" width="100%" height="24" role="img" aria-label="寸法公差 プラスマイナス0.01ミリ" focusable="false">
+    <defs>
+      <marker id="dim-arw" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M0 1.5 L10 5 L0 8.5 Z" fill="#111"/>
+      </marker>
+    </defs>
+    <line x1="0.5" y1="2" x2="0.5" y2="22" stroke="#111" stroke-width="1"/>
+    <line x1="99.9%" y1="2" x2="99.9%" y2="22" stroke="#111" stroke-width="1"/>
+    <line x1="0" y1="12" x2="45%" y2="12" stroke="#111" stroke-width="1" marker-start="url(#dim-arw)"/>
+    <line x1="55%" y1="12" x2="100%" y2="12" stroke="#111" stroke-width="1" marker-end="url(#dim-arw)"/>
+    <text x="50%" y="16" text-anchor="middle" font-size="12" fill="#111" style="font-family:var(--mono,'JetBrains Mono',ui-monospace,monospace)">±0.01</text>
+  </svg>
+
+  <p class="lead">切削と研削による、精密部品の単品・小ロット加工。図面1枚から見積りします。</p>
+
+  <div class="bignums">
+    <div class="bignum">
+      <div class="num">±0.01</div>
+      <div class="label">標準公差（mm）</div>
+    </div>
+    <div class="bignum">
+      <div class="num">14</div>
+      <div class="label">保有設備（台）</div>
+    </div>
+    <div class="bignum">
+      <div class="num">3</div>
+      <div class="label">最短納期（営業日）</div>
+    </div>
+  </div>
+
+  <a class="cta-link" href="#quote">図面を送って見積り →</a>
+</section>
+<section class=sec id=equipment aria-labelledby=h-eq>
+<div class=sechead><span class=balloon aria-hidden=true>02</span><svg class=dimline2 viewBox='0 0 600 24' preserveAspectRatio='none' aria-hidden=true focusable=false><line x1=0 y1=12 x2=600 y2=12 stroke=#111 /><path d='M0 12 L10 9 L10 15 Z' fill=#111 /><path d='M600 12 L590 9 L590 15 Z' fill=#111 /></svg><span class=dimlabel>02 ── EQUIPMENT ── 14 UNITS</span></div>
+<h2 id=h-eq>設備</h2>
+<table class=spec>
+<caption class=sr-only>主要設備一覧</caption>
+<thead><tr><th scope=col>設備</th><th scope=col>メーカー・型式</th><th scope=col class=num>台数</th><th scope=col class=num>最大加工範囲</th></tr></thead>
+<tbody>
+<tr><th scope=row>5軸マシニングセンタ</th><td>KTR MC-500</td><td class=num>4台</td><td class=num>φ500×400</td></tr>
+<tr><th scope=row>NC旋盤</th><td>MZO NL-250</td><td class=num>6台</td><td class=num>φ320×600</td></tr>
+<tr><th scope=row>ワイヤー放電加工機</th><td>SDK W-350</td><td class=num>2台</td><td class=num>350×250×200</td></tr>
+<tr><th scope=row>平面研削盤</th><td>HNA SG-600</td><td class=num>1台</td><td class=num>600×300</td></tr>
+<tr><th scope=row>三次元測定機</th><td>TMX CMM-700</td><td class=num>1台</td><td class=num>700×500×400</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class=sec id=material aria-labelledby=h-mat>
+<div class=sechead><span class=balloon aria-hidden=true>03</span><svg class=dimline2 viewBox='0 0 600 24' preserveAspectRatio='none' aria-hidden=true focusable=false><line x1=0 y1=12 x2=600 y2=12 stroke=#111 /><path d='M0 12 L10 9 L10 15 Z' fill=#111 /><path d='M600 12 L590 9 L590 15 Z' fill=#111 /></svg><span class=dimlabel>03 ── MATERIAL ── 24 GRADES</span></div>
+<h2 id=h-mat>材質</h2>
+<table class=spec>
+<caption class=sr-only>主要材質と対応可否（◎標準対応／○要相談）</caption>
+<thead><tr><th scope=col>材質記号</th><th scope=col>分類</th><th scope=col class=num>対応</th></tr></thead>
+<tbody>
+<tr><th scope=row class=mono>A5052</th><td>アルミ合金</td><td class=num>◎</td></tr>
+<tr><th scope=row class=mono>SUS304</th><td>ステンレス</td><td class=num>◎</td></tr>
+<tr><th scope=row class=mono>S45C</th><td>炭素鋼</td><td class=num>◎</td></tr>
+<tr><th scope=row class=mono>C3604</th><td>快削黄銅</td><td class=num>◎</td></tr>
+<tr><th scope=row class=mono>Ti-6Al-4V</th><td>チタン合金</td><td class=num>○（納期相談）</td></tr>
+<tr><th scope=row class=mono>POM</th><td>樹脂</td><td class=num>○</td></tr>
+</tbody>
+</table>
+<p class="note">※ 掲載は主要材質のみ。全24グレードの対応表は見積り時に送ります。</p>
+</section>
+
+<section class=sec id=tolerance aria-labelledby=h-tol>
+<div class=sechead><span class=balloon aria-hidden=true>04</span><svg class=dimline2 viewBox='0 0 600 24' preserveAspectRatio='none' aria-hidden=true focusable=false><line x1=0 y1=12 x2=600 y2=12 stroke=#111 /><path d='M0 12 L10 9 L10 15 Z' fill=#111 /><path d='M600 12 L590 9 L590 15 Z' fill=#111 /></svg><span class=dimlabel>04 ── TOLERANCE ── ±0.01</span></div>
+<h2 id=h-tol>精度</h2>
+<table class=spec>
+<caption class=sr-only>加工精度の標準値と相談可能値</caption>
+<thead><tr><th scope=col>項目</th><th scope=col class=num>標準</th><th scope=col class=num>相談可能</th></tr></thead>
+<tbody>
+<tr><th scope=row>寸法公差</th><td class=num>±0.01</td><td class=num>±0.005</td></tr>
+<tr><th scope=row>幾何公差</th><td class=num>0.02</td><td class=num>0.01</td></tr>
+<tr><th scope=row>面粗さ</th><td class=num>Ra1.6</td><td class=num>Ra0.4</td></tr>
+<tr><th scope=row>検査成績書</th><td class=num>発行可</td><td class=num>測定データ添付可</td></tr>
+</tbody>
+</table>
+<p style="font-size:15px">測定は三次元測定機で行い、検査成績書には測定データを添付できます。</p>
+</section>
+
+<section class=sec id=leadtime aria-labelledby=h-lt>
+<div class=sechead><span class=balloon aria-hidden=true>05</span><svg class=dimline2 viewBox='0 0 600 24' preserveAspectRatio='none' aria-hidden=true focusable=false><line x1=0 y1=12 x2=600 y2=12 stroke=#111 /><path d='M0 12 L10 9 L10 15 Z' fill=#111 /><path d='M600 12 L590 9 L590 15 Z' fill=#111 /></svg><span class=dimlabel>05 ── LEAD TIME ── FROM 3 DAYS</span></div>
+<h2 id=h-lt>納期</h2>
+<table class=spec>
+<caption class=sr-only>数量帯別の標準納期</caption>
+<thead><tr><th scope=col>数量帯</th><th scope=col class=num>切削のみ</th><th scope=col class=num>切削＋研削</th><th scope=col class=num>測定成績書つき</th></tr></thead>
+<tbody>
+<tr><th scope=row>1〜5個</th><td class=num>3営業日</td><td class=num>5営業日</td><td class=num>＋1日</td></tr>
+<tr><th scope=row>6〜50個</th><td class=num>5営業日</td><td class=num>7営業日</td><td class=num>＋1日</td></tr>
+<tr><th scope=row>51〜300個</th><td class=num>10営業日</td><td class=num>14営業日</td><td class=num>＋2日</td></tr>
+<tr><th scope=row>301個〜</th><td class=num>相談</td><td class=num>相談</td><td class=num>相談</td></tr>
+</tbody>
+</table>
+</section>
+<style>
+.works-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0;border-top:1px solid var(--ink);border-left:1px solid var(--ink);margin:24px 0}
+.wk{position:relative;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:16px;margin:0}
+.wk .box{aspect-ratio:1.4142/1;background-color:var(--paper);background-image:repeating-linear-gradient(0deg,var(--grid) 0 1px,transparent 1px 10px),repeating-linear-gradient(90deg,var(--grid) 0 1px,transparent 1px 10px);border:1px solid var(--grid)}
+.wk .box svg{display:block;width:100%;height:100%}
+.p *{fill:none;stroke:var(--ink);stroke-width:1.2}
+.p .c{stroke-dasharray:6 2 1 2;stroke-width:.6}
+.stamp{position:absolute;top:8px;right:8px;width:40px;height:40px;transform:rotate(-6deg)}
+.dm{display:flex;align-items:flex-end;gap:8px;margin:8px 0 12px;font:11px/1 var(--mono,ui-monospace,monospace);color:var(--ink)}
+.dm::before,.dm::after{content:"";flex:1;height:5px;border-bottom:1px solid var(--ink)}
+.dm::before{border-left:1px solid var(--ink)}.dm::after{border-right:1px solid var(--ink)}
+.wk .no{font:11px var(--mono,ui-monospace,monospace);margin:0}
+.wk h3{font-size:16px;margin:2px 0 8px}
+.wk table{width:100%;border-collapse:collapse;font:13px/1.6 var(--mono,ui-monospace,monospace)}
+.wk th{text-align:left;font-weight:400;width:4.5em;color:var(--ink)}
+.wk tr{border-top:1px solid var(--grid)}
+.na{list-style:none;margin:24px 0;padding:0;border-top:1px solid var(--ink)}
+.na li{display:flex;align-items:center;gap:12px;padding:14px 4px;border-bottom:1px solid var(--ink);font-size:15px;line-height:1.7}
+.na svg{flex:none;width:24px;height:24px}
+.steps{list-style:none;margin:24px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid var(--ink);border-left:1px solid var(--ink)}
+.steps li{padding:20px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.steps b{display:block;font:13px var(--mono,ui-monospace,monospace)}
+.steps h3{font-size:18px;margin:4px 0}
+.steps p{margin:0;font-size:15px}
+.cta{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:24px 0}
+.cta svg{width:72px;height:72px}
+.cta a{color:var(--ink);font-size:18px;font-weight:700;border-bottom:2px solid var(--shu);padding:8px 0;text-decoration:none}
+.cta a:focus-visible{outline:2px solid var(--shu);outline-offset:4px}
+.tb{width:100%;border-collapse:collapse;border:2px solid var(--ink);margin-top:48px;font-size:14px}
+.tb th,.tb td{border:2px solid var(--ink);padding:8px 12px;text-align:left}
+.tb th{font-weight:400;font-size:11px;white-space:nowrap}
+.tb td{font-family:var(--mono,ui-monospace,monospace)}
+.copy{font:11px var(--mono,ui-monospace,monospace);margin:8px 0 0;text-align:right}
+</style>
+
+<section class="sec" id="works" aria-labelledby="h-works">
+<div class=sechead><span class="balloon">06</span><svg class=dimline2 viewBox='0 0 600 24' preserveAspectRatio='none' aria-hidden=true><line x1=0 y1=12 x2=600 y2=12 stroke=#111 /><path d='M0 12 L10 9 L10 15 Z' fill=#111 /><path d='M600 12 L590 9 L590 15 Z' fill=#111 /></svg><span class=dimlabel>06 ── WORKS ── INSPECTED</span><h2 id="h-works">加工事例 <small>WORKS — INSPECTED</small></h2></div>
+<div class="works-grid">
+
+<article class="wk"><svg class="stamp" aria-hidden="true"><use href="#stamp-go"/></svg>
+<div class="box"><svg class="p" viewBox="0 0 141 100" role="img" aria-label="フランジの図"><circle cx="70.5" cy="50" r="40"/><circle cx="70.5" cy="50" r="14"/><circle cx="42.5" cy="50" r="4"/><circle cx="98.5" cy="50" r="4"/><circle cx="70.5" cy="22" r="4"/><circle cx="70.5" cy="78" r="4"/><path class="c" d="M22 50H119M70.5 8V92"/></svg></div>
+<div class="dm"><span>φ120.00</span></div>
+<p class="no">SK-26-0101</p><h3>フランジ</h3>
+<table><tr><th>材質</th><td>SUS304</td></tr><tr><th>寸法</th><td>φ120×t15</td></tr><tr><th>数量</th><td>20</td></tr><tr><th>公差</th><td>±0.02</td></tr></table></article>
+
+<article class="wk"><svg class="stamp" aria-hidden="true"><use href="#stamp-go"/></svg>
+<div class="box"><svg class="p" viewBox="0 0 141 100" role="img" aria-label="シャフトの図"><path d="M12 36H100V42H129V58H100V64H12Z"/><path d="M100 36V64"/><path class="c" d="M10 50H131"/></svg></div>
+<div class="dm"><span>180.00 ±0.01</span></div>
+<p class="no">SK-26-0102</p><h3>シャフト</h3>
+<table><tr><th>材質</th><td>S45C</td></tr><tr><th>寸法</th><td>φ25×180</td></tr><tr><th>数量</th><td>50</td></tr><tr><th>公差</th><td>±0.01</td></tr></table></article>
+
+<article class="wk"><svg class="stamp" aria-hidden="true"><use href="#stamp-go"/></svg>
+<div class="box"><svg class="p" viewBox="0 0 141 100" role="img" aria-label="ブラケットの図"><path d="M25 15H45V65H116V85H25Z"/><circle cx="35" cy="30" r="4"/><circle cx="35" cy="50" r="4"/><circle cx="65" cy="75" r="4"/><circle cx="100" cy="75" r="4"/><path class="c" d="M20 75H121M35 10V90"/></svg></div>
+<div class="dm"><span>85.00 ±0.05</span></div>
+<p class="no">SK-26-0103</p><h3>ブラケット</h3>
+<table><tr><th>材質</th><td>A5052</td></tr><tr><th>寸法</th><td>85×60×t5</td></tr><tr><th>数量</th><td>100</td></tr><tr><th>公差</th><td>±0.05</td></tr></table></article>
+
+<article class="wk"><svg class="stamp" aria-hidden="true"><use href="#stamp-go"/></svg>
+<div class="box"><svg class="p" viewBox="0 0 141 100" role="img" aria-label="ギアブランクの図"><circle cx="70.5" cy="50" r="40"/><circle cx="70.5" cy="50" r="24"/><circle cx="70.5" cy="50" r="10"/><path d="M66 40V36H75V40"/><path class="c" d="M22 50H119M70.5 8V92"/></svg></div>
+<div class="dm"><span>φ64.00 ±0.02</span></div>
+<p class="no">SK-26-0104</p><h3>ギアブランク</h3>
+<table><tr><th>材質</th><td>C3604</td></tr><tr><th>寸法</th><td>φ64×t12</td></tr><tr><th>数量</th><td>200</td></tr><tr><th>公差</th><td>±0.02</td></tr></table></article>
+
+<article class="wk"><svg class="stamp" aria-hidden="true"><use href="#stamp-go"/></svg>
+<div class="box"><svg class="p" viewBox="0 0 141 100" role="img" aria-label="治具プレートの図"><rect x="14" y="18" width="113" height="64"/><circle cx="26" cy="30" r="3.5"/><circle cx="115" cy="30" r="3.5"/><circle cx="26" cy="70" r="3.5"/><circle cx="115" cy="70" r="3.5"/><circle cx="70.5" cy="50" r="10"/><rect x="45" y="46" width="12" height="8"/><rect x="84" y="46" width="12" height="8"/><path class="c" d="M10 50H131M70.5 12V88"/></svg></div>
+<div class="dm"><span>250.00 ±0.01</span></div>
+<p class="no">SK-26-0105</p><h3>治具プレート</h3>
+<table><tr><th>材質</th><td>A5052</td></tr><tr><th>寸法</th><td>250×150×t20</td></tr><tr><th>数量</th><td>3</td></tr><tr><th>公差</th><td>±0.01</td></tr></table></article>
+
+<article class="wk"><svg class="stamp" aria-hidden="true"><use href="#stamp-go"/></svg>
+<div class="box"><svg class="p" viewBox="0 0 141 100" role="img" aria-label="ノズルの図"><path d="M14 36H60L90 43H126V57H90L60 64H14Z"/><path d="M14 46H60L90 48H126M14 54H60L90 52H126"/><path class="c" d="M10 50H131"/></svg></div>
+<div class="dm"><span>42.00 ±0.02</span></div>
+<p class="no">SK-26-0106</p><h3>ノズル</h3>
+<table><tr><th>材質</th><td>Ti-6Al-4V</td></tr><tr><th>寸法</th><td>φ18×42</td></tr><tr><th>数量</th><td>10</td></tr><tr><th>公差</th><td>±0.02</td></tr></table></article>
+
+</div>
+</section>
+
+<section class="sec" id="na" aria-labelledby="h-na">
+<div class=sechead><span class="balloon">07</span><svg class=dimline2 viewBox='0 0 600 24' preserveAspectRatio='none' aria-hidden=true><line x1=0 y1=12 x2=600 y2=12 stroke=#111 /><path d='M0 12 L10 9 L10 15 Z' fill=#111 /><path d='M600 12 L590 9 L590 15 Z' fill=#111 /></svg><span class=dimlabel>07 ── NOT AVAILABLE ── 4 ITEMS</span><h2 id="h-na">できないこと <small>NOT AVAILABLE</small></h2></div>
+<ul class="na">
+<li><svg aria-hidden="true"><use href="#stamp-no"/></svg>1000mmを超えるワーク</li>
+<li><svg aria-hidden="true"><use href="#stamp-no"/></svg>鋳造と大物の溶接</li>
+<li><svg aria-hidden="true"><use href="#stamp-no"/></svg>月産1万個を超える量産</li>
+<li><svg aria-hidden="true"><use href="#stamp-no"/></svg>表面処理そのもの（自社では行わず、協力会社経由で対応します）</li>
+</ul>
+</section>
+
+<section class="sec" id="quote" aria-labelledby="h-quote">
+<div class=sechead><span class="balloon">08</span><svg class=dimline2 viewBox='0 0 600 24' preserveAspectRatio='none' aria-hidden=true><line x1=0 y1=12 x2=600 y2=12 stroke=#111 /><path d='M0 12 L10 9 L10 15 Z' fill=#111 /><path d='M600 12 L590 9 L590 15 Z' fill=#111 /></svg><span class=dimlabel>08 ── QUOTE ── REPLY IN 24H</span><h2 id="h-quote">見積依頼 <small>QUOTE</small></h2></div>
+<ol class="steps">
+<li><b>STEP 1</b><h3>図面を送る</h3><p>PDF / DXF / STEP に対応しています。</p></li>
+<li><b>STEP 2</b><h3>24時間以内に見積回答</h3><p>材質・数量・公差を確認のうえご回答します。</p></li>
+<li><b>STEP 3</b><h3>承認後に着手</h3><p>ご承認をいただいてから加工に入ります。</p></li>
+</ol>
+<div class="cta"><svg aria-hidden="true"><use href="#stamp-cta"/></svg><a href="#quote-form">図面送付フォーム →</a></div>
+</section>
+
+<footer>
+<table class="tb">
+<tr><th scope="row">社名</th><td colspan="5">有限会社 境川精工</td></tr>
+<tr><th scope="row">所在地</th><td colspan="3">東京都大田区</td><th scope="row">図番</th><td>SK-LP-001</td></tr>
+<tr><th scope="row">改訂</th><td>A</td><th scope="row">作成日</th><td>2026.12.10</td><th scope="row">尺度</th><td>1:1</td></tr>
+</table>
+<p class="copy">© 2026 SAKAIGAWA SEIKO</p>
+</footer>
+</div>
+<style>
+/* 境川精工 修正パッチ：パスA欠落クラス補完（既存CSSの後に読み込む） */
+
+/* ---- body：図面枠 ---- */
+html { background: var(--paper); }
+body {
+  margin: 0;
+  box-sizing: border-box;
+  min-height: 100vh;
+  border: 2px solid var(--ink);
+  background: var(--paper);
+}
+
+/* ---- .sec / .hero / footer：左右余白と最大幅 ---- */
+.sec, .hero, footer {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: calc(1200px + 64px); /* コンテンツ1200px + 左右32px */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+.sec {
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+
+/* ---- .bignums ---- */
+.bignums {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  box-shadow: none;
+}
+.bignums .bignum {
+  padding: 24px 16px;
+  min-width: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.bignums .bignum + .bignum {
+  border-left: 1px solid var(--ink);
+}
+.bignums .num {
+  display: block;
+  font-family: var(--font-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 64px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--ink);
+}
+.bignums .label {
+  display: block;
+  margin-top: 8px;
+  font-family: var(--font-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--sub);
+  overflow-wrap: anywhere;
+}
+
+/* ---- table.spec ---- */
+table.spec {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 0;
+  box-shadow: none;
+}
+table.spec th,
+table.spec td {
+  box-sizing: border-box;
+  padding: 14px 12px; /* 14 + 行高20 + 14 = 48px */
+  line-height: 20px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--grid); /* 最終行にも罫 */
+}
+table.spec th {
+  font-weight: 400;
+}
+table.spec th.num,
+table.spec td.num {
+  text-align: right;
+  font-family: var(--font-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-variant-numeric: tabular-nums;
+}
+table.spec caption.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---- .sechead ---- */
+.sechead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sechead .balloon {
+  flex: none;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--ink);
+  border-radius: 50%; /* バルーン記号専用の例外 */
+  background: transparent;
+  box-shadow: none;
+  font-family: var(--font-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 11px;
+  line-height: 1;
+  color: var(--ink);
+  text-align: center;
+}
+.sechead .dimline2 {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 24px;
+}
+.sechead svg,
+.sechead .dimline2 svg {
+  display: block;
+  width: 100%;
+  height: 24px;
+}
+.sechead .dimtext {
+  font-family: var(--font-mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace);
+  font-size: 12px;
+  fill: var(--ink);
+}
+
+/* ---- SP（767px以下） ---- */
+@media (max-width: 767px) {
+  .sec, .hero, footer {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .sec {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .bignums { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bignums .bignum { padding: 16px 8px; }
+  .bignums .num { font-size: 40px; }
+  table.spec { font-size: 12px; }
+  table.spec th,
+  table.spec td {
+    padding: 14px 6px;
+    overflow-wrap: anywhere;
+  }
+}
+</style>
+<style>
+.dimline2{height:36px;overflow:visible}
+table.tb{width:100%;table-layout:fixed}
+table.tb td,table.tb th{overflow-wrap:anywhere}
+</style>
+<style>.dimtext{stroke:#F5F5F3;stroke-width:5px;paint-order:stroke;stroke-linejoin:round}</style>
+<style>
+/* ===== 境川精工 再修正パッチ ===== */
+
+/* リンク基本 */
+a{color:inherit}
+.cta-link{
+  color:var(--ink);
+  text-decoration:underline;
+  text-decoration-color:var(--shu);
+  text-decoration-thickness:1px;
+  text-underline-offset:5px;
+}
+
+/* 寸法線見出し */
+.sechead{position:relative}
+.dimlabel{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  background:var(--paper);
+  padding:0 15px;
+  font-family:var(--mono, "IBM Plex Mono", ui-monospace, monospace);
+  font-size:12px;
+  line-height:1;
+  white-space:nowrap;
+  color:var(--ink);
+  border-radius:0;
+  box-shadow:none;
+}
+
+/* HERO */
+.hero{padding-top:60px}
+
+/* 主数値帯（PC：3カラム） */
+.bignums{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+}
+.bignum .num{font-size:64px}
+
+/* スペック表 */
+table.spec .num,
+table.spec td.dim,
+table.spec th.dim,
+table.spec td[data-dim]{
+  white-space:nowrap;
+}
+
+/* WORKS グリッド */
+.works-grid{
+  display:grid;
+  grid-template-columns:1fr;
+}
+@media (min-width:768px){
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:1024px){
+  .works-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+/* SP（767px以下） */
+@media (max-width:767px){
+
+  /* 主数値帯：縦積み */
+  .bignums{
+    grid-template-columns:1fr;
+  }
+  .bignum{
+    border-top:1px solid var(--ink);
+  }
+  .bignum .num{font-size:40px}
+
+  /* スペック表：圧縮 */
+  table.spec{font-size:11px}
+  table.spec th,
+  table.spec td{
+    padding:14px 6px;
+  }
+  table.spec .num{white-space:nowrap}
+
+  /* 表題欄：単語単位で折り返し */
+  table.tb{
+    table-layout:auto;
+    font-size:11px;
+  }
+  table.tb th,
+  table.tb td{
+    min-width:0;
+    white-space:normal;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
+    overflow-wrap:break-word;
+  }
+}
+</style>
+<style>.sechead{flex-wrap:wrap}.sechead h2{flex:0 0 100%}</style>
+<style>
+@media (max-width: 767px) {
+  table.tb,
+  table.tb thead,
+  table.tb tbody,
+  table.tb tfoot {
+    display: block;
+    width: 100%;
+  }
+
+  table.tb tr {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    width: 100%;
+  }
+
+  table.tb th,
+  table.tb td {
+    display: block;
+    box-sizing: border-box;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+  }
+
+  table.tb th {
+    grid-column: 1;
+    white-space: normal;
+    word-break: keep-all;
+  }
+
+  table.tb td {
+    grid-column: 2;
+    white-space: nowrap;
+    overflow-x: auto;
+  }
+}
+</style>
+</body>
+</html>
