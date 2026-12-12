@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>めし処 ひよみ帳｜2025年11月14日（金）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Shippori+Mincho+B1:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F3EA;--ink:#2B2A26;--mt:#6B665C;--ln:#D9D2C3;--ai:#23446B;--mc:'Shippori Mincho B1',serif;--sg:'BIZ UDPGothic',sans-serif}
+*{box-sizing:border-box;border-radius:0;box-shadow:none;text-shadow:none}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.9 var(--sg);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;overflow-x:hidden}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+ul{list-style:none}
+a{color:var(--ai)}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--ai);outline-offset:2px}
+.wrap{width:960px;max-width:calc(100% - 32px);margin:0 auto}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;padding:24px 0 16px;border-bottom:1px solid var(--ln)}
+h1{font:700 28px/1.4 var(--mc)}
+.open{font-size:13px;line-height:1.6;color:var(--mt)}
+.open b{color:var(--ink);font-weight:700}
+.meta{font-size:13px;line-height:1.6;color:var(--mt)}
+.layout{display:grid;grid-template-columns:160px minmax(0,1fr);gap:48px;margin-top:32px}
+.main{min-width:0}
+.date{position:sticky;top:24px;align-self:start}
+.date time{display:flex;gap:12px;align-items:flex-start}
+.d-big{writing-mode:vertical-rl;font:500 120px/1 var(--mc);letter-spacing:.02em}
+.d-meta{writing-mode:vertical-rl;font:500 13px/1.6 var(--mc);letter-spacing:.15em;color:var(--mt);padding-top:6px}
+.sec{margin-top:96px;border-top:2px solid var(--ink);padding-top:12px}
+.main>.sec:first-child{margin-top:0}
+.sec-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 12px;font:700 15px/1.6 var(--mc);letter-spacing:.08em;margin-bottom:12px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:96px}
+.two .sec{margin-top:0}
+.item{padding:16px 0;border-top:1px solid var(--ln)}
+.item:first-of-type{border-top:0}
+.lead{font:700 40px/1.4 var(--mc)}
+.sub{font:500 24px/1.7 var(--mc);text-wrap:pretty;word-break:auto-phrase}
+.sub .nb{white-space:nowrap}
+.price{font:700 20px/1.6 var(--mc);white-space:nowrap}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:4px}
+.left{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mt)}
+.tally{display:inline-flex;flex-wrap:wrap;gap:4px;vertical-align:middle}
+.tally svg{display:block;width:18px;height:18px;stroke:var(--ink);stroke-width:1.5;fill:none;stroke-linecap:butt}
+.num{font-size:13px;color:var(--ink)}
+.inc{margin-top:8px;padding-top:12px;border-top:1px solid var(--ln)}
+.inc p+p{margin-top:4px}
+.list{border-top:1px solid var(--ln)}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-bottom:1px solid var(--ln);font-size:17px;line-height:1.6}
+.row .nm{flex:1 1 auto;min-width:0}
+.row .pr{font:700 20px/1.6 var(--mc);white-space:nowrap;text-align:right}
+.row .left{margin-left:8px}
+.sold .nm{text-decoration:line-through;color:var(--mt)}
+.sold .pr{text-decoration:line-through;color:var(--mt)}
+.sold .end{font-size:13px;color:var(--mt);text-decoration:none;margin-left:8px;display:inline-block}
+.tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0 16px;border-bottom:1px solid var(--ln);margin-bottom:8px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;font:400 16px/1 var(--sg);background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;min-height:44px;padding:0 4px;color:var(--ink);cursor:pointer;transition:color .15s,border-color .15s}
+.tab[aria-selected=true]{color:var(--ai);border-bottom-color:var(--ai);font-weight:700}
+.grp-h{font:700 15px/1.6 var(--mc);letter-spacing:.08em;margin:24px 0 4px}
+.nw{display:grid;grid-template-columns:6em 1fr auto 9.5em;align-items:center;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--ln)}
+.news{border-top:1px solid var(--ln)}
+.nw .where{font-size:13px;color:var(--mt)}
+.nw .nm{min-width:0;font-size:17px}
+.nw .st{white-space:nowrap}
+.nw .tg{width:100%;white-space:nowrap}
+.tg{font:400 16px/1 var(--sg);min-height:44px;padding:0 16px;background:transparent;color:var(--ai);border:1px solid var(--ai);cursor:pointer;transition:background .15s,color .15s}
+.tg[aria-pressed=true]{background:var(--ai);color:var(--bg);font-weight:700}
+.wk{width:100%;border-collapse:collapse;font-size:16px;line-height:1.6}
+.wk th,.wk td{text-align:left;padding:12px 12px 12px 0;border-bottom:1px solid var(--ln);vertical-align:top}
+.wk thead th{font-size:13px;font-weight:400;color:var(--mt);border-bottom:1px solid var(--ink)}
+.wk tbody th{font:700 16px/1.6 var(--mc);white-space:nowrap}
+.wk .today th,.wk .today td{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);font-weight:700}
+.note{margin-top:12px;font-size:13px;line-height:1.6;color:var(--mt)}
+.ft{margin-top:96px;border-top:2px solid var(--ink);padding:16px 0 48px;font-size:16px;line-height:1.9}
+.ft dl{display:grid;grid-template-columns:6em minmax(0,1fr);gap:4px 16px}
+.ft dt{font-size:13px;color:var(--mt)}
+.ft dd{margin:0}
+.ft .shop{margin-top:16px;font:700 20px/1.4 var(--mc)}
+@media (max-width:760px){
+h1{font-size:22px}
+.layout{grid-template-columns:minmax(0,1fr);gap:0;margin-top:16px}
+.date{position:static;border-bottom:1px solid var(--ln);padding-bottom:12px;margin-bottom:24px}
+.date time{align-items:baseline}
+.d-big{writing-mode:horizontal-tb;font-size:64px}
+.d-meta{writing-mode:horizontal-tb;font-size:13px;letter-spacing:.08em;padding-top:0}
+.sec,.two{margin-top:64px}
+.two{grid-template-columns:minmax(0,1fr);gap:64px}
+.lead{font-size:28px}
+.sub{font-size:20px}
+.price,.row .pr{font-size:18px}
+.row{font-size:16px}
+.nw{grid-template-columns:1fr auto}
+.nw .where{grid-column:1/-1}
+.nw .tg{grid-column:1/-1}
+.nw .nm{font-size:16px}
+.ft{margin-top:64px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hd">
+<h1>めし処 ひよみ帳</h1>
+<p class="open"><b>営業中</b> 11:30–14:00</p>
+</header>
+<div class="layout">
+<aside class="date" aria-label="本日の日付">
+<time datetime="2025-11-14"><span class="d-big">十四</span><span class="d-meta">二〇二五年 十一月 金曜日</span></time>
+</aside>
+<main class="main">
+<section class="sec" id="today" aria-labelledby="h-today">
+<h2 class="sec-h" id="h-today">本日の日替わり<span class="meta">肉 / 魚</span></h2>
+<article class="item">
+<p class="meta">肉</p>
+<h3 class="lead">豚の生姜焼き定食</h3>
+<p class="line"><span class="price">980円</span><span class="left"><span class="tally" data-n="18" role="img" aria-label="残り18食"></span><span class="num">残18食</span></span></p>
+</article>
+<article class="item">
+<p class="meta">魚</p>
+<h3 class="lead">銚子産 真鯖の味噌煮定食</h3>
+<p class="line"><span class="price">1,050円</span><span class="left"><span class="tally" data-n="7" role="img" aria-label="残り7食"></span><span class="num">残7食</span></span></p>
+</article>
+<p class="inc">主菜＋小鉢三品（切干大根煮・春菊の胡麻和え・だし巻き半分）＋ご飯＋味噌汁</p>
+<p class="inc">ご飯は白米／五分づき米からお選びください。おかわり1回無料です。</p>
+</section>
+
+<div class="two">
+<section class="sec" id="note">
+<h2 class="sec-h">店主の一筆</h2>
+<p class="sub">鯖、脂がのってます。味噌に八丁を少し足しました。明日は牡蠣が来るかも。来たら<span class="nb">フライにします。</span></p>
+<p class="end">本日ここまで：定食 <span class="tally" data-n="16" role="img" aria-label="残り16食"></span><span class="num">16食</span></p>
+</section>
+<section class="sec" id="single">
+<h2 class="sec-h">本日の主菜単品</h2>
+<ul class="list">
+<li class="row"><span class="nm">生姜焼き単品</span><span class="pr">750円</span></li>
+<li class="row"><span class="nm">鯖味噌単品</span><span class="pr">820円</span></li>
+</ul>
+</section>
+</div>
+
+<section class="sec" id="menu">
+<h2 class="sec-h">お品書き</h2>
+<div class="tabs" role="tablist" aria-label="品目で絞り込む">
+<button type="button" class="tab" role="tab" aria-selected="true" aria-controls="menu-list" data-f="all">すべて</button>
+<button type="button" class="tab" role="tab" aria-selected="false" aria-controls="menu-list" data-f="teishoku">定食</button>
+<button type="button" class="tab" role="tab" aria-selected="false" aria-controls="menu-list" data-f="kobachi">小鉢</button>
+<button type="button" class="tab" role="tab" aria-selected="false" aria-controls="menu-list" data-f="gohan">ご飯・汁</button>
+<button type="button" class="tab" role="tab" aria-selected="false" aria-controls="menu-list" data-f="mochikaeri">持ち帰り</button>
+</div>
+<ul class="list" id="menu-list">
+<li class="row" data-cat="teishoku"><span class="nm">豚の生姜焼き定食</span><span class="pr">980円</span></li>
+<li class="row" data-cat="teishoku"><span class="nm">銚子産 真鯖の味噌煮定食</span><span class="pr">1,050円</span></li>
+<li class="row" data-cat="kobachi"><span class="nm">切干大根</span><span class="pr">180円</span></li>
+<li class="row" data-cat="kobachi"><span class="nm">春菊の胡麻和え</span><span class="pr">180円</span></li>
+<li class="row" data-cat="kobachi"><span class="nm">だし巻き（2切）</span><span class="pr">220円</span></li>
+<li class="row" data-cat="kobachi"><span class="nm">ひじき煮 <span class="tally" data-n="3" role="img" aria-label="残り3食"></span><span class="num">残3皿</span></span><span class="pr">180円</span></li>
+<li class="row" data-cat="kobachi"><span class="nm">冷奴</span><span class="pr">150円</span></li>
+<li class="row sold" data-cat="kobachi"><span class="nm">里芋煮ころがし <span class="end">本日分おしまい</span></span><span class="pr">180円</span></li>
+<li class="row" data-cat="gohan"><span class="nm">ご飯</span><span class="pr">200円</span></li>
+<li class="row" data-cat="gohan"><span class="nm">大盛</span><span class="pr">+100円</span></li>
+<li class="row" data-cat="gohan"><span class="nm">豚汁へ変更</span><span class="pr">+150円</span></li>
+<li class="row" data-cat="gohan"><span class="nm">味噌汁単品</span><span class="pr">120円</span></li>
+<li class="row" data-cat="mochikaeri"><span class="nm">生姜焼き弁当</span><span class="pr">900円</span></li>
+<li class="row" data-cat="mochikaeri"><span class="nm">鯖味噌弁当</span><span class="pr">950円</span></li>
+<li class="row" data-cat="mochikaeri"><span class="nm">小鉢三種詰め</span><span class="pr">450円</span></li>
+<li class="row" data-cat="mochikaeri"><span class="nm">鮭おにぎり</span><span class="pr">180円</span></li>
+</ul>
+</section>
+<section class="sec" aria-labelledby="s5-h">
+<h2 class="sec-h" id="s5-h">入荷だより</h2>
+<ul class="news">
+<li class="nw"><span class="where">千葉・銚子</span><span class="nm">真鯖</span><span class="st">入荷済</span><button type="button" class="tg" aria-pressed="false" data-k="choshi-saba">入荷を知らせる</button></li>
+<li class="nw"><span class="where">宮城・石巻</span><span class="nm">牡蠣</span><span class="st">明日予定</span><button type="button" class="tg" aria-pressed="false" data-k="ishinomaki-kaki">入荷を知らせる</button></li>
+<li class="nw"><span class="where">茨城・鉾田</span><span class="nm">れんこん</span><span class="st">来週</span><button type="button" class="tg" aria-pressed="false" data-k="hokota-renkon">入荷を知らせる</button></li>
+<li class="nw"><span class="where">群馬・下仁田</span><span class="nm">ねぎ</span><span class="st">未定</span><button type="button" class="tg" aria-pressed="false" data-k="shimonita-negi">入荷を知らせる</button></li>
+</ul>
+</section>
+
+<section class="sec" aria-labelledby="s6-h">
+<h2 class="sec-h" id="s6-h">今週の献立表</h2>
+<table class="wk">
+<thead><tr><th scope="col">曜日</th><th scope="col">肉</th><th scope="col">魚</th></tr></thead>
+<tbody>
+<tr><th scope="row">月</th><td>鶏の唐揚げ</td><td>鰆の西京焼き</td></tr>
+<tr><th scope="row">火</th><td>メンチカツ</td><td>鮭の塩焼き</td></tr>
+<tr><th scope="row">水</th><td>豚角煮</td><td>鯵フライ</td></tr>
+<tr><th scope="row">木</th><td>チキン南蛮</td><td>金目の煮付け</td></tr>
+<tr class="today" aria-current="date"><th scope="row">金（本日）</th><td>生姜焼き</td><td>真鯖味噌煮</td></tr>
+<tr><th scope="row">土</th><td>ハンバーグ</td><td>入荷次第</td></tr>
+</tbody>
+</table>
+<p class="note">材料の入荷で変わることがあります</p>
+</section>
+</main>
+</div>
+
+<footer class="ft">
+<dl>
+<dt>営業時間</dt>
+<dd><span style="white-space:nowrap">昼 11:30–14:00</span>／<span style="white-space:nowrap">夜 17:30–20:30（L.O. 20:00）</span></dd>
+<dt>定休日</dt>
+<dd>日・祝</dd>
+<dt>席数</dt>
+<dd>12席</dd>
+<dt>お支払い</dt>
+<dd>現金・交通系IC</dd>
+</dl>
+<p class="shop">めし処 ひよみ帳</p>
+</footer>
+</div>
+
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg';
+var S=[
+[3,3,15,3],
+[9,3,9,15],
+[9,9,14,9],
+[5,9,5,15],
+[3,15,15,15]
+];
+function group(k){
+var s=document.createElementNS(NS,'svg');
+s.setAttribute('viewBox','0 0 18 18');
+s.setAttribute('width','18');
+s.setAttribute('height','18');
+s.setAttribute('aria-hidden','true');
+s.setAttribute('focusable','false');
+for(var i=0;i<k;i++){
+var l=document.createElementNS(NS,'line');
+l.setAttribute('x1',S[i][0]);l.setAttribute('y1',S[i][1]);
+l.setAttribute('x2',S[i][2]);l.setAttribute('y2',S[i][3]);
+l.setAttribute('stroke','#2B2A26');
+l.setAttribute('stroke-width','1.5');
+l.setAttribute('stroke-linecap','butt');
+s.appendChild(l);
+}
+return s;
+}
+var tl=document.querySelectorAll('.tally[data-n]');
+for(var a=0;a<tl.length;a++){
+var el=tl[a];
+var n=parseInt(el.getAttribute('data-n'),10)||0;
+while(el.firstChild)el.removeChild(el.firstChild);
+while(n>0){
+var k=Math.min(5,n);
+el.appendChild(group(k));
+n-=k;
+}
+}
+
+var tabs=Array.prototype.slice.call(document.querySelectorAll('button.tab[data-f]'));
+var rows=Array.prototype.slice.call(document.querySelectorAll('#menu-list .row[data-cat]'));
+function isAll(f){return !f||f==='all';}
+function apply(f){
+rows.forEach(function(r){
+var hide=!isAll(f)&&r.getAttribute('data-cat')!==f;
+r.hidden=hide;
+r.style.display=hide?'none':'';
+});
+}
+function select(t,focus){
+tabs.forEach(function(b){
+var on=b===t;
+b.setAttribute('aria-selected',on?'true':'false');
+b.tabIndex=on?0:-1;
+});
+apply(t.getAttribute('data-f'));
+if(focus)t.focus();
+}
+if(tabs.length){
+var init=tabs.filter(function(b){return b.getAttribute('aria-selected')==='true';})[0]||tabs[0];
+select(init,false);
+tabs.forEach(function(t,i){
+t.addEventListener('click',function(){select(t,false);});
+t.addEventListener('keydown',function(e){
+var j=-1;
+if(e.key==='ArrowRight')j=(i+1)%tabs.length;
+else if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;
+else if(e.key==='Home')j=0;
+else if(e.key==='End')j=tabs.length-1;
+if(j>-1){e.preventDefault();select(tabs[j],true);}
+});
+});
+}
+
+var KEY='hiyomi-notify';
+var store={};
+try{store=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){store={};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store));}catch(e){}}
+function paint(b,on){
+b.setAttribute('aria-pressed',on?'true':'false');
+b.textContent=on?'通知待ち✓':'入荷を知らせる';
+}
+Array.prototype.forEach.call(document.querySelectorAll('button.tg[data-k]'),function(b){
+var k=b.getAttribute('data-k');
+paint(b,!!store[k]);
+b.addEventListener('click',function(){
+var on=b.getAttribute('aria-pressed')!=='true';
+paint(b,on);
+if(on)store[k]=1;else delete store[k];
+save();
+});
+});
+})();
+/* 営業状態表示。祝日判定はしない（祝は休みだが日曜のみ「本日休業」）。JS無効時は初期表示のまま */
+(function(){var el=document.querySelector('.open');if(!el)return;function upd(){var o={};new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Tokyo',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){o[x.type]=x.value;});var t=(+o.hour)*60+(+o.minute),s,h='';if(o.weekday==='Sun')s='本日休業';else if(t>=690&&t<840){s='営業中';h='11:30–14:00';}else if(t>=1050&&t<1230){s='営業中';h='17:30–20:30(LO20:00)';}else s='準備中';var b=document.createElement('b');b.textContent=s;el.replaceChildren(b,h?' '+h:'');}upd();setInterval(upd,60000);})();
+</script>
+</body>
+</html>
