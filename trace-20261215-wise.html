@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trelvaso｜手数料をぜんぶ見せる海外送金（架空）</title><meta name="description" content="送る前に、いくら届くかが分かる海外送金。練習用の架空サービスです。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#163300;--lime:#9fe870;--sub:#454745;--bd:#737d6c;--ds:#d6e4cc}
+*{box-sizing:border-box}
+html{overflow-x:hidden}
+body{margin:0;font:18px/1.6 Inter,"Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+h1,h2,h3{margin:0}
+p{margin:0 0 16px;color:var(--sub)}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+.s{padding:100px 0}
+.dark{background:var(--ink);color:#fff}
+.dark p{color:var(--ds)}
+.disp{font-size:clamp(34px,7vw,84px);font-weight:900;line-height:1.05;letter-spacing:-.03em;margin-bottom:24px}
+h2{font-size:clamp(30px,5vw,56px);font-weight:900;line-height:1.15;letter-spacing:-.02em;margin-bottom:48px}
+h3{font-size:22px;font-weight:900;line-height:1.3}
+.k{display:inline-block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:0;border-radius:9999px;background:var(--ink);color:#fff;font:700 16px Inter,"Noto Sans JP",sans-serif;text-decoration:none;cursor:pointer;transition:opacity .2s}
+.btn:hover{opacity:.85}
+.lime{background:var(--lime);color:var(--ink)}
+.link{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid>*,.hero>*{min-width:0}
+.card{border:1px solid var(--bd);border-radius:10px;padding:32px 24px}
+.n{font-size:40px;font-weight:900;line-height:1.1;letter-spacing:-.03em;margin:8px 0;color:inherit}
+.big{font-size:clamp(56px,12vw,120px);font-weight:900;line-height:1;letter-spacing:-.03em;margin-bottom:16px}
+.sm{font-size:14px;margin:0}
+.h{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:72px}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.03em}
+.nav{display:flex;align-items:center;gap:16px}
+.hero{display:grid;gap:48px;align-items:center}
+.sim{padding:32px 24px 16px}
+label{display:block;margin-top:16px;font-size:16px;font-weight:700}
+form label:first-child{margin-top:0}
+input,select{display:block;width:100%;height:56px;margin:8px 0;padding:0 16px;border:1px solid var(--bd);border-radius:10px;background:#fff;color:var(--ink);font:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.dark :focus-visible{outline-color:var(--lime)}
+[aria-invalid=true]{border:2px solid var(--ink)}
+[aria-disabled=true]{opacity:.45;cursor:not-allowed}
+#amt-err{min-height:21px;font-weight:700;color:var(--ink)}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-top:1px solid var(--bd)}
+.row output{font-weight:700}
+#out{font-size:24px;font-weight:900}
+#cta{width:100%;margin:16px 0 8px}
+#status{min-height:21px;margin-bottom:8px}
+.ft{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+@media(min-width:1024px){.hero{grid-template-columns:6fr 5fr}}
+@media(max-width:767px){body{font-size:16px}.s{padding:72px 0}.grid{grid-template-columns:1fr}h2{margin-bottom:32px}}
+@media(max-width:360px){.w{padding:0 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.big .big-sub{font-size:.6em;margin-left:.12em}.dark .n{color:#fff}.n.n--sm{font-size:32px}.card h3{margin:0 0 8px}.card .link{margin-top:24px}@media(max-width:390px){.h .btn{padding:0 16px}.h .nav{gap:12px}}
+</style></head><body>
+<header class="w h"><a class="logo link" href="#" style="text-decoration:none">Trelvaso</a><nav class="nav" aria-label="メイン"><a class="link" href="#">ログイン</a><a class="btn" href="#">口座をひらく</a></nav></header>
+<main>
+<section class="s"><div class="w hero">
+<div><h1 class="disp"><span class="k">手数料は、</span><span class="k">ぜんぶ見せる。</span></h1><p><span class="k">送る前に、</span><span class="k">いくら届くかが</span><span class="k">分かる海外送金。</span></p></div>
+<div id="sim" class="card sim"><form novalidate>
+<label for="amt">送る金額（円）</label>
+<input id="amt" type="text" inputmode="numeric" value="100,000" aria-describedby="amt-hint amt-err" autocomplete="off">
+<p id="amt-hint" class="sm">1,000〜1,000,000円で入力できます。</p>
+<p id="amt-err" class="sm"></p>
+<label for="cur">受け取り通貨</label>
+<select id="cur"><option value="USD">USD（米ドル）</option><option value="EUR">EUR（ユーロ）</option><option value="GBP">GBP（英ポンド）</option></select>
+<div aria-live="polite" aria-atomic="true" style="margin-top:16px">
+<div class="row"><span>手数料</span><output id="fee"></output></div>
+<div class="row"><span>換算対象額</span><output id="net"></output></div>
+<div class="row"><span>受取額</span><output id="out"></output></div>
+</div>
+<button id="cta" class="btn lime" type="submit">この金額で送る</button>
+<p id="status" class="sm" role="status"></p>
+</form></div>
+</div></section>
+<section class="s dark"><div class="w">
+<h2><span class="k">上乗せレートは、</span><span class="k">ありません。</span></h2>
+<div class="grid">
+<div class="card"><h3>固定手数料</h3><p class="n">80円</p><p>1回の送金ごとに、一律でかかる金額です。</p></div>
+<div class="card"><h3>変動手数料</h3><p class="n">0.45%</p><p>送る金額に応じて、端数は切り上げて計算します。</p></div>
+<div class="card"><h3>為替レート</h3><p class="n n--sm">実勢に近い値</p><p>市場の実勢値をそのまま使い、上乗せはしません。</p></div>
+</div>
+<p style="margin:48px 0 0"><a class="btn lime" href="#sim">料金の仕組みを見る</a></p>
+</div></section>
+<section class="s"><div class="w">
+<h2><span class="k">小さなチームの、</span><span class="k">国境の外の</span><span class="k">経理に。</span></h2>
+<div class="grid">
+<div class="card"><h3>40通貨で受け取る</h3><p>取引先の通貨に合わせて、そのまま受け取れます。</p><a class="link" href="#" aria-label="40通貨で受け取るの詳しく">詳しく</a></div>
+<div class="card"><h3>請求書ごとに入金を照合</h3><p>入金と請求書をひも付けて、確認の手間を減らします。</p><a class="link" href="#" aria-label="請求書ごとに入金を照合の詳しく">詳しく</a></div>
+<div class="card"><h3>送金状況を1画面で</h3><p>進行中の送金も完了した送金も、まとめて確認できます。</p><a class="link" href="#" aria-label="送金状況を1画面での詳しく">詳しく</a></div>
+</div>
+</div></section>
+<section class="s dark"><div class="w">
+<div class="big">0.45%<span class="big-sub">+80円</span></div>
+<p><span class="k">で送れます。</span><span class="k">手数料の内訳は</span><span class="k">いつでも表示。</span></p>
+<p style="margin:32px 0 24px"><button id="toSim" class="btn lime" type="button">料金を試算する</button></p>
+<p class="sm">※表示の数値は架空ブランドの練習用です</p>
+</div></section>
+<section class="s"><div class="w">
+<h2><span class="k">最初の送金を、</span><span class="k">今日。</span></h2>
+<a class="btn lime" href="#">口座をひらく</a>
+</div></section>
+</main>
+<footer class="w" style="padding-top:32px;padding-bottom:32px"><div class="ft">
+<a class="link sm" href="#">利用規約</a><a class="link sm" href="#">プライバシー</a><a class="link sm" href="#">お問い合わせ</a>
+<p class="sm">© Trelvaso（架空）</p>
+</div></footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var amt=$("amt"),cur=$("cur"),cta=$("cta"),err=$("amt-err"),st=$("status");
+var R={USD:.0065,EUR:.006,GBP:.0051};
+var jpy=new Intl.NumberFormat("ja-JP",{style:"currency",currency:"JPY"});
+var t;
+function parse(v){
+v=v.replace(/[０-９]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-65248)}).replace(/[,，、\s]/g,"");
+if(!/^\d+$/.test(v))return NaN;
+return Number(v);
+}
+function calc(fmt){
+var n=parse(amt.value),ok=n>=1000&&n<=1000000;
+amt.setAttribute("aria-invalid",ok?"false":"true");
+err.textContent=ok?"":"！1,000〜1,000,000円で入力してください";
+cta.setAttribute("aria-disabled",ok?"false":"true");
+if(!ok){
+$("fee").textContent=$("net").textContent=$("out").textContent="—";
+st.textContent="";
+return false;
+}
+var fee=80+Math.ceil(n*45/10000),net=n-fee;
+var f=new Intl.NumberFormat("ja-JP",{style:"currency",currency:cur.value});
+if(fmt)amt.value=n.toLocaleString("ja-JP");
+$("fee").textContent=jpy.format(fee);
+$("net").textContent=jpy.format(net);
+$("out").textContent=f.format(net*R[cur.value]);
+return true;
+}
+amt.addEventListener("input",function(){clearTimeout(t);t=setTimeout(function(){calc(false)},200)});
+amt.addEventListener("change",function(){clearTimeout(t);calc(true)});
+cur.addEventListener("change",function(){calc(false)});
+$("sim").querySelector("form").addEventListener("submit",function(e){e.preventDefault();calc(true)});
+cta.addEventListener("click",function(e){
+e.preventDefault();
+clearTimeout(t);
+if(calc(true))st.textContent="練習用ページのため送金は行われません";
+});
+$("toSim").addEventListener("click",function(){
+var r=window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+$("sim").scrollIntoView({behavior:r?"auto":"smooth",block:"center"});
+amt.focus({preventScroll:true});
+});
+calc(false);
+})();
+</script>
+</body></html>

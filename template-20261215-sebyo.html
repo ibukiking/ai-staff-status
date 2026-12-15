@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>背標印刷所｜中綴じ冊子16P 小ロット印刷・製本</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--p:#F7F5F0;--i:#1B1F3B;--m:#5B5F73;--l:rgba(27,31,59,.2);--s:#FF6A2B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--p);color:var(--i);font:400 16px/1.8 "Zen Kaku Gothic New",sans-serif;overflow-x:hidden}
+.in{max-width:1120px;margin:auto}
+.sec{padding:100px 24px}
+.dk{background:var(--i);color:var(--p);--l:rgba(247,245,240,.3);--m:rgba(247,245,240,.78)}
+.dk :focus-visible{outline-color:var(--p)!important}
+h1,h2{margin:0;font-weight:900}
+h1{font-size:clamp(38px,6vw,72px);line-height:1.08}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.2}
+p{margin:0}
+.note{font-size:13px;color:var(--m)}
+.n,.tot{font-family:"IBM Plex Mono",monospace;font-weight:500}
+.sebyo{display:inline-flex;align-items:flex-start;gap:3px}
+.sebyo i{display:block;width:8px;height:24px;background:currentColor}
+.sebyo i:nth-child(2){margin-top:6px}.sebyo i:nth-child(3){margin-top:12px}.sebyo i:nth-child(4){margin-top:18px}.sebyo i:nth-child(5){margin-top:24px}
+.hd{display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px 20px;margin-bottom:40px}
+.ori{display:flex;gap:8px;font:500 13px/24px "IBM Plex Mono",monospace;white-space:nowrap}
+.ori i{width:8px;height:24px;background:currentColor;margin-top:calc(var(--n)*4px)}
+.hdr{padding:16px 24px;border-bottom:1px solid var(--l);font-weight:900;font-size:18px}
+.fv{display:grid;grid-template-areas:"h" "s" "e";gap:40px}
+.fv .h{grid-area:h}.fv .e{grid-area:e}.sim{grid-area:s}
+.h p.sub{margin-top:20px}
+.sim{border:1px solid var(--l);padding:24px;display:flex;gap:16px;min-width:0}
+.sim form{flex:1;min-width:0}
+fieldset{border:0;padding:0;margin:0 0 20px;min-width:0;position:relative}
+legend{font-weight:700;padding:0;margin-bottom:8px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills input{position:absolute;opacity:0;width:1px;height:1px}
+.pills label{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--i);border-radius:999px;cursor:pointer;transition:background .15s}
+.pills input:checked+label{background:var(--s);font-weight:700}
+.pills input:focus-visible+label,.btn:focus-visible,#qty:focus-visible{outline:2px solid var(--i);outline-offset:2px}
+#qty{width:140px;min-height:44px;padding:0 12px;font:500 18px "IBM Plex Mono",monospace;color:inherit;background:transparent;border:1px solid var(--i);border-radius:0}
+#qty[aria-invalid=true]{border-width:3px}
+.err{font-size:13px;font-weight:700;min-height:1.8em;margin-top:4px}
+output{display:block;border-top:1px solid var(--i);padding-top:12px}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--l)}
+.tot{display:block;font-size:clamp(32px,5vw,48px);line-height:1.2;margin:8px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;background:var(--s);color:var(--i);font:700 16px "Zen Kaku Gothic New",sans-serif;border:0;border-radius:0;cursor:pointer;text-decoration:none;max-width:100%}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+#st{min-height:1.8em;margin-top:8px;font-weight:700}
+.e table{width:100%;border-collapse:collapse}
+.e caption{text-align:left;font-weight:700;padding-bottom:8px}
+.e th,.e td{text-align:left;padding:10px 8px 10px 0;border-top:1px solid var(--l);font-weight:400}
+.e td:last-child{text-align:right}
+.list>div{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;padding:16px 0;border-top:1px solid var(--l)}
+.list>div:last-child{border-bottom:1px solid var(--l)}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.flow li{border-top:1px solid var(--i);padding-top:12px}
+.col{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:64px;padding-top:24px;border-top:1px solid var(--l);font-size:13px}
+@media(min-width:900px){.fv{grid-template-areas:"s h" "s e";grid-template-columns:7fr 5fr;grid-template-rows:auto 1fr;gap:40px 48px}}
+@media(max-width:899px){.flow{grid-template-columns:1fr}}
+@media(max-width:640px){.sec{padding:68px 16px}.sim{padding:16px}.hdr{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.ph{display:inline-block}.sim{position:relative}.sim>.sebyo{position:absolute;right:16px;top:16px}.sim output{width:100%}.flow li p{font-size:13px;line-height:1.7;color:#454a63}.err{min-height:0}.btn{border-radius:999px}
+</style>
+</head>
+<body>
+<header class="hdr">背標印刷所</header>
+<main>
+<section class="sec" id="top" aria-labelledby="t1"><div class="in fv">
+<div class="h">
+<div class="hd"><span class="ori"><span>折 1/5</span><i aria-hidden="true" style="--n:0"></i></span></div>
+<h1 id="t1"><span class="ph">総額、</span><span class="ph">先に出します。</span></h1>
+<p class="sub">冊子・チラシの小ロット印刷と製本。送料も税も込みで、この画面で決まります。</p>
+</div>
+<div class="sim" id="sim">
+<form id="f" novalidate>
+<fieldset><legend>判型</legend><div class="pills">
+<input type="radio" name="size" id="s0" value="A6"><label for="s0">A6</label>
+<input type="radio" name="size" id="s1" value="A5" checked><label for="s1">A5</label>
+<input type="radio" name="size" id="s2" value="B5"><label for="s2">B5</label>
+<input type="radio" name="size" id="s3" value="A4"><label for="s3">A4</label></div></fieldset>
+<fieldset><legend>用紙</legend><div class="pills">
+<input type="radio" name="paper" id="p0" value="0" checked><label for="p0">上質70kg</label>
+<input type="radio" name="paper" id="p1" value="1"><label for="p1">書籍用紙</label>
+<input type="radio" name="paper" id="p2" value="2"><label for="p2">マット90kg</label>
+<input type="radio" name="paper" id="p3" value="3"><label for="p3">色上質</label></div></fieldset>
+<div style="margin-bottom:20px"><label for="qty" style="font-weight:700;display:block;margin-bottom:8px">部数（10〜1000）</label>
+<input type="text" id="qty" inputmode="numeric" pattern="[0-9]*" value="100" autocomplete="off" aria-describedby="qerr"> <span>部</span>
+<p class="err" id="qerr"></p></div>
+<fieldset><legend>納期</legend><div class="pills">
+<input type="radio" name="due" id="d0" value="0" checked><label for="d0">通常10営業日</label>
+<input type="radio" name="due" id="d1" value="1"><label for="d1">7営業日</label>
+<input type="radio" name="due" id="d2" value="2"><label for="d2">5営業日</label></div></fieldset>
+<output id="res" aria-live="polite" for="qty">
+<div class="rows">
+<div><span>印刷代</span><span class="n" id="rPr">¥12,800</span></div>
+<div><span>送料</span><span class="n" id="rSh">¥1,200</span></div>
+<div><span>消費税</span><span class="n" id="rTx">¥1,400</span></div></div>
+<span style="font-weight:700;display:block;margin-top:8px">総額（税・送料込み）</span>
+<span class="tot" id="rTt">¥15,400</span>
+<div class="rows"><div><span>1部あたり約</span><span class="n" id="rPp">¥154</span></div>
+<div><span>お届け目安</span><span id="rDl">約10営業日</span></div></div>
+</output>
+<p style="margin-top:20px"><button type="button" class="btn" id="go">この仕様で見積もり依頼</button></p>
+<p id="st" role="status"></p>
+<p class="note">※価格はサンプル値です。</p>
+</form>
+<div class="sebyo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</div>
+<div class="e"><table><caption>価格例（通常納期・税送料込）</caption>
+<tbody>
+<tr><th scope="row">A5 上質70kg</th><td class="n">100部</td><td class="n">¥15,400</td></tr>
+<tr><th
+ scope="row">A6 上質70kg</th><td class="n">50部</td><td class="n">¥11,440</td></tr>
+<tr><th scope="row">A4 マット90kg</th><td class="n">300部</td><td class="n">¥36,520</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="sec dk" id="spec" aria-labelledby="t2"><div class="in">
+<div class="hd"><span class="ori"><span>折 2/5</span><i aria-hidden="true" style="--n:1"></i></span>
+<h2 id="t2" style="flex:1 1 240px;min-width:0"><span class="ph">できること、</span><span class="ph">できないこと。</span></h2></div>
+<div class="list">
+<div><span>最小ロット</span><span class="n">10部〜</span></div>
+<div><span>綴じ方</span><span>中綴じ・無線綴じ</span></div>
+<div><span>コート紙の箔押し</span><span>不可</span></div>
+<div><span>1,000部超</span><span>個別相談</span></div>
+<div><span>特色</span><span>1色まで</span></div>
+</div>
+</div></section>
+
+<section class="sec" id="flow" aria-labelledby="t3"><div class="in">
+<div class="hd"><span class="ori"><span>折 3/5</span><i aria-hidden="true" style="--n:2"></i></span>
+<h2 id="t3" style="flex:1 1 240px;min-width:0">工程と納期</h2></div>
+<p style="margin-bottom:32px">入稿確認から発送まで、通常<span class="n">10</span>営業日です。</p>
+<ol class="flow">
+<li><span class="n">工程 1</span><br><strong>入稿確認</strong><p class="note">データを確認し、不備があればご連絡します。</p></li>
+<li><span class="n">工程 2</span><br><strong>刷版</strong><p class="note">確認済みデータから刷版を作ります。</p></li>
+<li><span class="n">工程 3</span><br><strong>印刷</strong><p class="note">モノクロで本文16ページを刷ります。</p></li>
+<li><span class="n">工程 4</span><br><strong>丁合・製本</strong><p class="note">ページ順にそろえ、綴じて断裁します。</p></li>
+<li><span class="n">工程 5</span><br><strong>発送</strong><p class="note">検品後、梱包してお届けします。</p></li>
+</ol>
+</div></section>
+
+<section class="sec" id="data" aria-labelledby="t4" style="border-top:1px solid var(--l)"><div class="in">
+<div class="hd"><span class="ori"><span>折 4/5</span><i aria-hidden="true" style="--n:3"></i></span>
+<h2 id="t4" style="flex:1 1 240px;min-width:0">入稿仕様と紙</h2></div>
+<div class="list" style="margin-bottom:40px">
+<div><span>データ形式</span><span>PDF/X-1a</span></div>
+<div><span>塗り足し</span><span class="n">3mm</span></div>
+<div><span>フォント</span><span>すべて埋め込み</span></div>
+</div>
+<div class="list">
+<div><strong>上質70kg</strong><span>標準的な本文用紙。書き込みしやすい紙です。</span></div>
+<div><strong>書籍用紙</strong><span>やわらかな白で、長文が読みやすい紙です。</span></div>
+<div><strong>マット90kg</strong><span>つや消しで、図版や写真も落ち着いて見えます。</span></div>
+<div><strong>色上質</strong><span>色のついた紙。区切りや表紙向きです。</span></div>
+</div>
+</div></section>
+
+<section class="sec dk" id="end" aria-labelledby="t5"><div class="in">
+<div class="hd"><span class="ori"><span>折 5/5</span><i aria-hidden="true" style="--n:4"></i></span>
+<h2 id="t5" style="flex:1 1 240px;min-width:0">見積もりの数字のまま、ご依頼ください。</h2></div>
+<p><a class="btn" href="#sim">シミュレーターへ戻る</a></p>
+<footer class="col">
+<div><p>背標印刷所（架空）</p><p>営業日：平日 9–17時</p><p>所在地：架空県架空市1-1-1（架空の表記です）</p></div>
+<div style="display:flex;align-items:center;gap:12px"><span class="sebyo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>丁合済 全5折</span></div>
+</footer>
+</div></section>
+</main>
+<script>
+// ★購入者が書き換える設定：価格・係数・日数・重量はここだけ変更すればOK
+const PRICING = {
+  base: 8000,
+  unit: { A6: 40, A5: 60, B5: 80, A4: 100 },
+  paper: [1, 1.1, 1.2, 1.3],
+  due: [1, 1.15, 1.35],
+  days: [10, 7, 5],
+  tiers: [[300, 0.7], [100, 0.8], [50, 0.9], [10, 1]],
+  weight: { A6: 25, A5: 50, B5: 70, A4: 100 },
+  paperWeight: [1, 0.95, 1.1, 1],
+  freeShipFrom: 30000,
+  shipTable: [[2000, 600], [10000, 1200]],
+  shipMax: 1800,
+  taxRate: 0.1
+};
+const $ = id => document.getElementById(id);
+const f = $("f"), qty = $("qty"), qerr = $("qerr"), go = $("go"), st = $("st");
+const ids = ["rPr", "rSh", "rTx", "rTt", "rPp1", "rDl"].map(i => i === "rPp1" ? "rPp" : i);
+const yen = n => "¥" + n.toLocaleString();
+const val = name => f.querySelector('input[name="' + name + '"]:checked').value;
+
+function setInvalid(on) {
+  qty.setAttribute("aria-invalid", on ? "true" : "false");
+  qerr.textContent = on ? "10〜1000部の整数で入力してください" : "";
+  go.disabled = on;
+}
+
+function calc() {
+  const raw = qty.value.trim();
+  const n = Number(raw);
+  if (!/^\d+$/.test(raw) || n < 10 || n > 1000) {
+    setInvalid(true);
+    ["rPr", "rSh", "rTx", "rTt", "rPp", "rDl"].forEach(i => $(i).textContent = "—");
+    return;
+  }
+  setInvalid(false);
+  const P = PRICING;
+  const size = val("size"), paper = +val("paper"), due = +val("due");
+  const disc = P.tiers.find(t => n >= t[0])[1];
+  const print = Math.round((P.base + P.unit[size] * P.paper[paper] * disc * n) * P.due[due]);
+  let ship = 0;
+  if (print < P.freeShipFrom) {
+    const g = n * P.weight[size] * P.paperWeight[paper];
+    const hit = P.shipTable.find(t => g <= t[0]);
+    ship = hit ? hit[1] : P.shipMax;
+  }
+  const tax = Math.floor((print + ship) * P.taxRate);
+  const total = print + ship + tax;
+  const d = new Date();
+  d.setDate(d.getDate() + P.days[due]);
+  $("rPr").textContent = yen(print);
+  $("rSh").textContent = yen(ship);
+  $("rTx").textContent = yen(tax);
+  $("rTt").textContent = yen(total);
+  $("rPp").textContent = yen(Math.round(total / n));
+  $("rDl").textContent = "約" + P.days[due] + "営業日";
+}
+
+let timer;
+f.addEventListener("change", calc);
+f.addEventListener("input", e => {
+  if (e.target === qty) {
+    clearTimeout(timer);
+    timer = setTimeout(calc, 300);
+  }
+});
+f.addEventListener("submit", e => e.preventDefault());
+go.addEventListener("click", () => {
+  st.textContent = "練習用ページのため送信されません";
+});
+calc();
+</script>
+</body></html>
