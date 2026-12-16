@@ -552,13 +552,13 @@
     {
       "ability": "期待値と分散で打つかどうかを決める。条件が足りなければ見送り、本業時間と資金の現実まで数字で示す。",
       "avatar": "chars/av-gin-pachipro.png",
-      "calls": 7,
+      "calls": 8,
       "classification": "パチプロ専任",
       "currentWork": "2026-12-16 boss指示で新設。パチンコ・パチスロの期待値、台選び、店舗・日程、資金管理、分散、稼働記録の検証と撤退判断を担当する。収入は保証せず、条件に合わなければ見送りや娯楽枠を勧める。違法・不正な手段や借金・追いかけは扱わない。 12/16に初回ルールを策定（娯楽枠と、事前に条件を確認した天井枠を分ける）。",
       "duty": "期待値・資金管理",
       "id": "gin-pachipro",
       "img": "chars/gin-pachipro.jpg",
-      "lastActive": "2026-12-16T06:15:36.904231+09:00",
+      "lastActive": "2026-12-16T10:14:21.040609+09:00",
       "model": "claude-opus-5-5",
       "name": "ギン",
       "no": "No.016",
@@ -589,13 +589,13 @@
     },
     "title": "AI社員ステータス",
     "totals": {
-      "apiCostJpy": 6329,
-      "apiCostUsd": 42.1911,
-      "calls": 582,
+      "apiCostJpy": 6332,
+      "apiCostUsd": 42.2141,
+      "calls": 583,
       "members": 16
     },
-    "updatedAt": "2026-12-16T09:58:55+09:00",
-    "updatedLabel": "12/16 09:58"
+    "updatedAt": "2026-12-16T10:58:35+09:00",
+    "updatedLabel": "12/16 10:58"
   },
   "teams": [
     {
