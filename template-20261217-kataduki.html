@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>片月｜整理収納・家事代行</title>
+<style>
+:root{--g:#F4F5F1;--t:#23302B;--s:#4A5650;--a:#2F4A5C;--sg:#DDE6DF;--bt:#F1E6C8;--l:#1F2A30;--ln:#D5DAD3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--g);color:var(--t);font:16px/1.8 "BIZ UDPGothic","Noto Sans JP",system-ui,sans-serif;overflow-wrap:break-word}
+svg,img{max-width:100%;height:auto}
+a{color:var(--a)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+.hd{border-bottom:1px solid var(--ln);background:#fff}
+.hd .wrap,.hd.wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font-weight:700;font-size:20px;color:var(--a);text-decoration:none;letter-spacing:.08em}
+h1,h2,h3{line-height:1.4;margin:0 0 .6em}
+h1{font-size:40px}h2{font-size:28px}h3{font-size:18px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:56px}
+.hero>*,.grid>*,.prices>*,.steps>*{min-width:0}
+.hero svg{width:100%;background:#fff;border:1px solid var(--ln);border-radius:4px;padding:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;background:var(--a);color:#fff;border-radius:4px;font-weight:700;text-decoration:none;transition:background .2s}
+.btn:hover{background:#243B49}
+.lab{display:inline-block;height:28px;padding:0 12px;background:var(--l);color:#fff;border-radius:2px;font:700 13px/28px ui-monospace,Consolas,monospace;letter-spacing:.12em;margin-bottom:12px;white-space:nowrap}
+.sec{padding:64px 0;background:var(--sg)}
+.sec:nth-of-type(even){background:var(--bt)}
+.tabs{display:flex;gap:8px;max-width:100%;overflow-x:auto;margin:0 0 24px;padding-bottom:8px;scroll-snap-type:x proximity}
+.tab{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:#fff;color:var(--t);border:1px solid var(--ln);border-radius:4px;font:inherit;text-decoration:none;scroll-snap-align:start}
+.tab[aria-selected=true]{background:var(--l);border-color:var(--l);color:#fff;border-radius:2px;font:700 15px ui-monospace,Consolas,monospace;letter-spacing:.12em}
+.panel,.panel[hidden]{display:block}
+.panel,.card,.price,details{background:#fff;border:1px solid var(--ln);border-radius:4px}
+.panel{padding:24px;margin:0 0 16px}
+.panel dl{display:grid;grid-template-columns:7em 1fr;gap:4px 16px;margin:0}
+.panel dt{font-weight:700;color:var(--a)}
+.panel dd{margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{padding:24px}
+.note{margin:8px 0 0;font-size:14px;line-height:1.7;color:var(--s)}
+.sec.band{background:var(--a);color:#fff}
+.band .note{color:#E6ECEF}
+.steps{list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.steps>*{counter-increment:s;padding:16px;border:1px solid rgba(255,255,255,.5);border-radius:4px}
+.steps>*::before{content:"STEP " counter(s);display:block;font:700 13px ui-monospace,Consolas,monospace;letter-spacing:.12em}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.price{padding:24px;color:var(--t)}
+.price .lab{display:block;width:fit-content;margin:0 0 8px}
+.band .price .note{color:var(--s)}
+details{margin:0 0 12px}
+summary{display:flex;align-items:center;min-height:44px;padding:8px 16px;font-weight:700;cursor:pointer}
+details p{margin:0;padding:0 16px 16px}
+.ft{padding:32px 0;border-top:1px solid var(--ln);font-size:14px;color:var(--s)}
+.nb{display:inline-block}
+:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.band :focus-visible{outline-color:#fff}
+.band .price :focus-visible{outline-color:var(--a)}
+@media(max-width:900px){
+.wrap{padding:0 20px}
+h1{font-size:28px}h2{font-size:22px}
+.hero{grid-template-columns:1fr;gap:32px;padding-block:40px}
+.grid,.prices{grid-template-columns:1fr}
+.steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.wrap{padding:0 16px}
+h1{font-size:26px}
+.sec{padding:48px 0}
+.steps{grid-template-columns:1fr}
+.panel dl{grid-template-columns:1fr;gap:0}
+.panel dd{margin-bottom:8px}
+.hero .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*{transition:none!important;animation:none!important}
+}
+
+/* バグ: hidden復活 */
+.panel[hidden]{display:none!important}
+
+/* 1 折り返し5つ全部表示 */
+.tabs{flex-wrap:wrap;overflow:visible;gap:8px}
+.tab{flex:1 1 calc(33.333% - 8px);min-width:0}
+@media(min-width:768px){.tab{flex-basis:0}}
+
+/* 2 ラベルテープ統一 */
+.lab,.tab[aria-selected=true]{
+  --n:6px;box-sizing:border-box;padding:.4em 1.2em;
+  text-align:center;font-variant-numeric:tabular-nums;letter-spacing:.05em;
+  clip-path:polygon(0 0,100% 0,calc(100% - var(--n)) 50%,100% 100%,0 100%,var(--n) 50%);
+}
+.lab{display:inline-block;min-width:8em}
+
+/* 3 余白階層 8/16/32/56 */
+:root{--s1:8px;--s2:16px;--s3:32px;--s4:56px}
+.hero,.sec{padding-block:var(--s4)}
+.tabs{margin-block:var(--s3)}
+.sec>*+*{margin-top:var(--s2)}
+.sec :is(h2,h3)+*{margin-top:var(--s1)}
+
+/* 4 SPヒーロー上余白 */
+@media(max-width:640px){.hero{padding-top:32px}}
+</style>
+</head><body>
+<header class="hd"><div class="wrap"><a class="logo" href="#top">片月</a><a class="btn" href="#contact">相談する</a></div></header>
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1>片付けは、<span class="nb">責めないところから。</span></h1>
+<p><span class="nb">捨てるかどうかは、</span><span class="nb">最後まであなたが決めます。</span></p>
+<a class="btn" href="#contact">90分お試しを相談する</a>
+</div>
+<svg viewBox="0 0 320 240" role="img" aria-label="間取りのイメージ線画（装飾）。リビング、キッチン、水回り、子ども部屋が並ぶ" fill="none" stroke="#2F4A5C" stroke-width="2">
+<rect x="10" y="10" width="300" height="220"/>
+<path d="M170 10V230M170 110H310M10 150H170"/>
+<path d="M170 60V90M80 150H110M200 110H230" stroke="#fff" stroke-width="4"/>
+<g stroke="none" fill="#2F4A5C" font-size="14" text-anchor="middle">
+<text x="90" y="85">リビング</text>
+<text x="240" y="65">キッチン</text>
+<text x="240" y="175">水回り</text>
+<text x="90" y="195">子ども部屋</text>
+</g>
+</svg>
+</div>
+<section class="sec" id="rooms" aria-labelledby="h-rooms">
+<div class="wrap">
+<span class="lab">01 リビング</span>
+<h2 id="h-rooms">部屋ごとに、やることを決めておきます。</h2>
+<p class="note">どの部屋も、目安時間と総額を先にお伝えします。</p>
+<div class="tabs" role="tablist" aria-label="部屋の種類">
+<a class="tab" role="tab" id="t1" href="#p1" aria-selected="true" aria-controls="p1">リビング</a>
+<a class="tab" role="tab" id="t2" href="#p2" aria-selected="false" aria-controls="p2">キッチン</a>
+<a class="tab" role="tab" id="t3" href="#p3" aria-selected="false" aria-controls="p3">クローゼット</a>
+<a class="tab" role="tab" id="t4" href="#p4" aria-selected="false" aria-controls="p4">水回り</a>
+<a class="tab" role="tab" id="t5" href="#p5" aria-selected="false" aria-controls="p5">子ども部屋</a>
+</div>
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+<h3>リビング</h3>
+<dl><dt>困りごと</dt><dd>書類や雑貨が出しっぱなしで、座る場所がない。</dd>
+<dt>やること</dt><dd>持ち物を3箱に仕分け、よく使う物から定位置を決める。</dd>
+<dt>目安時間</dt><dd>4時間</dd>
+<dt>総額例</dt><dd>26,400円（税込・交通費込）</dd></dl>
+</div>
+<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
+<h3>キッチン</h3>
+<dl><dt>困りごと</dt><dd>調理道具が増えて、取り出しにくい。</dd>
+<dt>やること</dt><dd>使う頻度で分け、動線に沿って並べ直す。</dd>
+<dt>目安時間</dt><dd>5時間</dd>
+<dt>総額例</dt><dd>33,000円（税込・交通費込）</dd></dl>
+</div>
+<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
+<h3>クローゼット</h3>
+<dl><dt>困りごと</dt><dd>着ない服で扉が閉まらない。</dd>
+<dt>やること</dt><dd>残す・迷う・手放すで分け、掛け方をそろえる。</dd>
+<dt>目安時間</dt><dd>3時間</dd>
+<dt>総額例</dt><dd>19,800円（税込・交通費込）</dd></dl>
+</div>
+<div class="panel" role="tabpanel" id="p4" aria-labelledby="t4">
+<h3>水回り</h3>
+<dl><dt>困りごと</dt><dd>洗剤やストックが散らばる。</dd>
+<dt>やること</dt><dd>置く場所を決め、ラベルで戻し先を示す。</dd>
+<dt>目安時間</dt><dd>2時間</dd>
+<dt>総額例</dt><dd>13,200円（税込・交通費込）</dd></dl>
+</div>
+<div class="panel" role="tabpanel" id="p5" aria-labelledby="t5">
+<h3>子ども部屋</h3>
+<dl><dt>困りごと</dt><dd>おもちゃが多く、片付けが続かない。</dd>
+<dt>やること</dt><dd>お子さまと一緒に分け、自分で戻せる棚にする。</dd>
+<dt>目安時間</dt><dd>4時間</dd>
+<dt>総額例</dt><dd>26,400円（税込・交通費込）</dd></dl>
+</div>
+</div>
+</section>
+<style>
+.js .panel[hidden]{display:none}
+.price p{margin:0}
+.price strong{display:block;font-size:28px;line-height:1.4}
+.steps b{display:block}
+</style>
+
+<section class="sec" aria-labelledby="anx">
+<div class="wrap">
+<h2 id="anx">はじめての方の不安に、先にお答えします</h2>
+<div class="grid">
+<article class="card">
+<h3>捨てさせません</h3>
+<p><span class="nb">残す</span>・<span class="nb">迷う</span>・<span class="nb">手放す</span>の3箱に分けます。迷う箱は、そのまま置いておけます。</p>
+</article>
+<article class="card">
+<h3>責めません</h3>
+<p>散らかった理由は聞きません。今の暮らしに合う形を、一緒に探します。</p>
+</article>
+<article class="card">
+<h3>総額で出します</h3>
+<p>作業前に、税込・交通費込の総額をお伝えします。当日の追加はありません。</p>
+</article>
+</div>
+</div>
+</section>
+
+<section class="sec band" aria-labelledby="flow">
+<div class="wrap">
+<h2 id="flow">進め方と総額の例</h2>
+<ol class="steps">
+<li><b>無料ヒアリング15分</b>困りごとと希望を聞きます。</li>
+<li><b>仕分け</b>3つの箱に分けます。</li>
+<li><b>収納提案</b>使う場所に合わせて決めます。</li>
+<li><b>ラベル付け</b>戻す場所が分かるようにします。</li>
+</ol>
+<h3>総額の例</h3>
+<div class="prices">
+<div class="price">
+<span class="lab">総額</span>
+<p>お試し90分</p>
+<p><strong>9,900円</strong></p>
+<p class="note">税込・交通費込</p>
+</div>
+<div class="price">
+<span class="lab">総額</span>
+<p>クローゼット3時間</p>
+<p><strong>19,800円</strong></p>
+<p class="note">税込・交通費込</p>
+</div>
+<div class="price">
+<span class="lab">総額</span>
+<p>キッチン5時間</p>
+<p><strong>33,000円</strong></p>
+<p class="note">税込・交通費込</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="faq">
+<div class="wrap">
+<h2 id="faq">よくある質問</h2>
+<details>
+<summary>立ち会いは必要ですか？</summary>
+<p>仕分けの時間はご一緒にお願いします。収納を組み直す間は、外出されても大丈夫です。</p>
+</details>
+<details>
+<summary>一部屋だけでも頼めますか？</summary>
+<p>はい。引き出し一段からでも承ります。</p>
+</details>
+<details>
+<summary>収納用品は買う必要がありますか？</summary>
+<p>まず今あるものを使います。足りない分だけ提案し、購入はご自由です。</p>
+</details>
+<h2 id="contact">まずは90分、話すところから。</h2>
+<p><a class="btn" href="#contact">90分お試しを相談する</a></p>
+</div>
+</section>
+
+<footer class="ft">
+<div class="wrap">
+<p>※「片月」は架空の屋号です。内容・料金はすべてサンプルです。</p>
+</div>
+</footer>
+
+<script>
+(function(){
+var d=document;
+d.documentElement.classList.add('js');
+var L=d.querySelector('.tabs');
+if(!L)return;
+var T=[].slice.call(L.querySelectorAll('.tab'));
+if(!T.length)return;
+L.setAttribute('role','tablist');
+var P=T.map(function(t,i){
+var id=t.getAttribute('aria-controls')||(t.getAttribute('href')||'').slice(1);
+var p=d.getElementById(id);
+t.setAttribute('role','tab');
+if(!t.id)t.id='tab'+i;
+if(p){
+t.setAttribute('aria-controls',id);
+p.setAttribute('role','tabpanel');
+p.setAttribute('aria-labelledby',t.id);
+}
+return p;
+});
+function sel(i,f){
+T.forEach(function(t,j){
+var on=i===j;
+t.setAttribute('aria-selected',on);
+t.tabIndex=on?0:-1;
+if(P[j])P[j].hidden=!on;
+});
+if(f)T[i].focus();
+}
+T.forEach(function(t,i){
+t.addEventListener('click',function(e){e.preventDefault();sel(i)});
+t.addEventListener('keydown',function(e){
+var k=e.key,n=-1,c=T.length;
+if(k==='ArrowRight')n=(i+1)%c;
+else if(k==='ArrowLeft')n=(i-1+c)%c;
+else if(k==='Home')n=0;
+else if(k==='End')n=c-1;
+else if(k===' '||k==='Enter'){e.preventDefault();sel(i);return}
+if(n>-1){e.preventDefault();sel(n,true)}
+});
+});
+var s=0;
+T.forEach(function(t,i){if(t.getAttribute('aria-selected')==='true')s=i});
+sel(s);
+})();
+</script>
+</body></html>

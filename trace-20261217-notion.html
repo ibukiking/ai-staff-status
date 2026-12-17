@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kasanelle</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f6f5f4;color:rgba(0,0,0,.95);font:16px/1.7 Inter,"Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.hd{display:flex;align-items:center;justify-content:space-between;min-height:64px;border-bottom:1px solid rgba(0,0,0,.08)}
+.logo{font-weight:700;font-size:20px;letter-spacing:-.02em}
+.nav{display:flex;gap:20px;align-items:center}
+.nav a,.link{color:#005bab;text-decoration:underline;text-underline-offset:3px}
+.nav a{display:inline-flex;align-items:center;min-height:44px}
+a,button{transition:all 200ms ease}
+:focus-visible{outline:2px solid #005bab;outline-offset:2px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:120px 0}
+h1{font-size:64px;line-height:1.05;letter-spacing:-.02em;font-weight:700}
+h2{font-size:42px;line-height:1.2;letter-spacing:-.02em;font-weight:700}
+h3{font-size:22px;font-weight:600;line-height:1.4}
+.sub{margin:24px 0 32px;color:#615d59}
+.hero p:last-child,.hero div:not(.art){display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 24px;border-radius:8px;background:#0075de;color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#005bab;transform:translateY(-1px)}
+.art svg{display:block;width:100%;height:auto;max-height:380px}
+.sec{padding:120px 0}
+.sec>.wrap>h2,.cta h2{margin-bottom:40px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.tab{min-height:44px;padding:0 22px;border:1px solid rgba(0,0,0,.08);border-radius:9999px;background:#fff;color:rgba(0,0,0,.95);font:inherit;font-size:15px;cursor:pointer}
+.tab[aria-selected=true]{background:#02093a;color:#fff;font-weight:600;border-color:#02093a}
+.panel{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:32px;margin-bottom:16px}
+.panel[hidden]{display:none}
+.mock{border:1px solid rgba(0,0,0,.08);border-radius:8px;padding:20px;background:#f6f5f4}
+.bar{height:14px;width:40%;border-radius:9999px;margin-bottom:16px}
+.row{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid rgba(0,0,0,.08);overflow-wrap:anywhere}
+.tag{display:inline-block;padding:0 12px;border-radius:9999px;font-size:14px;color:#02093a;background:#62aef0}
+.y{background:#ffb110;color:#02093a}
+.r{background:#f64932;color:#02093a}
+.b{background:#62aef0;color:#02093a}
+.cards{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px}
+.card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:24px;overflow:hidden}
+.card>.y,.card>.r,.card>.b{height:72px;margin:-24px -24px 20px}
+.card p{margin-top:8px;color:#615d59}
+.band{background:#02093a;color:#fff;padding:120px 0}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.nums strong{display:block;font-size:42px;line-height:1.2;letter-spacing:-.02em}
+.band .note{margin-top:32px;font-size:14px;color:#c8cbe0}
+.cta{padding:120px 0;text-align:center}
+.ft{padding:32px 0;font-size:14px;color:#615d59;text-align:center;border-top:1px solid rgba(0,0,0,.08)}
+@media(max-width:1023px){
+.wrap{padding:0 20px}
+h1{font-size:40px}h2{font-size:30px}
+.hero{grid-template-columns:1fr;padding:72px 0}
+.sec,.band,.cta{padding:72px 0}
+.cards{grid-template-columns:1fr}
+.art svg{max-height:260px}}
+@media(max-width:639px){
+.wrap{padding:0 16px}
+h1{font-size:34px}h2{font-size:26px}
+.art svg{max-height:200px}
+.tabs{display:grid;grid-template-columns:1fr 1fr}
+.tab{padding:0 8px}
+.panel{padding:16px}
+.nums{grid-template-columns:1fr;gap:24px}
+.nums strong{font-size:34px}
+.nav{gap:12px}}
+@media(max-width:360px){.card{padding:20px}.card>.y,.card>.r,.card>.b{margin:-20px -20px 20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+.nb{display:inline-block}h1,h2{line-break:strict;text-wrap:balance}h1{font-size:clamp(28px,4.2vw,54px);line-height:1.15}h2{font-size:clamp(22px,4.4vw,40px)}.tag{white-space:nowrap;flex-shrink:0}.sec{padding-block:clamp(64px,9vw,120px)}.nav a{color:#1f2937;text-decoration:none}.nav a:hover{text-decoration:underline}
+</style>
+</head><body>
+<header class="wrap"><div class="hd"><span class="logo">Kasanelle</span><nav class="nav" aria-label="メイン"><a href="#usecase">用途</a><a href="#features">機能</a><a href="#">ログイン</a></nav></div></header>
+<div class="wrap">
+<section class="hero" aria-labelledby="top-title">
+<article>
+<h1 id="top-title"><span class="nb">散らばった段取りを、</span><span class="nb">一枚に重ねる。</span></h1>
+<p class="sub">資料も、タスクも、連絡も。小さなチームの毎日を一か所で。</p>
+<p><a class="btn" href="#">無料ではじめる</a><a class="link" href="#usecase" style="display:inline-flex;align-items:center;min-height:44px">使い方を見る</a></p>
+</article>
+<div class="art">
+<svg viewBox="0 0 480 380" role="img" aria-label="三色の紙が重なった紙束のイラスト">
+<rect x="60" y="80" width="270" height="240" rx="12" fill="#62aef0" transform="rotate(-8 195 200)"/>
+<rect x="105" y="62" width="270" height="240" rx="12" fill="#f64932" transform="rotate(3 240 182)"/>
+<rect x="150" y="48" width="270" height="240" rx="12" fill="#ffb110" transform="rotate(-2 285 168)"/>
+<rect x="182" y="84" width="120" height="14" rx="7" fill="#02093a"/>
+<rect x="182" y="120" width="190" height="10" rx="5" fill="#02093a" opacity=".6"/>
+<rect x="182" y="146" width="160" height="10" rx="5" fill="#02093a" opacity=".6"/>
+<rect x="182" y="172" width="175" height="10" rx="5" fill="#02093a" opacity=".6"/>
+</svg>
+</div>
+</section>
+</div>
+<section class="sec" id="usecase">
+<div class="wrap">
+<h2><span class="nb">仕事の形に、</span><span class="nb">ページが合わせる。</span></h2>
+<div class="tabs" role="tablist" aria-label="用途">
+<button class="tab" type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">会議メモ</button>
+<button class="tab" type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">進行表</button>
+<button class="tab" type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">引き継ぎ</button>
+<button class="tab" type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">社内wiki</button>
+</div>
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0"><div class="mock"><div class="bar y"></div>
+<div class="row"><span aria-hidden="true">□</span>公開日を来週中に決める<span class="tag y">確認中</span></div>
+<div class="row"><span aria-hidden="true">✓</span>見積もりの修正を共有<span class="tag">済</span></div>
+<div class="row"><span aria-hidden="true">□</span>次回の議題を三つ集める<span class="tag r">今日まで</span></div></div></div>
+<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0"><div class="mock"><div class="bar b"></div>
+<div class="row"><span aria-hidden="true">✓</span>デザイン案の確認<span class="tag">済</span></div>
+<div class="row"><span aria-hidden="true">□</span>文面の最終チェック<span class="tag y">進行中</span></div>
+<div class="row"><span aria-hidden="true">□</span>公開前の準備<span class="tag r">明日</span></div></div></div>
+<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0"><div class="mock"><div class="bar r"></div>
+<div class="row"><span aria-hidden="true">✓</span>顧客フォルダの場所を記載<span class="tag">済</span></div>
+<div class="row"><span aria-hidden="true">□</span>毎週の連絡手順をまとめる<span class="tag y">下書き</span></div>
+<div class="row"><span aria-hidden="true">□</span>未返信の三件を引き継ぐ<span class="tag r">要対応</span></div></div></div>
+<div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0"><div class="mock"><div class="bar y"></div>
+<div class="row"><span aria-hidden="true">✓</span>経費の出し方<span class="tag">更新済</span></div>
+<div class="row"><span aria-hidden="true">✓</span>休暇の申請手順<span class="tag">更新済</span></div>
+<div class="row"><span aria-hidden="true">□</span>会議室の使い方<span class="tag y">見直し中</span></div></div></div>
+</div>
+</section>
+<section class="sec" id="features">
+<div class="wrap">
+<h2><span class="nb">重ねるほど、</span><span class="nb">軽くなる。</span></h2>
+<div class="cards">
+<article class="card">
+<div class="y" aria-hidden="true"></div>
+<h3>書くだけで整う</h3>
+<p>箇条書きのメモを書くだけで、見出しと担当がそろいます。整える時間は、もういりません。</p>
+</article>
+<article class="card">
+<div class="b" aria-hidden="true"></div>
+<h3>見たい形に切り替え</h3>
+<p>同じ内容を、リストでも進行表でも。</p>
+</article>
+<article class="card">
+<div class="r" aria-hidden="true"></div>
+<h3>必要な人にだけ届く</h3>
+<p>共有先を選べば、関係する人だけに通知が届きます。</p>
+</article>
+</div>
+</div>
+</section>
+<section class="band" aria-label="導入実績の数値">
+<div class="wrap">
+<div class="nums">
+<div><strong>1,200</strong><span>導入チーム</span></div>
+<div><strong>−38%</strong><span>平均準備時間</span></div>
+<div><strong>94%</strong><span>継続率</span></div>
+</div>
+<p class="note">※練習用の架空データ</p>
+</div>
+</section>
+<section class="cta">
+<div class="wrap">
+<h2><span class="nb">まずは一枚、</span><span class="nb">重ねてみる。</span></h2>
+<a class="btn" href="#">無料ではじめる</a>
+</div>
+</section>
+<footer class="ft">
+<div class="wrap">© Kasanelle（架空）</div>
+</footer>
+<script>
+(function(){
+var d=document;
+d.documentElement.classList.add("js");
+var tabs=[].slice.call(d.querySelectorAll(".tab"));
+if(!tabs.length)return;
+function sel(i,focus){
+tabs.forEach(function(t,n){
+var on=n===i;
+t.setAttribute("aria-selected",on?"true":"false");
+t.setAttribute("tabindex",on?"0":"-1");
+var p=d.getElementById("p"+t.id.slice(1));
+if(p)p.hidden=!on;
+});
+if(focus)tabs[i].focus();
+}
+tabs.forEach(function(t,i){
+t.addEventListener("click",function(){sel(i);});
+t.addEventListener("keydown",function(e){
+var n=i,l=tabs.length;
+if(e.key==="ArrowRight")n=(i+1)%l;
+else if(e.key==="ArrowLeft")n=(i-1+l)%l;
+else if(e.key==="Home")n=0;
+else if(e.key==="End")n=l-1;
+else return;
+e.preventDefault();
+sel(n,true);
+});
+});
+sel(0);
+})();
+</script>
+</body></html>
