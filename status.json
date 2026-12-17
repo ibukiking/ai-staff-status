@@ -193,13 +193,13 @@
     {
       "ability": "自動化で手作業を消す。API連携や合成処理など、繰り返し作業をプログラムに置き換える。",
       "avatar": "chars/av-kuro-engineer.png",
-      "calls": 21,
+      "calls": 22,
       "classification": "プログラミング担当",
       "currentWork": "ウィジェット実装レビューを実施（12/02：6列レイアウトの実装パターンと取得失敗のデバッグ手順）。動画制作チームの自動化・合成担当。ミッション#1 アワード動画は12/16に完了。 Macが放置中にロック扱いになる問題の設定値解釈を担当（12/04）。 Scrolltideデモサイト「MIRÉ」再現の実装計画（Canvasフレームシーケンス／GSAP ScrollTrigger等）を策定（12/04）。 run_staff.pyへの画像添付（--image）機能を実装（12/04）。 12/07未明はAfter Effectsを操作するAIについて調査を実施（MCP方式は補助止まり、現実解はExtendScript／Dataclay Templater等の確実な自動化）。 12/10夕方はGemini helperへの画像生成・編集サブコマンド追加を実装。",
       "duty": "実装・自動化",
       "id": "kuro-engineer",
       "img": "chars/kuro-engineer.jpg",
-      "lastActive": "2026-12-16T06:26:22.647418+09:00",
+      "lastActive": "2026-12-18T04:32:48.785328+09:00",
       "model": "claude-sonnet-5-5",
       "name": "コーダ",
       "no": "No.004",
@@ -402,13 +402,13 @@
     {
       "ability": "生成を回す前の設計で勝負する。シーンごとに目的と合格条件を決め、エンジン選定から採否判定まで一貫して担う。",
       "avatar": "chars/av-movi-video.png",
-      "calls": 3,
+      "calls": 4,
       "classification": "動画生成担当",
       "currentWork": "登録・疎通済み（12/01）。動画制作チームでプロデの構成・絵コンテを受け、シーン別の生成設計と採否判定を担当。ミッション#1 アワード動画は12/16に完了。 12/07未明はHiggsfield等のAI動画生成について技術判断を実施（生成は素材クリップまでで編集は不可、品質はSNS短尺〜Webレベル、式典の大画面で人物主役パートは不可、背景・イメージカット限定なら可）。",
       "duty": "動画生成",
       "id": "movi-video",
       "img": "chars/movi-video.jpg",
-      "lastActive": "2026-12-16T07:35:08.898038+09:00",
+      "lastActive": "2026-12-18T04:28:18.523837+09:00",
       "model": "claude-sonnet-5-5",
       "name": "ムービィ",
       "no": "No.011",
@@ -589,13 +589,13 @@
     },
     "title": "AI社員ステータス",
     "totals": {
-      "apiCostJpy": 6675,
-      "apiCostUsd": 44.5,
-      "calls": 619,
+      "apiCostJpy": 6694,
+      "apiCostUsd": 44.63,
+      "calls": 621,
       "members": 16
     },
-    "updatedAt": "2026-12-18T02:37:10+09:00",
-    "updatedLabel": "12/18 02:37"
+    "updatedAt": "2026-12-18T04:58:24+09:00",
+    "updatedLabel": "12/18 04:58"
   },
   "teams": [
     {
