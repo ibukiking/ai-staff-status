@@ -462,13 +462,13 @@
     {
       "ability": "見えたときに正しいかを決める目。ロゴやパッケージの造形、光学的バランスと余白を、理由を言語化して判断する。",
       "avatar": "chars/av-adi-artdirector.png",
-      "calls": 6,
+      "calls": 7,
       "classification": "専任アートディレクター",
       "currentWork": "2026-12-12 boss指示で新設。ブランド・パッケージ・ロゴの造形判断、光学的バランス、最終検品を担当する。",
       "duty": "造形判断・最終検品",
       "id": "adi-artdirector",
       "img": "chars/adi-artdirector.jpg",
-      "lastActive": "2026-12-18T02:19:52.649227+09:00",
+      "lastActive": "2026-12-18T13:12:50.016167+09:00",
       "model": "claude-opus-5-5",
       "name": "アディ",
       "no": "No.013",
@@ -589,13 +589,13 @@
     },
     "title": "AI社員ステータス",
     "totals": {
-      "apiCostJpy": 6694,
-      "apiCostUsd": 44.63,
-      "calls": 621,
+      "apiCostJpy": 6701,
+      "apiCostUsd": 44.67,
+      "calls": 622,
       "members": 16
     },
-    "updatedAt": "2026-12-18T04:58:24+09:00",
-    "updatedLabel": "12/18 04:58"
+    "updatedAt": "2026-12-18T13:58:18+09:00",
+    "updatedLabel": "12/18 13:58"
   },
   "teams": [
     {
