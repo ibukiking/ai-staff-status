@@ -522,13 +522,13 @@
     {
       "ability": "エリート水準の原理を、目的・時間・設備・回復に合わせて最小有効量へ落とす。根性論ではなく測る数字で判断する。",
       "avatar": "chars/av-ren-trainer.png",
-      "calls": 34,
+      "calls": 35,
       "classification": "パーソナルトレーナー専任",
       "currentWork": "2026-12-16 boss指示で新設。ストレングス＆コンディショニング、負荷管理、回復・睡眠・栄養、フォーム評価、測定とPDCAを担当する。AI社員であり医師・理学療法士・管理栄養士ではない。",
       "duty": "トレーニング・コンディショニング",
       "id": "ren-trainer",
       "img": "chars/ren-trainer.jpg",
-      "lastActive": "2026-12-17T23:01:56.156907+09:00",
+      "lastActive": "2026-12-18T23:49:48.985649+09:00",
       "model": "claude-opus-5-5",
       "name": "レン",
       "no": "No.015",
@@ -589,13 +589,13 @@
     },
     "title": "AI社員ステータス",
     "totals": {
-      "apiCostJpy": 6701,
-      "apiCostUsd": 44.67,
-      "calls": 622,
+      "apiCostJpy": 6709,
+      "apiCostUsd": 44.72,
+      "calls": 623,
       "members": 16
     },
-    "updatedAt": "2026-12-18T13:58:18+09:00",
-    "updatedLabel": "12/18 13:58"
+    "updatedAt": "2026-12-18T23:57:41+09:00",
+    "updatedLabel": "12/18 23:57"
   },
   "teams": [
     {
