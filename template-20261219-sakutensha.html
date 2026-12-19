@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>索典舎リサーチデスク｜BtoB調査レポート代行</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+JP:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f6f2;color:#24231f;font:400 16px/1.9 'Noto Serif JP',serif}
+h1,h2,h3{font-weight:500;margin:0}
+h1{font-size:32px;line-height:1.5}
+h2{font-size:22px;line-height:1.6;margin-bottom:16px}
+h3{font-size:16px;line-height:1.9}
+th,dt,dd,legend{font-weight:400}
+p{margin:0 0 16px}
+a{color:inherit}
+:focus-visible{outline:2px solid #a63d27;outline-offset:3px}
+.w{max-width:952px;margin:0 auto;padding:0 20px}
+.mono,.fn,#sources li::marker{font-family:'IBM Plex Mono','Noto Serif JP',monospace;font-variant-numeric:tabular-nums}
+header .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-top:12px;padding-bottom:4px}
+.brand{font-weight:500;font-size:18px}
+nav ul{display:flex;flex-wrap:wrap;gap:0 20px;list-style:none;margin:0;padding:0}
+nav a{display:inline-block;padding:10px 0;font-size:14px;text-decoration:none;border-bottom:2px solid transparent}
+nav a.current{border-bottom-color:#a63d27}
+section{padding:48px 0;border-top:1px solid #c9c6bb}
+#cover{border-top:0}
+.row{display:flex;gap:32px;align-items:flex-start}
+.body{flex:0 0 680px;max-width:100%}
+.note{flex:0 0 200px;margin:0;font-size:12px;line-height:1.7;color:#5c5a53}
+.okuduke{margin:24px 0;padding:12px 0;border-top:4px double #24231f;border-bottom:1px solid #24231f;line-height:1.7}
+.okuduke div,.meta div{display:flex;justify-content:space-between;gap:16px;padding:2px 0}
+.okuduke dt,.meta dt{font-size:12px;color:#5c5a53}
+.okuduke dd,.meta dd{margin:0;font-size:14px}
+.okuduke{}
+.meta{margin:0 0 24px;border-top:1px solid #24231f;line-height:1.7}
+.toc{list-style:none;margin:0;padding:0;counter-reset:t}
+.toc li{counter-increment:t}
+.toc li::before{content:counter(t,decimal-leading-zero);font:14px 'IBM Plex Mono',monospace;color:#5c5a53;margin-right:12px}
+.toc a{display:inline-block;padding:4px 0}
+.record>div{display:grid;grid-template-columns:5.5em 1fr;gap:0 16px;padding:12px 0;border-bottom:1px solid #c9c6bb}
+.record>div:first-child{border-top:1px solid #24231f}
+.record p{margin:0}
+.fn{font-size:12px;text-decoration:none;padding:0 2px}
+#sources{margin:0;padding-left:2em}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:24px}
+caption{text-align:left;font-size:12px;color:#5c5a53;padding-bottom:4px}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid #c9c6bb}
+thead th{border-bottom:1px solid #24231f;color:#5c5a53;font-size:12px}
+label.t{display:block}
+input[type=number]{width:5em;min-height:44px;padding:0 8px;font:inherit;font-family:'IBM Plex Mono',monospace;color:inherit;background:transparent;border:1px solid #24231f;border-radius:0}
+fieldset{margin:16px 0 0;padding:0;border:0}
+legend{padding:0;font-size:14px;color:#5c5a53}
+.opt{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-right:16px}
+.opt input{width:18px;height:18px;margin:0;accent-color:#a63d27}
+.opt input:checked+span{color:#a63d27;border-bottom:1px solid #a63d27}
+#result{min-height:11em;margin-top:16px}
+.small{font-size:12px;line-height:1.7;color:#5c5a53}
+@media(max-width:1023px){.row{display:block}.body,.note{flex:none;width:auto;max-width:100%;min-width:0}.note{margin-top:32px}}
+@media(max-width:767px){.row{display:block}.note{margin:0 0 24px;padding-left:12px;border-left:1px solid #5c5a53}.record>div{display:block}section{padding:36px 0}}
+
+.num{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums}
+#result dd{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums}
+.okuduke{max-width:340px}
+.okuduke div{display:grid;grid-template-columns:4.5em 1fr;gap:1em;justify-content:start;text-align:left}
+.meta{border:0;max-width:none}
+.meta div{display:inline;text-align:left}
+.meta dt,.meta dd{display:inline;margin:0}
+.meta div+div::before{content:"｜";margin:0 .6em}
+body{word-break:auto-phrase}
+h1 span{display:inline-block}
+
+dl.okuduke{display:grid;grid-template-columns:4.5em 1fr;column-gap:1em;row-gap:4px}
+dl.okuduke>div{display:contents}
+dl.okuduke dt,dl.okuduke dd{margin:0}
+
+sup{line-height:0;vertical-align:super;font-size:.7em}
+.fn{padding:0}
+.meta dt{margin-right:.5em}
+.opt input{accent-color:#24231f}
+
+label[for=themes]{display:block;font-size:14px;color:#5c5a53;margin-bottom:4px}
+</style>
+</head>
+<body>
+<header>
+<div class="w">
+<div class="brand">索典舎リサーチデスク</div>
+<nav aria-label="主要">
+<ul>
+<li><a class="current" href="#sample" aria-current="location">調査の見本</a></li>
+<li><a href="#price">料金</a></li>
+<li><a href="#deliverables">納品物</a></li>
+<li><a href="#flow">依頼手順</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main class="w">
+<section id="cover">
+<div class="row"><div class="body">
+<h1><span>調べものは、</span><span>出典まで。</span></h1>
+<p style="margin-top:16px">社内企画や稟議に使える調査レポートを、一次資料までたどって作成します。結論だけでなく、どの資料のどこを根拠にしたかを残すのが、索典舎の仕事です。</p>
+<dl class="okuduke">
+<div><dt>No.</dt><dd><span class="num">SKT-LP</span></dd></div>
+<div><dt>版</dt><dd>第3版</dd></div>
+<div><dt>更新</dt><dd><span class="num">2026.12.01</span></dd></div>
+<div><dt>担当</dt><dd>索典舎</dd></div>
+</dl>
+<nav aria-label="目次">
+<ol class="toc">
+<li><a href="#sample">調査の見本</a></li>
+<li><a href="#price">料金</a></li>
+<li><a href="#deliverables">納品物</a></li>
+<li><a href="#flow">依頼手順</a></li>
+<li><a href="#faq">よくある質問</a></li>
+</ol>
+</nav>
+</div></div>
+</section>
+<section id="sample">
+<div class="row"><div class="body">
+<h2>調査の見本</h2>
+<dl class="meta">
+<div><dt>方法</dt><dd>公開資料の横断調査</dd></div>
+<div><dt>期間</dt><dd>3営業日</dd></div>
+<div><dt>担当</dt><dd>調査員 1名</dd></div>
+</dl>
+</div></div>
+<div class="row">
+<div class="body record">
+<div><h3>質問</h3><p>製造業の中堅企業で、生成AIの社内ガイドラインを定めている割合を知りたい。(見本)</p></div>
+<div><h3>調査過程</h3><p>業界団体と公的機関の調査を洗い出し、対象企業の規模と「策定済み」の定義を揃えて比較しました。</p></div>
+<div><h3>回答</h3><p>策定済みは3割前後とする調査がある<sup><a class="fn" href="#src1">[1]</a></sup>。ただし、従業員数の区分によって幅が大きい<sup><a class="fn" href="#src2">[2]</a></sup>。</p></div>
+</div>
+<aside class="note" aria-label="傍注1">注1　質問は、調べる範囲と使い、答えの使い道を最初に確かめます。</aside>
+</div>
+<ol class="sources"><li id="src1">業界団体 調査報告書(見本)</li><li id="src2">公的機関 統計資料(見本)</li></ol>
+</section>
+
+<section id="price" aria-labelledby="price-h">
+<h2 id="price-h">料金</h2>
+<table class="price-table">
+<caption>単価表(1テーマあたり・税込)</caption>
+<thead>
+<tr><th scope="col">プラン</th><th scope="col">料金(税込)</th><th scope="col">出典数</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">簡易</th><td>38,000円</td><td>10件まで</td></tr>
+<tr><th scope="row">標準</th><td>68,000円</td><td>25件まで</td></tr>
+<tr><th scope="row">精査</th><td>128,000円</td><td>50件まで</td></tr>
+</tbody>
+</table>
+
+<form class="sim" aria-label="概算シミュレーション" onsubmit="return false">
+<p>
+<label for="themes">テーマ数</label>
+<input type="number" id="themes" name="themes" min="1" max="5" value="1" inputmode="numeric">
+</p>
+<fieldset>
+<legend>出典の厚み</legend>
+<label class="opt"><input type="radio" name="plan" value="simple"><span>簡易(10件まで)</span></label>
+<label class="opt"><input type="radio" name="plan" value="standard" checked><span>標準(25件まで)</span></label>
+<label class="opt"><input type="radio" name="plan" value="detail"><span>精査(50件まで)</span></label>
+</fieldset>
+<fieldset>
+<legend>納期</legend>
+<label class="opt"><input type="radio" name="speed" value="normal" checked><span>通常</span></label>
+<label class="opt"><input type="radio" name="speed" value="short"><span>短縮</span></label>
+<label class="opt"><input type="radio" name="speed" value="rush"><span>特急</span></label>
+</fieldset>
+<div id="result" role="status" aria-live="polite">
+<dl class="okuduke">
+<dt>見積No.</dt><dd id="r-no">見本-0001</dd>
+<dt>テーマ数</dt><dd id="r-themes">1</dd>
+<dt>概算(税込)</dt><dd id="r-inc">68,000円</dd>
+<dt>概算(税抜)</dt><dd id="r-exc">61,818円</dd>
+</dl>
+</div>
+<p class="note-text">正式見積は事前ヒアリング後に確定します</p>
+</form>
+</section>
+
+<section id="deliver" aria-labelledby="deliver-h">
+<h2 id="deliver-h">納品物</h2>
+<h3>レポート目次</h3>
+<ol class="toc">
+<li>調査の目的と範囲</li>
+<li>要点のまとめ</li>
+<li>調査結果の本文</li>
+<li>出典一覧と信頼度の注記</li>
+<li>未確認事項と次の調べ方</li>
+</ol>
+<p>レポートには版番号と改訂日を付け、修正や追加調査を行うたびに新しい版として保管します。どの版にどの内容を反映したかは改訂履歴に残るため、以前の版との違いをいつでも見比べられます。</p>
+</section>
+
+<section id="flow" aria-labelledby="flow-h">
+<h2 id="flow-h">依頼手順・FAQ</h2>
+<ol class="steps">
+<li>お問い合わせフォームから、調べたいテーマをお送りください。</li>
+<li>事前ヒアリングで、調べる範囲と答えの使い道を確認します。</li>
+<li>正式見積と納期をご案内し、ご承諾後に調査を開始します。</li>
+<li>レポートを納品し、内容へのご質問に対応します。</li>
+</ol>
+<h3>よくある質問</h3>
+<dl class="faq">
+<dt>テーマは1つでも依頼できますか。</dt>
+<dd>はい、1テーマからお受けします。1回のご依頼で最大5テーマまで承ります。</dd>
+<dt>出典の件数は後から増やせますか。</dt>
+<dd>可能です。ご希望の厚みに合わせて、改めて見積をご案内します。</dd>
+<dt>見積は無料ですか。</dt>
+<dd>事前ヒアリングを経て正式見積を作成します。詳細はお問い合わせください。</dd>
+</dl>
+</section>
+
+<footer>
+<dl class="okuduke">
+<dt>屋号</dt><dd>索典舎リサーチデスク</dd>
+<dt>所在地</dt><dd>東京都(架空の見本表記)</dd>
+<dt>連絡先</dt><dd>(見本)</dd>
+<dt>最終改訂</dt><dd><time datetime="2026-12-19">2026.12.19</time></dd>
+</dl>
+</footer>
+<script>
+const form = document.querySelector('form');
+const $ = id => document.getElementById(id);
+const PLANS = {
+  simple: { p: 38000, k: 'S', n: '簡易' },
+  standard: { p: 68000, k: 'M', n: '標準' },
+  detail: { p: 128000, k: 'D', n: '精査' }
+};
+const SPEEDS = {
+  normal: { c: 10, k: 'N', n: '通常' },
+  short: { c: 13, k: 'S', n: '短縮' },
+  rush: { c: 16, k: 'R', n: '特急' }
+};
+const yen = n => n.toLocaleString('ja-JP') + '円';
+
+function calc() {
+  const planKey = (document.querySelector('input[name="plan"]:checked') || {}).value || 'simple';
+  const speedKey = (document.querySelector('input[name="speed"]:checked') || {}).value || 'normal';
+  const plan = PLANS[planKey] || PLANS.simple;
+  const speed = SPEEDS[speedKey] || SPEEDS.normal;
+
+  let n = parseInt($('themes').value, 10);
+  if (isNaN(n)) n = 1;
+  n = Math.min(5, Math.max(1, n));
+
+  // 整数演算で浮動小数点誤差を回避（係数は10倍、割引は9/10）
+  const num = plan.p * speed.c * (10 + 9 * (n - 1));
+  const inc = Math.floor(num / 100000) * 1000;
+  const exc = Math.floor(inc * 10 / 11);
+  const no = 'SKT-Q-' + plan.k + speed.k + n;
+
+  $('r-no').textContent = no;
+  $('r-themes').textContent = n + '件';
+  $('r-inc').textContent = yen(inc);
+  $('r-exc').textContent = yen(exc);
+
+  const result = $('result');
+  let sr = result.querySelector(':scope > .sr-status');
+  if (!sr) {
+    sr = document.createElement('span');
+    sr.className = 'sr-status';
+    result.insertBefore(sr, result.firstChild);
+  }
+  sr.textContent = '概算 ' + yen(inc) + '（税込）。テーマ' + n + '件、' +
+    plan.n + 'プラン、' + speed.n + '納期';
+}
+
+form.addEventListener('input', calc);
+form.addEventListener('change', calc);
+form.addEventListener('submit', e => e.preventDefault());
+calc();
+</script>
+</main></body></html>
