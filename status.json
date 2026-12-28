@@ -193,13 +193,13 @@
     {
       "ability": "自動化で手作業を消す。API連携や合成処理など、繰り返し作業をプログラムに置き換える。",
       "avatar": "chars/av-kuro-engineer.png",
-      "calls": 28,
+      "calls": 29,
       "classification": "プログラミング担当",
       "currentWork": "ウィジェット実装レビューを実施（12/02：6列レイアウトの実装パターンと取得失敗のデバッグ手順）。動画制作チームの自動化・合成担当。ミッション#1 アワード動画は12/16に完了。 Macが放置中にロック扱いになる問題の設定値解釈を担当（12/04）。 Scrolltideデモサイト「MIRÉ」再現の実装計画（Canvasフレームシーケンス／GSAP ScrollTrigger等）を策定（12/04）。 run_staff.pyへの画像添付（--image）機能を実装（12/04）。 12/07未明はAfter Effectsを操作するAIについて調査を実施（MCP方式は補助止まり、現実解はExtendScript／Dataclay Templater等の確実な自動化）。 12/10夕方はGemini helperへの画像生成・編集サブコマンド追加を実装。",
       "duty": "実装・自動化",
       "id": "kuro-engineer",
       "img": "chars/kuro-engineer.jpg",
-      "lastActive": "2026-12-27T17:25:58.420689+09:00",
+      "lastActive": "2026-12-29T03:17:41.956271+09:00",
       "model": "claude-sonnet-5-5",
       "name": "コーダ",
       "no": "No.004",
@@ -589,13 +589,13 @@
     },
     "title": "AI社員ステータス",
     "totals": {
-      "apiCostJpy": 7543,
-      "apiCostUsd": 50.29,
-      "calls": 716,
+      "apiCostJpy": 7553,
+      "apiCostUsd": 50.36,
+      "calls": 717,
       "members": 16
     },
-    "updatedAt": "2026-12-28T11:57:41+09:00",
-    "updatedLabel": "12/28 11:57"
+    "updatedAt": "2026-12-29T03:57:41+09:00",
+    "updatedLabel": "12/29 03:57"
   },
   "teams": [
     {
