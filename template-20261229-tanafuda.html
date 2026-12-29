@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TANAFUDA — 棚の数字と、画面の数字を、同じにする</title>
+<meta name="description" content="中小倉庫・EC向け在庫管理サービスLPのテンプレート候補（架空）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>:root{--paper:#F6F4EE;--ink:#1A1A1A;--rule:#CFCBBF;--vermilion:#D2452B;--font-sans:"BIZ UDPGothic","Hiragino Sans","Yu Gothic",sans-serif;--font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--gutter:40px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+img,svg{display:block;max-width:100%}
+ul,ol{list-style:none}
+a{color:inherit}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.page{display:flex;min-height:100vh;max-width:1120px;margin-inline:auto}
+.gutter{flex:0 0 40px;width:40px;padding:32px 8px 0 0;border-right:1px solid var(--rule);font-family:var(--font-mono);font-size:11px;line-height:32px;color:#A9A294;text-align:right;user-select:none;white-space:pre-line}
+.main{flex:1 1 auto;min-width:0;padding:32px 24px 0}
+.hero-frame{position:relative;padding:8px;border:2px solid var(--ink);background:var(--paper)}
+.hero-frame__inner{position:relative;padding:56px 32px 48px;border:1px solid var(--rule)}
+.hero-frame__inner p{max-width:560px;margin-top:16px}
+.tanafuda-tag{display:inline-flex;align-items:stretch;height:24px;border:1px solid var(--ink);border-radius:0;background:var(--paper);color:var(--ink);line-height:1;vertical-align:middle}
+.tanafuda-tag__band{display:block;flex:0 0 4px;width:4px;background:var(--ink)}
+.tanafuda-tag__no{display:flex;align-items:center;padding:0 8px;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em}
+.tanafuda-tag__sub{display:flex;align-items:center;padding:0 8px;border-left:1px solid var(--ink);font-family:var(--font-mono);font-size:10px;letter-spacing:.08em}
+.corrected{display:inline-block;padding:0 2px;background-image:linear-gradient(to bottom,transparent 0,transparent calc(50% - 4px),var(--vermilion) calc(50% - 4px),var(--vermilion) calc(50% - 2.5px),transparent calc(50% - 2.5px),transparent calc(50% + 1.5px),var(--vermilion) calc(50% + 1.5px),var(--vermilion) calc(50% + 3px),transparent calc(50% + 3px));background-repeat:no-repeat;background-size:100% 100%}
+.corr-new{font-size:24px;color:var(--vermilion);margin-left:6px;font-family:var(--font-mono)}
+.stock-counter{font-family:var(--font-mono);font-size:48px;font-weight:500;line-height:1.2;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:32px 0}
+.stock-counter .label{display:block;font-size:11px;letter-spacing:.08em;margin-bottom:8px}
+.stock-counter small{display:block;font-family:var(--font-sans);font-size:12px;letter-spacing:0;margin-top:8px}
+h1{font-size:56px;font-weight:700;line-height:1.3;letter-spacing:.01em;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:32px;font-weight:700;line-height:1.4;margin-bottom:24px;text-wrap:balance;word-break:auto-phrase}
+h3{text-wrap:balance}
+p{text-wrap:pretty}
+.label{display:flex;align-items:center;gap:12px;margin-bottom:16px;font-size:14px}
+.section{padding-block:64px}
+.sheet{display:grid;border-top:1px solid var(--ink)}
+.sheet__row{display:grid;grid-template-columns:minmax(0,1fr) 88px 88px 72px;column-gap:16px;align-items:center;min-height:48px;padding-inline:8px;border-bottom:1px solid var(--rule)}
+.sheet__row--head{font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;border-bottom-color:var(--ink)}
+.sheet__num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;text-align:right}
+.sheet .diff{color:var(--ink);font-weight:700;font-family:var(--font-mono);text-align:right}
+.flow-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.flow-tabs [role="tab"]{box-sizing:border-box;height:32px;padding:0 14px 0 12px;background:var(--paper);color:var(--ink);border:1px solid var(--ink);border-left:4px solid var(--ink);border-radius:0;font-family:var(--font-mono);font-size:12px;line-height:30px;cursor:pointer}
+.flow-tabs [aria-selected="true"]{background:var(--ink);color:var(--paper)}
+.flow-tabs [role="tab"]:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.flow-panel{position:relative;overflow:hidden;border:1px solid var(--rule);padding:24px;background:var(--paper)}
+.flow-panel h3{font-size:20px;margin-bottom:12px}
+.flow-panel li{padding-block:6px;border-bottom:1px dashed var(--rule)}
+.flow-panel li:last-child{border-bottom:0}
+.scan{position:absolute;left:0;right:0;top:0;height:1px;background:rgba(26,26,26,.3);opacity:0;pointer-events:none}
+.flow-panel.is-scanning .scan{animation:scanline 240ms linear 1 forwards}
+@keyframes scanline{0%{top:0;opacity:1}100%{top:100%;opacity:1}}
+.tickets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ticket{position:relative;padding:32px 20px 20px;border:1px solid var(--ink);background:var(--paper)}
+.ticket h3{font-size:18px;margin-bottom:4px}
+.ticket__no{position:absolute;top:8px;right:10px;font-family:var(--font-mono);font-size:11px;letter-spacing:.08em}
+.ticket__price{font-family:var(--font-mono);font-size:24px;font-variant-numeric:tabular-nums}
+.ticket__row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-block:10px;border-bottom:1px solid var(--rule)}
+.ticket__row:last-child{border-bottom:0}
+.ticket__k{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em}
+.ticket__price small{font-size:12px}
+.steps{margin:0 0 32px;padding:0;list-style:none}
+.steps li{display:flex;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid var(--rule)}
+.step__box{position:relative;flex:none;width:16px;height:16px;border:1px solid var(--ink)}
+.checked .step__box::after{content:"✓";position:absolute;left:50%;top:50%;transform:translate(-50%,-54%);color:var(--vermilion);font-size:14px;font-weight:700;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 32px;background:var(--ink);color:#fff;border:0;border-radius:0;font-family:var(--font-sans);font-size:16px;text-decoration:none;cursor:pointer}
+.btn:hover{opacity:.88}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.site-footer{margin-top:64px;padding:24px 0 40px;border-top:1px solid var(--ink);font-family:var(--font-mono);font-size:11px;letter-spacing:.06em}
+.corner-tag{position:absolute;z-index:2}
+@media (max-width:640px){
+:root{--gutter:24px}
+.gutter{flex-basis:24px;width:24px;font-size:9px}
+.main{padding:20px 14px 0}
+.hero-frame__inner{padding:44px 16px 36px}
+h1{font-size:32px}
+h2{font-size:24px}
+.stock-counter{font-size:40px}
+.label{flex-wrap:wrap;gap:8px}
+.tickets{grid-template-columns:1fr}
+.sheet__row{grid-template-columns:minmax(0,1fr) 52px 52px 44px;column-gap:8px;padding-inline:4px;font-size:14px}
+.section{padding-block:48px}
+.flow-tabs{gap:4px}
+.flow-tabs [role="tab"]{height:44px;line-height:42px;font-size:13px;padding:0 8px}
+.corner-tag .tanafuda-tag__no{font-size:10px;padding:0 6px}.corner-tag .tanafuda-tag__sub{font-size:9px;padding:0 6px}
+}
+@media (prefers-reduced-motion:reduce){
+.flow-panel.is-scanning .scan{animation:none}
+.scan{display:none}
+*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="gutter" id="gutter" aria-hidden="true"></div>
+  <main class="main">
+    <header class="hero-frame">
+      <span class="corner-tag" style="top:-13px;left:16px"><span class="tanafuda-tag" aria-hidden="true"><span class="tanafuda-tag__band"></span><span class="tanafuda-tag__no">A-01-1</span><span class="tanafuda-tag__sub">24</span></span></span>
+      <span class="corner-tag" style="top:-13px;right:16px"><span class="tanafuda-tag" aria-hidden="true"><span class="tanafuda-tag__band"></span><span class="tanafuda-tag__no">A-01-4</span><span class="tanafuda-tag__sub">18</span></span></span>
+      <span class="corner-tag" style="bottom:-13px;left:16px"><span class="tanafuda-tag" aria-hidden="true"><span class="tanafuda-tag__band"></span><span class="tanafuda-tag__no">A-04-1</span><span class="tanafuda-tag__sub">42</span></span></span>
+      <span class="corner-tag" style="bottom:-13px;right:16px"><span class="tanafuda-tag" aria-hidden="true"><span class="tanafuda-tag__band"></span><span class="tanafuda-tag__no">A-04-4</span><span class="tanafuda-tag__sub">07</span></span></span>
+      <div class="hero-frame__inner">
+        <h1>棚の数字と、<br>画面の数字を、同じにする。</h1>
+        <p>TANAFUDAは、入荷から棚卸までの在庫の動きを、棚札のスキャンだけで正確に記録する在庫管理ツールです。</p>
+        <div class="stock-counter">
+          <span class="label">帳簿在庫</span>
+          <span class="corrected">128</span><sup class="corr-new">126</sup>
+          <small>※ 帳簿の128個を、棚卸で数えた実数126個に補正した例です。</small>
+        </div>
+        <a class="btn" href="#start">無料で棚卸を試す</a>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="gap-title">
+      <div class="label">
+        <span class="tanafuda-tag"><span class="tanafuda-tag__band"></span><span class="tanafuda-tag__no">B-01</span><span class="tanafuda-tag__sub">05</span></span>
+        <span>なぜ、数字は合わなくなるのか</span>
+      </div>
+      <h2 id="gap-title">ズレの正体</h2>
+      <div class="sheet" role="table" aria-label="帳簿数と実数のズレの例">
+        <div class="sheet__row sheet__row--head" role="row">
+          <span role="columnheader">品名</span>
+          <span role="columnheader" style="text-align:right">帳簿数</span>
+          <span role="columnheader" style="text-align:right">実数</span>
+          <span role="columnheader" style="text-align:right">差</span>
+        </div>
+        <div class="sheet__row" role="row"><span role="cell">ネジ M4（100本入）</span><span class="sheet__num" role="cell">128</span><span class="sheet__num" role="cell">126</span><span class="diff" role="cell">−2</span></div>
+        <div class="sheet__row" role="row"><span role="cell">ダンボール S</span><span class="sheet__num" role="cell">240</span><span class="sheet__num" role="cell">252</span><span class="diff" role="cell">+12</span></div>
+        <div class="sheet__row" role="row"><span role="cell">梱包テープ</span><span class="sheet__num" role="cell">64</span><span class="sheet__num" role="cell">61</span><span class="diff" role="cell">−3</span></div>
+        <div class="sheet__row" role="row"><span role="cell">緩衝材ロール</span><span class="sheet__num" role="cell">18</span><span class="sheet__num" role="cell">22</span><span class="diff" role="cell">+4</span></div>
+        <div class="sheet__row" role="row"><span role="cell">出荷ラベル（500枚）</span><span class="sheet__num" role="cell">35</span><span class="sheet__num" role="cell">33</span><span class="diff" role="cell">−2</span></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="flow-title">
+      <div class="label">
+        <span class="tanafuda-tag"><span class="tanafuda-tag__band"></span><span class="tanafuda-tag__no">C-01</span><span class="tanafuda-tag__sub">05</span></span>
+        <span>5つの工程をひとつの流れで</span>
+      </div>
+      <h2 id="flow-title">業務の流れ</h2>
+      <div class="flow-tabs" role="tablist" aria-label="業務の工程">
+        <button type="button" role="tab" id="tab-receiving" data-flow="receiving" aria-selected="true" aria-controls="flow-panel">入荷</button>
+        <button type="button" role="tab" id="tab-storage" data-flow="storage" aria-selected="false" aria-controls="flow-panel" tabindex="-1">保管</button>
+        <button type="button" role="tab" id="tab-picking" data-flow="picking" aria-selected="false" aria-controls="flow-panel" tabindex="-1">ピッキング</button>
+        <button type="button" role="tab" id="tab-shipping" data-flow="shipping" aria-selected="false" aria-controls="flow-panel" tabindex="-1">出荷</button>
+        <button type="button" role="tab" id="tab-stocktaking" data-flow="stocktaking" aria-selected="false" aria-controls="flow-panel" tabindex="-1">棚卸</button>
+      </div>
+      <div class="flow-panel" id="flow-panel" role="tabpanel" aria-labelledby="tab-receiving" tabindex="0">
+        <div class="scan" aria-hidden="true"></div>
+        <div id="flowBody">
+          <h3>入荷</h3>
+          <ul>
+            <li>荷受け：納品書と現物を突き合わせて数量を確認</li>
+            <li>検品：棚札をスキャンして品名と数量を記録</li>
+            <li>入庫登録：保管棚を指定して在庫へ即時反映</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-h">
+      <div class="label">
+        <span class="tanafuda-tag"><span class="tanafuda-tag__band"></span><span class="tanafuda-tag__no">D-01</span><span class="tanafuda-tag__sub">03</span></span>
+        <span>伝票のように、明快に</span>
+      </div>
+      <h2 id="pricing-h">料金は、棚の数で決まる</h2>
+      <div class="tickets">
+        <article class="ticket">
+          <p class="ticket__no">No.0001</p>
+          <div class="ticket__row"><span class="ticket__k">品目</span><h3>スターター</h3></div>
+          <div class="ticket__row"><span class="ticket__k">上限</span><span>〜500 SKU</span></div>
+          <div class="ticket__row"><span class="ticket__k">月額</span><span class="ticket__price">¥4,800<small>/月</small></span></div>
+        </article>
+        <article class="ticket">
+          <p class="ticket__no">No.0002</p>
+          <div class="ticket__row"><span class="ticket__k">品目</span><h3>スタンダード</h3></div>
+          <div class="ticket__row"><span class="ticket__k">上限</span><span>〜3,000 SKU</span></div>
+          <div class="ticket__row"><span class="ticket__k">月額</span><span class="ticket__price">¥12,000<small>/月</small></span></div>
+        </article>
+        <article class="ticket">
+          <p class="ticket__no">No.0003</p>
+          <div class="ticket__row"><span class="ticket__k">品目</span><h3>プロ</h3></div>
+          <div class="ticket__row"><span class="ticket__k">上限</span><span>無制限 SKU</span></div>
+          <div class="ticket__row"><span class="ticket__k">月額</span><span class="ticket__price">¥28,000<small>/月</small></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="start" aria-labelledby="start-h">
+      <div class="label">
+        <span class="tanafuda-tag"><span class="tanafuda-tag__band"></span><span class="tanafuda-tag__no">E-01</span><span class="tanafuda-tag__sub">03</span></span>
+        <span>運用開始までのチェック</span>
+      </div>
+      <h2 id="start-h">始め方は、3つだけ</h2>
+      <ol class="steps">
+        <li><span class="step__box" aria-hidden="true"></span>CSVで商品（SKU）を取り込む</li>
+        <li><span class="step__box" aria-hidden="true"></span>棚札を貼って、初回の棚卸をする</li>
+        <li><span class="step__box" aria-hidden="true"></span>差異を確認して、運用スタート</li>
+      </ol>
+      <a class="btn" href="#start">無料で棚卸を試す</a>
+    </section>
+
+    <footer class="site-footer">
+      <p>※ TANAFUDA は架空のサービスです。掲載の料金・機能は実在しません。／ Template candidate — trace practice #11</p>
+    </footer>
+  </main>
+</div>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const gutter = document.getElementById('gutter');
+  if (gutter) { const fill=()=>{const n=Math.max(40,Math.ceil(document.documentElement.scrollHeight/32)+2);gutter.textContent=Array.from({length:n},(_,i)=>String(i+1).padStart(3,'0')).join('\n');};fill();addEventListener('resize',fill); };
+  const FLOWS = {
+    receiving: ['入荷', ['荷受け：納品書と現物を突き合わせて数量を確認', '検品：棚札をスキャンして品名と数量を記録', '入庫登録：保管棚を指定して在庫へ即時反映']],
+    storage: ['保管', ['棚番（ロケーション）ごとに在庫を保持', '先入れ先出しの対象を自動で提示', '長期滞留の棚を月次で知らせる']],
+    picking: ['ピッキング', ['注文から棚番順のリストを自動作成', '取るたびにスキャンして誤ピックを防止', '完了と同時に在庫を減算']],
+    shipping: ['出荷', ['梱包前に検品チェック（✓）を記録', '送り状番号と在庫をひも付け', '出荷漏れは当日のうちに一覧化']],
+    stocktaking: ['棚卸', ['棚札を読むだけでカウントが進む', '帳簿との差異をその場で表示', '差異は訂正痕つきで履歴に残る']]
+  };
+  const tabsWrap = document.querySelector('.flow-tabs');
+  const body = document.getElementById('flowBody');
+  const panel = document.querySelector('.flow-panel');
+  if (tabsWrap && body && panel) {
+    const tabs = [...tabsWrap.querySelectorAll('[data-flow]')];
+    const render = key => {
+      const d = FLOWS[key]; if (!d) return;
+      body.textContent = '';
+      const h = document.createElement('h3'); h.textContent = d[0];
+      const ul = document.createElement('ul');
+      d[1].forEach(s => { const li = document.createElement('li'); li.textContent = s; ul.append(li); });
+      body.append(h, ul);
+    };
+    let scanTimer = null;
+    const activate = (tab, focus) => {
+      tabs.forEach(t => { const on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; });
+      panel.setAttribute('aria-labelledby', tab.id);
+      if (focus) tab.focus();
+      if (!reduce) {
+        panel.classList.remove('is-scanning'); void panel.offsetWidth;
+        panel.classList.add('is-scanning');
+        clearTimeout(scanTimer);
+        scanTimer = setTimeout(() => panel.classList.remove('is-scanning'), 260);
+      }
+      render(tab.dataset.flow);
+    };
+    tabs.forEach(t => t.addEventListener('click', () => activate(t, false)));
+    tabsWrap.addEventListener('keydown', e => {
+      const i = tabs.indexOf(document.activeElement);
+      if (i < 0) return;
+      const n = tabs.length;
+      const nx = { ArrowRight: (i + 1) % n, ArrowLeft: (i - 1 + n) % n, Home: 0, End: n - 1 }[e.key];
+      if (nx === undefined) return;
+      e.preventDefault(); activate(tabs[nx], true);
+    });
+  }
+  const steps = document.querySelector('.steps');
+  if (steps) {
+    const items = [...steps.children];
+    const run = () => items.forEach((li, i) => setTimeout(() => li.classList.add('checked'), reduce ? 0 : i * 150));
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { run(); io.disconnect(); } }, { threshold: 0.4 });
+      io.observe(steps);
+    } else run();
+  }
+})();
+</script>
+
+</body>
+</html>
